@@ -1,0 +1,2 @@
+import { HttpErrorResponse } from '@angular/common/http';
+export function shoppingError(error:unknown):string {if(error instanceof HttpErrorResponse){if(error.status===0)return 'Shopping is temporarily unavailable. Your pending order can be retried safely.';if(error.error?.errors)return Object.values(error.error.errors).flat().join(' ');return error.error?.title??'Shopping is temporarily unavailable.';}return 'The request could not be completed. Please retry.';}

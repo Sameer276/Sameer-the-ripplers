@@ -1,0 +1,41 @@
+{
+  "phase": 5,
+  "verifiedOn": "2026-11-09 Asia/Karachi",
+  "backend": {
+    "build": "pass",
+    "testsPassed": 47,
+    "skipped": 0,
+    "appliedMigrations": 5
+  },
+  "frontend": {
+    "storefrontBuild": "pass",
+    "adminBuild": "pass",
+    "foundationBrowserPassed": 20,
+    "catalogBrowserPassed": 30,
+    "adminWorkflowBrowserPassed": 2,
+    "finalRunningAdminSmokePassed": 2
+  },
+  "realStore": {
+    "products": 0,
+    "accounts": 0
+  },
+  "disposableDatabasesRemaining": 0,
+  "urls": {
+    "storefront": "http://localhost:4200/",
+    "admin": "https://localhost:7080/admin/",
+    "openapi": "https://localhost:7080/openapi/v1.json"
+  },
+  "runtimeNpmAdvisories": 0,
+  "developmentNpmAdvisories": {
+    "moderate": 16,
+    "high": 0,
+    "critical": 0
+  },
+  "limits": [
+    "Local developer certificate still needs owner trust",
+    "Owner must provision first real admin through hidden terminal prompts",
+    "Storefront initial bundle 325.13 kB exceeds 300 kB warning; below 350 kB error",
+    "Checkout/orders/custom metafields/staff and MFA UI remain outside Phase 5",
+    "Hosted CI was configured but not executed here"
+  ]
+}

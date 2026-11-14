@@ -1,0 +1,1296 @@
+{
+  "stage": "before",
+  "project": "desktop",
+  "checks": [
+    {
+      "name": "admin-product-edit",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "← Products",
+          "width": 63,
+          "height": 14
+        },
+        {
+          "text": "Italic",
+          "width": 24,
+          "height": 34
+        },
+        {
+          "text": "Move image earlier",
+          "width": 6,
+          "height": 26
+        },
+        {
+          "text": "Move image later",
+          "width": 6,
+          "height": 26
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "Manage categories",
+          "width": 285,
+          "height": 19
+        },
+        {
+          "text": "Manage collections",
+          "width": 285,
+          "height": 19
+        }
+      ],
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "nodes": [
+            {
+              "target": [
+                "a[routerlink=\"/products\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.21 (foreground color: #73786e, background color: #f7f7f5, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "incomplete": []
+    },
+    {
+      "name": "admin-dashboard",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "Manage orders",
+          "width": 718,
+          "height": 22
+        },
+        {
+          "text": "API connection",
+          "width": 94,
+          "height": 22
+        }
+      ],
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "nodes": [
+            {
+              "target": [
+                ".eyebrow"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.33 (foreground color: #71766e, background color: #f7f7f5, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div > .muted"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.21 (foreground color: #73786e, background color: #f7f7f5, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "incomplete": []
+    },
+    {
+      "name": "admin-product-editor",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "← Products",
+          "width": 63,
+          "height": 14
+        },
+        {
+          "text": "Italic",
+          "width": 24,
+          "height": 34
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "Manage categories",
+          "width": 285,
+          "height": 19
+        },
+        {
+          "text": "Manage collections",
+          "width": 285,
+          "height": 19
+        }
+      ],
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "nodes": [
+            {
+              "target": [
+                "a[routerlink=\"/products\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.21 (foreground color: #73786e, background color: #f7f7f5, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "incomplete": []
+    },
+    {
+      "name": "admin-products",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "Edit",
+          "width": 21,
+          "height": 19
+        }
+      ],
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "nodes": [
+            {
+              "target": [
+                ".eyebrow"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.33 (foreground color: #71766e, background color: #f7f7f5, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".muted"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.21 (foreground color: #73786e, background color: #f7f7f5, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "incomplete": []
+    },
+    {
+      "name": "admin-inventory",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "nodes": [
+            {
+              "target": [
+                ".eyebrow"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.33 (foreground color: #71766e, background color: #f7f7f5, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div > .muted"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.21 (foreground color: #73786e, background color: #f7f7f5, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "incomplete": []
+    },
+    {
+      "name": "admin-orders-empty",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "nodes": [
+            {
+              "target": [
+                ".eyebrow"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.33 (foreground color: #71766e, background color: #f7f7f5, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".muted"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.21 (foreground color: #73786e, background color: #f7f7f5, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "incomplete": []
+    },
+    {
+      "name": "admin-shipping",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        }
+      ],
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "nodes": [
+            {
+              "target": [
+                ".eyebrow"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.33 (foreground color: #71766e, background color: #f7f7f5, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".page-heading > div > .muted"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.21 (foreground color: #73786e, background color: #f7f7f5, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "incomplete": []
+    },
+    {
+      "name": "admin-cod",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "nodes": [
+            {
+              "target": [
+                ".eyebrow"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.33 (foreground color: #71766e, background color: #f7f7f5, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".muted"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.21 (foreground color: #73786e, background color: #f7f7f5, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "incomplete": []
+    },
+    {
+      "name": "admin-customers",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "nodes": [
+            {
+              "target": [
+                ".eyebrow"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.33 (foreground color: #71766e, background color: #f7f7f5, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".muted"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.21 (foreground color: #73786e, background color: #f7f7f5, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "incomplete": []
+    },
+    {
+      "name": "admin-discounts",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "nodes": [
+            {
+              "target": [
+                ".eyebrow"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.33 (foreground color: #71766e, background color: #f7f7f5, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".muted"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.21 (foreground color: #73786e, background color: #f7f7f5, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        },
+        {
+          "id": "empty-table-header",
+          "impact": "minor",
+          "description": "Ensure table headers have discernible text",
+          "nodes": [
+            {
+              "target": [
+                "th:nth-child(7)"
+              ],
+              "summary": "Fix any of the following:\n  Element does not have text that is visible to screen readers"
+            }
+          ]
+        }
+      ],
+      "incomplete": []
+    },
+    {
+      "name": "admin-cms",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "nodes": [
+            {
+              "target": [
+                ".eyebrow"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.33 (foreground color: #71766e, background color: #f7f7f5, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".muted"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.21 (foreground color: #73786e, background color: #f7f7f5, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        },
+        {
+          "id": "empty-table-header",
+          "impact": "minor",
+          "description": "Ensure table headers have discernible text",
+          "nodes": [
+            {
+              "target": [
+                "th:nth-child(4)"
+              ],
+              "summary": "Fix any of the following:\n  Element does not have text that is visible to screen readers"
+            }
+          ]
+        }
+      ],
+      "incomplete": []
+    },
+    {
+      "name": "admin-banners",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "nodes": [
+            {
+              "target": [
+                ".eyebrow"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.33 (foreground color: #71766e, background color: #f7f7f5, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".muted"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.21 (foreground color: #73786e, background color: #f7f7f5, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        },
+        {
+          "id": "empty-table-header",
+          "impact": "minor",
+          "description": "Ensure table headers have discernible text",
+          "nodes": [
+            {
+              "target": [
+                "th:nth-child(4)"
+              ],
+              "summary": "Fix any of the following:\n  Element does not have text that is visible to screen readers"
+            }
+          ]
+        }
+      ],
+      "incomplete": []
+    },
+    {
+      "name": "admin-navigation",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "nodes": [
+            {
+              "target": [
+                ".eyebrow"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.33 (foreground color: #71766e, background color: #f7f7f5, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".muted"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.21 (foreground color: #73786e, background color: #f7f7f5, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        },
+        {
+          "id": "empty-table-header",
+          "impact": "minor",
+          "description": "Ensure table headers have discernible text",
+          "nodes": [
+            {
+              "target": [
+                "th:nth-child(4)"
+              ],
+              "summary": "Fix any of the following:\n  Element does not have text that is visible to screen readers"
+            }
+          ]
+        }
+      ],
+      "incomplete": []
+    },
+    {
+      "name": "admin-newsletter",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "nodes": [
+            {
+              "target": [
+                ".eyebrow"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.33 (foreground color: #71766e, background color: #f7f7f5, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div > .muted"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.21 (foreground color: #73786e, background color: #f7f7f5, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "incomplete": []
+    },
+    {
+      "name": "admin-notifications",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "nodes": [
+            {
+              "target": [
+                ".eyebrow"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.33 (foreground color: #71766e, background color: #f7f7f5, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".muted"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.21 (foreground color: #73786e, background color: #f7f7f5, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "incomplete": []
+    },
+    {
+      "name": "home",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "A first look at The Ripplers ↗",
+          "width": 147,
+          "height": 16
+        },
+        {
+          "text": "TEST ONLY Checkout T-Shirt",
+          "width": 179,
+          "height": 15
+        }
+      ],
+      "violations": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "description": "Ensure all page content is contained by landmarks",
+          "nodes": [
+            {
+              "target": [
+                ".announcement > span:nth-child(1)"
+              ],
+              "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            },
+            {
+              "target": [
+                ".announcement > span:nth-child(3)"
+              ],
+              "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            }
+          ]
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 11
+        }
+      ]
+    },
+    {
+      "name": "search",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "A first look at The Ripplers ↗",
+          "width": 147,
+          "height": 16
+        },
+        {
+          "text": "Home",
+          "width": 29,
+          "height": 17
+        },
+        {
+          "text": "Shop",
+          "width": 25,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 16,
+          "height": 16
+        },
+        {
+          "text": "",
+          "width": 16,
+          "height": 16
+        },
+        {
+          "text": "",
+          "width": 16,
+          "height": 16
+        },
+        {
+          "text": "TEST ONLY Checkout T-Shirt",
+          "width": 179,
+          "height": 15
+        }
+      ],
+      "violations": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "description": "Ensure all page content is contained by landmarks",
+          "nodes": [
+            {
+              "target": [
+                ".announcement"
+              ],
+              "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            }
+          ]
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "name": "product-listing",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "A first look at The Ripplers ↗",
+          "width": 147,
+          "height": 16
+        },
+        {
+          "text": "Home",
+          "width": 29,
+          "height": 17
+        },
+        {
+          "text": "Shop",
+          "width": 25,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 16,
+          "height": 16
+        },
+        {
+          "text": "",
+          "width": 16,
+          "height": 16
+        },
+        {
+          "text": "",
+          "width": 16,
+          "height": 16
+        },
+        {
+          "text": "TEST ONLY Checkout T-Shirt",
+          "width": 179,
+          "height": 15
+        }
+      ],
+      "violations": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "description": "Ensure all page content is contained by landmarks",
+          "nodes": [
+            {
+              "target": [
+                ".announcement"
+              ],
+              "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            }
+          ]
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "name": "product-details",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "A first look at The Ripplers ↗",
+          "width": 147,
+          "height": 16
+        },
+        {
+          "text": "Home",
+          "width": 29,
+          "height": 17
+        },
+        {
+          "text": "Shop",
+          "width": 25,
+          "height": 17
+        },
+        {
+          "text": "TEST ONLY Clothing",
+          "width": 117,
+          "height": 20
+        }
+      ],
+      "violations": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "description": "Ensure all page content is contained by landmarks",
+          "nodes": [
+            {
+              "target": [
+                ".announcement"
+              ],
+              "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            }
+          ]
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "name": "cart-drawer",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "A first look at The Ripplers ↗",
+          "width": 147,
+          "height": 16
+        },
+        {
+          "text": "Home",
+          "width": 29,
+          "height": 17
+        },
+        {
+          "text": "Shop",
+          "width": 25,
+          "height": 17
+        },
+        {
+          "text": "TEST ONLY Clothing",
+          "width": 117,
+          "height": 20
+        },
+        {
+          "text": "TEST ONLY Checkout T-Shirt",
+          "width": 200,
+          "height": 17
+        }
+      ],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "cart",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "A first look at The Ripplers ↗",
+          "width": 147,
+          "height": 16
+        },
+        {
+          "text": "TEST ONLY Checkout T-Shirt",
+          "width": 200,
+          "height": 17
+        }
+      ],
+      "violations": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "description": "Ensure all page content is contained by landmarks",
+          "nodes": [
+            {
+              "target": [
+                ".announcement"
+              ],
+              "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            }
+          ]
+        }
+      ],
+      "incomplete": []
+    },
+    {
+      "name": "checkout",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "A first look at The Ripplers ↗",
+          "width": 147,
+          "height": 16
+        }
+      ],
+      "violations": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "description": "Ensure all page content is contained by landmarks",
+          "nodes": [
+            {
+              "target": [
+                ".announcement"
+              ],
+              "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            }
+          ]
+        }
+      ],
+      "incomplete": []
+    },
+    {
+      "name": "checkout-review",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "A first look at The Ripplers ↗",
+          "width": 147,
+          "height": 16
+        }
+      ],
+      "violations": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "description": "Ensure all page content is contained by landmarks",
+          "nodes": [
+            {
+              "target": [
+                ".announcement"
+              ],
+              "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            }
+          ]
+        }
+      ],
+      "incomplete": []
+    },
+    {
+      "name": "order-confirmation",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "A first look at The Ripplers ↗",
+          "width": 147,
+          "height": 16
+        }
+      ],
+      "violations": [
+        {
+          "id": "heading-order",
+          "impact": "moderate",
+          "description": "Ensure the order of headings is semantically correct",
+          "nodes": [
+            {
+              "target": [
+                "h3"
+              ],
+              "summary": "Fix any of the following:\n  Heading order invalid"
+            }
+          ]
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "description": "Ensure all page content is contained by landmarks",
+          "nodes": [
+            {
+              "target": [
+                ".announcement"
+              ],
+              "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            }
+          ]
+        }
+      ],
+      "incomplete": []
+    },
+    {
+      "name": "admin-orders",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "RP-000000000001",
+          "width": 101,
+          "height": 14
+        }
+      ],
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "nodes": [
+            {
+              "target": [
+                ".eyebrow"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.33 (foreground color: #71766e, background color: #f7f7f5, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".muted"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.21 (foreground color: #73786e, background color: #f7f7f5, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "incomplete": []
+    },
+    {
+      "name": "account-login",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "A first look at The Ripplers ↗",
+          "width": 147,
+          "height": 16
+        }
+      ],
+      "violations": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "description": "Ensure all page content is contained by landmarks",
+          "nodes": [
+            {
+              "target": [
+                ".announcement"
+              ],
+              "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            }
+          ]
+        }
+      ],
+      "incomplete": []
+    },
+    {
+      "name": "account-register",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "A first look at The Ripplers ↗",
+          "width": 147,
+          "height": 16
+        }
+      ],
+      "violations": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "description": "Ensure all page content is contained by landmarks",
+          "nodes": [
+            {
+              "target": [
+                ".announcement"
+              ],
+              "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            }
+          ]
+        }
+      ],
+      "incomplete": []
+    },
+    {
+      "name": "account-forgot",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "A first look at The Ripplers ↗",
+          "width": 147,
+          "height": 16
+        }
+      ],
+      "violations": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "description": "Ensure all page content is contained by landmarks",
+          "nodes": [
+            {
+              "target": [
+                ".announcement"
+              ],
+              "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            }
+          ]
+        }
+      ],
+      "incomplete": []
+    },
+    {
+      "name": "track",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "A first look at The Ripplers ↗",
+          "width": 147,
+          "height": 16
+        }
+      ],
+      "violations": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "description": "Ensure all page content is contained by landmarks",
+          "nodes": [
+            {
+              "target": [
+                ".announcement"
+              ],
+              "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            }
+          ]
+        }
+      ],
+      "incomplete": []
+    },
+    {
+      "name": "newsletter",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "A first look at The Ripplers ↗",
+          "width": 147,
+          "height": 16
+        }
+      ],
+      "violations": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "description": "Ensure all page content is contained by landmarks",
+          "nodes": [
+            {
+              "target": [
+                ".announcement"
+              ],
+              "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            }
+          ]
+        }
+      ],
+      "incomplete": []
+    },
+    {
+      "name": "categories",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "A first look at The Ripplers ↗",
+          "width": 147,
+          "height": 16
+        },
+        {
+          "text": "Home",
+          "width": 30,
+          "height": 12
+        }
+      ],
+      "violations": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "description": "Ensure all page content is contained by landmarks",
+          "nodes": [
+            {
+              "target": [
+                ".announcement"
+              ],
+              "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            }
+          ]
+        }
+      ],
+      "incomplete": []
+    },
+    {
+      "name": "collections",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "A first look at The Ripplers ↗",
+          "width": 147,
+          "height": 16
+        },
+        {
+          "text": "Home",
+          "width": 30,
+          "height": 12
+        }
+      ],
+      "violations": [
+        {
+          "id": "heading-order",
+          "impact": "moderate",
+          "description": "Ensure the order of headings is semantically correct",
+          "nodes": [
+            {
+              "target": [
+                "h3"
+              ],
+              "summary": "Fix any of the following:\n  Heading order invalid"
+            }
+          ]
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "description": "Ensure all page content is contained by landmarks",
+          "nodes": [
+            {
+              "target": [
+                ".announcement"
+              ],
+              "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            }
+          ]
+        }
+      ],
+      "incomplete": []
+    }
+  ],
+  "errors": []
+}

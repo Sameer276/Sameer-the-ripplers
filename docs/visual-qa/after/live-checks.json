@@ -1,0 +1,170 @@
+[
+  {
+    "name": "home",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "listing-empty",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "account-login",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "cart-empty",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "checkout-disabled",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "admin-login",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "home",
+    "width": 768,
+    "status": 200,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "listing-empty",
+    "width": 768,
+    "status": 200,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "account-login",
+    "width": 768,
+    "status": 200,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "cart-empty",
+    "width": 768,
+    "status": 200,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "checkout-disabled",
+    "width": 768,
+    "status": 200,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "admin-login",
+    "width": 768,
+    "status": 200,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "home",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "listing-empty",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "account-login",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "cart-empty",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "checkout-disabled",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "admin-login",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "home",
+    "width": 320,
+    "status": 200,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "listing-empty",
+    "width": 320,
+    "status": 200,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "account-login",
+    "width": 320,
+    "status": 200,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "cart-empty",
+    "width": 320,
+    "status": 200,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "checkout-disabled",
+    "width": 320,
+    "status": 200,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "admin-login",
+    "width": 320,
+    "status": 200,
+    "overflow": false,
+    "errors": []
+  }
+]

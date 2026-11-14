@@ -1,0 +1,255 @@
+{
+  "date": "2026-11-10",
+  "timezone": "Asia/Karachi",
+  "phase": 9,
+  "phase10Started": false,
+  "backend": {
+    "releaseBuild": true,
+    "warnings": 0,
+    "errors": 0,
+    "passed": 122,
+    "failed": 0,
+    "skipped": 0,
+    "newCases": 15,
+    "trx": "LOQ_SAMEER_2026-11-10_02_41_15_net10.0.trx"
+  },
+  "browser": {
+    "engagement": 2,
+    "orders": 2,
+    "shopping": 4,
+    "adminInventory": 4,
+    "catalog": 30,
+    "foundation": 20,
+    "totalPassed": 62,
+    "failed": 0,
+    "devices": [
+      "desktop",
+      "Pixel 7"
+    ],
+    "engagementRerunAfterFinalBackendFix": true,
+    "runtimeErrorsInVerifiedFlows": 0,
+    "liveHttpsSmoke": [
+      {
+        "device": "desktop",
+        "path": "/",
+        "status": 200,
+        "horizontalOverflow": false
+      },
+      {
+        "device": "desktop",
+        "path": "/account/login",
+        "status": 200,
+        "horizontalOverflow": false
+      },
+      {
+        "device": "desktop",
+        "path": "/account/register",
+        "status": 200,
+        "horizontalOverflow": false
+      },
+      {
+        "device": "desktop",
+        "path": "/admin/login",
+        "status": 200,
+        "horizontalOverflow": false
+      },
+      {
+        "device": "desktop",
+        "runtimeErrors": 0
+      },
+      {
+        "device": "mobile",
+        "path": "/",
+        "status": 200,
+        "horizontalOverflow": false
+      },
+      {
+        "device": "mobile",
+        "path": "/account/login",
+        "status": 200,
+        "horizontalOverflow": false
+      },
+      {
+        "device": "mobile",
+        "path": "/account/register",
+        "status": 200,
+        "horizontalOverflow": false
+      },
+      {
+        "device": "mobile",
+        "path": "/admin/login",
+        "status": 200,
+        "horizontalOverflow": false
+      },
+      {
+        "device": "mobile",
+        "runtimeErrors": 0
+      }
+    ]
+  },
+  "builds": {
+    "storefront": true,
+    "admin": true,
+    "initialStorefrontKB": 334.9,
+    "estimatedStorefrontTransferKB": 96.47,
+    "initialAdminKB": 299.95,
+    "warningBudgetKB": 300,
+    "hardLimitKB": 350,
+    "storefrontWarningRemains": true
+  },
+  "database": {
+    "users": 1,
+    "customers": 0,
+    "products": 1,
+    "variants": 3,
+    "onHand": 0,
+    "reserved": 0,
+    "movements": 0,
+    "orders": 0,
+    "migrations": 9,
+    "coupons": 0,
+    "content": 0,
+    "subscribers": 0,
+    "sentMessages": 0,
+    "testDatabases": 0,
+    "newMigration": "20261109182932_CustomersMarketingAndContent",
+    "pendingModelChanges": false,
+    "existingDataCountsUnchanged": true
+  },
+  "security": {
+    "adminCredentialsUnchanged": true,
+    "newRealAdministrators": 0,
+    "realCustomerRecordsModified": 0,
+    "realCustomerMessagesSent": 0,
+    "guestOrdersRequireOwnershipProof": true,
+    "privateSsrDataExcluded": true,
+    "notificationProvider": "Disabled",
+    "transactionalEnabled": false,
+    "campaignsApproved": false,
+    "liveCheckoutEnabled": false,
+    "staticRateRequestsPerMinute": 600,
+    "publicApiRequestsPerMinute": 120
+  },
+  "services": {
+    "postgres": "healthy",
+    "redis": "healthy",
+    "garage": "healthy",
+    "api": "running",
+    "storefrontSsr": "running",
+    "readinessHttpStatus": 200
+  },
+  "performance": {
+    "tool": "Lighthouse 13.6.0",
+    "mobileTrials": [
+      {
+        "measuredAt": "2026-11-09T21:42:44.767Z",
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "lcpMs": 1784.5320000000002,
+        "cls": 0,
+        "tbtMs": 42,
+        "fcpMs": 862.532
+      },
+      {
+        "measuredAt": "2026-11-09T21:42:59.590Z",
+        "performance": 98,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "lcpMs": 1939.8595,
+        "cls": 0,
+        "tbtMs": 126,
+        "fcpMs": 873.8595
+      },
+      {
+        "measuredAt": "2026-11-09T21:43:14.354Z",
+        "performance": 91,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "lcpMs": 1952.9915,
+        "cls": 0,
+        "tbtMs": 346.0000000000001,
+        "fcpMs": 874.4915
+      }
+    ],
+    "mobileMedian": {
+      "performance": 98,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "lcpMs": 1939.8595,
+      "cls": 0,
+      "tbtMs": 126,
+      "fcpMs": 873.8595
+    },
+    "desktop": {
+      "measuredAt": "2026-11-09T21:43:29.264Z",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "lcpMs": 451.13800000000003,
+      "cls": 0,
+      "tbtMs": 0,
+      "fcpMs": 235.138
+    },
+    "httpFailures": 0,
+    "consoleErrors": 0,
+    "scope": "Local HTTPS homepage lab tests; no field INP claim",
+    "priorFailure": "phase-9-before-static-limiter-metrics.json"
+  },
+  "endToEnd": [
+    {
+      "device": "desktop",
+      "testOnly": true,
+      "customerAccount": true,
+      "addressSaved": true,
+      "wishlistSynchronized": true,
+      "authorizedOrder": "RP-000000000001",
+      "privateTracking": true,
+      "couponApplied": "TEST-ONLY-DESKTOP",
+      "total": 1200,
+      "bannerPublished": true,
+      "pagePublished": true,
+      "seoVerified": true,
+      "localNotifications": 2,
+      "realMessages": 0
+    },
+    {
+      "device": "mobile",
+      "testOnly": true,
+      "customerAccount": true,
+      "addressSaved": true,
+      "wishlistSynchronized": true,
+      "authorizedOrder": "RP-000000000002",
+      "privateTracking": true,
+      "couponApplied": "TEST-ONLY-MOBILE",
+      "total": 1200,
+      "bannerPublished": true,
+      "pagePublished": true,
+      "seoVerified": true,
+      "localNotifications": 4,
+      "realMessages": 0
+    }
+  ],
+  "urls": {
+    "storefront": "https://localhost:7080/",
+    "register": "https://localhost:7080/account/register",
+    "login": "https://localhost:7080/account/login",
+    "account": "https://localhost:7080/account",
+    "orders": "https://localhost:7080/account/orders",
+    "adminCustomers": "https://localhost:7080/admin/customers",
+    "discounts": "https://localhost:7080/admin/discounts",
+    "cms": "https://localhost:7080/admin/content/pages",
+    "site": "https://localhost:7080/admin/content/site",
+    "newsletter": "https://localhost:7080/admin/newsletter",
+    "notifications": "https://localhost:7080/admin/notifications",
+    "openapi": "https://localhost:7080/openapi/v1.json"
+  },
+  "remaining": [
+    "Owner-approved copy, legal policies, contact details and images",
+    "Approved production email/SMS provider; Disabled and encrypted local test adapters available",
+    "Account erasure requires retention review; request/review workflow implemented",
+    "Identity email changes, bulk subscriber imports and campaigns above the local 1000-recipient limit not configured",
+    "Storefront initial bundle warning remains",
+    "Live checkout intentionally disabled"
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "testOnly": true,
+  "measuredAt": "2026-11-10T07:18:38.644Z",
+  "hardware": {
+    "platform": "win32",
+    "cpu": "Intel(R) Core(TM) i7-14700HX",
+    "logicalCpus": 28,
+    "node": "v24.22.2"
+  },
+  "methodology": "Bounded loopback HTTPS Kestrel and production Angular SSR, disposable PostgreSQL with 5000 additional synthetic products. Warm process and query compilation; no external load generator, CDN, WAN, multi-host or field-performance claim. Nearest-rank latency percentiles; small sample p99 is approximate.",
+  "phases": [
+    {
+      "name": "homepage",
+      "requests": 20,
+      "concurrency": 2,
+      "p50Ms": 57.585000000000036,
+      "p95Ms": 66.94269999999995,
+      "p99Ms": 68.17060000000004,
+      "durationMs": 595.5129999999999,
+      "errorRate": 0,
+      "statuses": {
+        "200": 20
+      },
+      "averageResponseBytes": 75882
+    },
+    {
+      "name": "listing",
+      "requests": 60,
+      "concurrency": 4,
+      "p50Ms": 34.796100000000024,
+      "p95Ms": 44.3119999999999,
+      "p99Ms": 45.27340000000004,
+      "durationMs": 529.1983,
+      "errorRate": 0,
+      "statuses": {
+        "200": 60
+      },
+      "averageResponseBytes": 5686
+    },
+    {
+      "name": "search",
+      "requests": 60,
+      "concurrency": 4,
+      "p50Ms": 15.830500000000029,
+      "p95Ms": 17.063300000000027,
+      "p99Ms": 18.152599999999893,
+      "durationMs": 240.59040000000005,
+      "errorRate": 0,
+      "statuses": {
+        "200": 60
+      },
+      "averageResponseBytes": 430
+    },
+    {
+      "name": "product",
+      "requests": 60,
+      "concurrency": 4,
+      "p50Ms": 16.229100000000017,
+      "p95Ms": 18.28020000000015,
+      "p99Ms": 19.606399999999667,
+      "durationMs": 247.5551999999998,
+      "errorRate": 0,
+      "statuses": {
+        "200": 60
+      },
+      "averageResponseBytes": 1007
+    },
+    {
+      "name": "cart",
+      "requests": 60,
+      "concurrency": 4,
+      "p50Ms": 9.797000000000025,
+      "p95Ms": 11.82490000000007,
+      "p99Ms": 12.745400000000245,
+      "durationMs": 150.61519999999973,
+      "errorRate": 0,
+      "statuses": {
+        "200": 60
+      },
+      "averageResponseBytes": 411
+    },
+    {
+      "name": "checkout-quote",
+      "requests": 24,
+      "concurrency": 2,
+      "p50Ms": 16.961499999999887,
+      "p95Ms": 20.045700000000124,
+      "p99Ms": 20.707100000000082,
+      "durationMs": 207.58359999999993,
+      "errorRate": 0,
+      "statuses": {
+        "200": 24
+      },
+      "averageResponseBytes": 658
+    }
+  ],
+  "concurrentOrders": {
+    "requests": 16,
+    "concurrentClients": 8,
+    "initialStock": 6,
+    "uniqueOrders": 6,
+    "reserved": 6,
+    "onHand": 6,
+    "duplicateOrders": 0,
+    "oversoldUnits": 0,
+    "expectedStockConflicts": 4,
+    "p50Ms": 374.91740000000027,
+    "p95Ms": 458.06439999999975,
+    "p99Ms": 458.06439999999975
+  }
+}

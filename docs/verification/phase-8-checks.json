@@ -1,0 +1,126 @@
+{
+  "date": "2026-11-09",
+  "phase": 8,
+  "phase9Started": false,
+  "backend": {
+    "passed": 107,
+    "failed": 0,
+    "skipped": 0,
+    "newCases": 17,
+    "releaseBuild": true,
+    "warnings": 0,
+    "errors": 0
+  },
+  "browser": {
+    "orders": 2,
+    "shopping": 4,
+    "adminInventory": 4,
+    "catalog": 30,
+    "foundation": 20,
+    "totalPassed": 60,
+    "failed": 0,
+    "devices": [
+      "desktop",
+      "Pixel 7"
+    ],
+    "runtimeErrorsInVerifiedFlows": 0
+  },
+  "builds": {
+    "storefront": true,
+    "admin": true,
+    "initialStorefrontKB": 332.18,
+    "estimatedStorefrontTransferKB": 94.42,
+    "initialAdminKB": 299.99,
+    "warningBudgetKB": 300,
+    "hardLimitKB": 350
+  },
+  "database": {
+    "users": 1,
+    "products": 1,
+    "variants": 3,
+    "onHand": 0,
+    "reserved": 0,
+    "movements": 0,
+    "orders": 0,
+    "migrations": 8,
+    "zones": 0,
+    "codEntries": 0,
+    "configuredPolicy": 0,
+    "newMigration": "20261109173940_OrderFulfillmentAndCod",
+    "pendingModelChanges": false,
+    "existingDataCountsUnchanged": true,
+    "disposableDatabasesRemaining": 0
+  },
+  "activation": {
+    "serverApproval": false,
+    "publicCheckoutEnabled": false,
+    "actualPolicyConfigured": false,
+    "actualShippingZones": 0
+  },
+  "security": {
+    "administratorCredentialsChanged": false,
+    "realCustomerOrdersCreated": false,
+    "csrf": true,
+    "roleAuthorization": true,
+    "idempotentOrderActions": true,
+    "optimisticConcurrency": true,
+    "immutableSnapshotsAndLedgers": true,
+    "transactionalInventoryLifecycle": true,
+    "activeCheckoutConfigurationEditsValidated": true
+  },
+  "lighthouse": {
+    "mobileMedian": {
+      "performance": 98,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "lcpMs": 2459.8527499999996,
+      "cls": 0,
+      "tbtMs": 12,
+      "fcpMs": 667.81
+    },
+    "desktop": {
+      "measuredAt": "2026-11-09T18:04:27.827Z",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "lcpMs": 616.85625,
+      "cls": 0,
+      "tbtMs": 0,
+      "fcpMs": 179.97125
+    },
+    "scope": "Homepage lab measurements; no field INP claim"
+  },
+  "endToEnd": [
+    {
+      "device": "desktop",
+      "testOnly": true,
+      "number": "RP-000000000001",
+      "total": 1225,
+      "status": "Delivered",
+      "cod": "Collected",
+      "reconciled": true,
+      "inventoryCommitments": 1,
+      "duplicateActionsIgnored": true
+    },
+    {
+      "device": "mobile",
+      "testOnly": true,
+      "number": "RP-000000000002",
+      "total": 1225,
+      "status": "Delivered",
+      "cod": "Collected",
+      "reconciled": true,
+      "inventoryCommitments": 1,
+      "duplicateActionsIgnored": true
+    }
+  ],
+  "urls": {
+    "dashboard": "https://localhost:7080/admin/",
+    "orders": "https://localhost:7080/admin/orders",
+    "shipping": "https://localhost:7080/admin/shipping",
+    "cod": "https://localhost:7080/admin/cod",
+    "storefront": "http://localhost:4200/",
+    "checkout": "http://localhost:4200/checkout",
+    "openapi": "https://localhost:7080/openapi/v1.json"
+  }
+}

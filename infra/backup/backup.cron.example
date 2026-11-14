@@ -1,0 +1,5 @@
+# Proposed schedule, UTC. Install only on the approved backup host after a restore drill.
+# The operator must supply the secured environment/secrets to this wrapper.
+15 * * * * flock -n /run/lock/ripplers-backup.lock /opt/ripplers/run-backup backup
+30 2 * * 0 flock -n /run/lock/ripplers-backup.lock /opt/ripplers/run-backup check
+# Retention/pruning is a separate approved operation; never prune before successful checks.

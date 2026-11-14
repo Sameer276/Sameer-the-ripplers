@@ -1,0 +1,24 @@
+# Private collector preparation. Configure the approved OTLP backend separately.
+receivers:
+  otlp:
+    protocols:
+      grpc: { endpoint: '0.0.0.0:4317' }
+processors:
+  memory_limiter: { check_interval: 1s, limit_mib: 128 }
+  # Defense in depth: never retain request targets or query strings.
+  attributes/privacy:
+    actions:
+      - { key: url.full, action: delete }
+      - { key: url.query, action: delete }
+      - { key: http.target, action: delete }
+      - { key: client.address, action: delete }
+      - { key: network.peer.address, action: delete }
+  batch: { timeout: 5s, send_batch_size: 256 }
+exporters:
+  prometheus: { endpoint: '0.0.0.0:8889' }
+  # Traces are intentionally not exported until an approved backend/retention is selected.
+  debug: { verbosity: basic }
+service:
+  pipelines:
+    metrics: { receivers: [otlp], processors: [memory_limiter, attributes/privacy, batch], exporters: [prometheus] }
+    traces: { receivers: [otlp], processors: [memory_limiter, attributes/privacy, batch], exporters: [debug] }

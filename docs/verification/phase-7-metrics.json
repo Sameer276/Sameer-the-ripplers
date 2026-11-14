@@ -1,0 +1,85 @@
+{
+  "measuredAt": "2026-11-09T16:58:17.861Z",
+  "tool": "Lighthouse 13.6.0",
+  "platform": "win32",
+  "cpu": "Intel(R) Core(TM) i7-14700HX",
+  "node": "v24.11.1",
+  "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36 Edg/157.0.0.0",
+  "methodology": "Three fresh-browser cold-cache mobile trials and one desktop trial on the unchanged local homepage, with warm SSR/API processes and simulated mobile throttling. The application catalog was not seeded or modified. Checkout correctness and responsiveness are tested separately with isolated data. No field INP claim.",
+  "mobileSettings": {
+    "throttlingMethod": "simulate",
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "screenEmulation": {
+      "mobile": true,
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75,
+      "disabled": false
+    }
+  },
+  "pages": [
+    {
+      "name": "home",
+      "url": "http://localhost:4200/",
+      "mobile": [
+        {
+          "measuredAt": "2026-11-09T16:57:23.876Z",
+          "performance": 98,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 2462.644,
+          "cls": 0,
+          "tbtMs": 0,
+          "fcpMs": 665.1288
+        },
+        {
+          "measuredAt": "2026-11-09T16:57:37.463Z",
+          "performance": 97,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 2532.7087500000002,
+          "cls": 0,
+          "tbtMs": 0,
+          "fcpMs": 664.34175
+        },
+        {
+          "measuredAt": "2026-11-09T16:57:51.817Z",
+          "performance": 98,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 2457.9957499999996,
+          "cls": 0,
+          "tbtMs": 13,
+          "fcpMs": 665.79915
+        }
+      ],
+      "mobileMedian": {
+        "performance": 98,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "lcpMs": 2462.644,
+        "cls": 0,
+        "tbtMs": 0,
+        "fcpMs": 665.1288
+      },
+      "desktop": {
+        "measuredAt": "2026-11-09T16:58:06.207Z",
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "lcpMs": 656.82625,
+        "cls": 0,
+        "tbtMs": 0,
+        "fcpMs": 179.56525
+      }
+    }
+  ],
+  "rawReports": ".local/phase7-preview"
+}

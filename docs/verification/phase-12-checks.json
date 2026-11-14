@@ -1,0 +1,317 @@
+{
+  "reviewDate": "2026-11-12",
+  "timezone": "Asia/Karachi",
+  "measuredAt": "2026-11-11T21:30:19.224Z",
+  "phase": 12,
+  "scope": "Business configuration and unpublished policy preparation; no deployment or live activation",
+  "dataSafety": {
+    "existingCountsUnchanged": {
+      "users": 1,
+      "customers": 0,
+      "orders": 0,
+      "products": 1,
+      "variants": 3,
+      "onHand": 0,
+      "reserved": 0,
+      "movements": 0
+    },
+    "credentialsModified": false,
+    "realOrdersCreated": 0,
+    "unapprovedPoliciesPublished": 0
+  },
+  "database": {
+    "database": "ripplers",
+    "users": 1,
+    "customers": 0,
+    "orders": 0,
+    "products": 1,
+    "variants": 3,
+    "onHand": 0,
+    "reserved": 0,
+    "movements": 0,
+    "migrations": 10,
+    "checkoutEnabled": false,
+    "enabledShippingRates": 0,
+    "approvedShippingRates": 0,
+    "enabledCouriers": 0,
+    "enabledZones": 0,
+    "enabledCities": 0,
+    "content": [
+      {
+        "kind": "Page",
+        "slug": "cancellation-policy",
+        "published": false,
+        "archived": false,
+        "approvalPlaceholder": true
+      },
+      {
+        "kind": "Page",
+        "slug": "cash-on-delivery",
+        "published": false,
+        "archived": false,
+        "approvalPlaceholder": true
+      },
+      {
+        "kind": "Page",
+        "slug": "contact",
+        "published": false,
+        "archived": false,
+        "approvalPlaceholder": true
+      },
+      {
+        "kind": "Page",
+        "slug": "faq",
+        "published": false,
+        "archived": false,
+        "approvalPlaceholder": true
+      },
+      {
+        "kind": "Page",
+        "slug": "privacy-policy",
+        "published": false,
+        "archived": false,
+        "approvalPlaceholder": true
+      },
+      {
+        "kind": "Page",
+        "slug": "returns-exchanges",
+        "published": false,
+        "archived": false,
+        "approvalPlaceholder": true
+      },
+      {
+        "kind": "Page",
+        "slug": "shipping-policy",
+        "published": false,
+        "archived": false,
+        "approvalPlaceholder": true
+      },
+      {
+        "kind": "Page",
+        "slug": "terms-and-conditions",
+        "published": false,
+        "archived": false,
+        "approvalPlaceholder": true
+      },
+      {
+        "kind": "Site",
+        "slug": "main",
+        "published": false,
+        "archived": false,
+        "approvalPlaceholder": false
+      }
+    ],
+    "testDatabasesRemaining": 0
+  },
+  "migrations": {
+    "additionalRequired": false,
+    "pendingModelChanges": false,
+    "applied": 10,
+    "storage": "Existing ContentDocument JSON and ContentAsset; existing AuditLog events"
+  },
+  "preparation": {
+    "pages": 8,
+    "siteDrafts": 1,
+    "idempotent": true,
+    "existingDocumentsRetained": true
+  },
+  "backend": {
+    "passed": 159,
+    "failed": 0,
+    "skipped": 0,
+    "releaseBuildWarnings": 0,
+    "releaseBuildErrors": 0,
+    "log": ".local/phase12-backend-tests.log"
+  },
+  "browser": {
+    "uniqueCasesPassed": 76,
+    "failed": 0,
+    "suites": [
+      {
+        "name": "test",
+        "passed": 22,
+        "failed": 0,
+        "log": ".local/phase12-final-test.log"
+      },
+      {
+        "name": "test-catalog",
+        "passed": 30,
+        "failed": 0,
+        "log": ".local/phase12-final-test-catalog.log"
+      },
+      {
+        "name": "test-admin",
+        "passed": 8,
+        "failed": 0,
+        "log": ".local/phase12-final-test-admin.log"
+      },
+      {
+        "name": "test-shopping",
+        "passed": 4,
+        "failed": 0,
+        "log": ".local/phase12-final-test-shopping.log"
+      },
+      {
+        "name": "test-orders",
+        "passed": 4,
+        "failed": 0,
+        "log": ".local/phase12-final-test-orders.log"
+      },
+      {
+        "name": "test-engagement",
+        "passed": 4,
+        "failed": 0,
+        "log": ".local/phase12-final-test-engagement.log"
+      },
+      {
+        "name": "test-visual",
+        "passed": 4,
+        "failed": 0,
+        "log": ".local/phase12-final-test-visual.log"
+      }
+    ],
+    "catalogAndAdminRerunAfterFinalSeoCorrection": true,
+    "visual": [
+      {
+        "project": "desktop",
+        "width": 1440,
+        "states": 34,
+        "violations": 0,
+        "overflows": 0,
+        "brokenImages": 0,
+        "consoleErrors": 0
+      },
+      {
+        "project": "mobile",
+        "width": 390,
+        "states": 36,
+        "violations": 0,
+        "overflows": 0,
+        "brokenImages": 0,
+        "consoleErrors": 0
+      },
+      {
+        "project": "narrow",
+        "width": 320,
+        "states": 36,
+        "violations": 0,
+        "overflows": 0,
+        "brokenImages": 0,
+        "consoleErrors": 0
+      },
+      {
+        "project": "tablet",
+        "width": 768,
+        "states": 34,
+        "violations": 0,
+        "overflows": 0,
+        "brokenImages": 0,
+        "consoleErrors": 0
+      }
+    ],
+    "visualStates": 140,
+    "cmsEditorAndBusinessAxeChecksPassed": true,
+    "channel": "msedge"
+  },
+  "builds": {
+    "storefront": {
+      "passed": true,
+      "ssr": true,
+      "initialRawKB": 336.52,
+      "estimatedTransferKB": 96.47
+    },
+    "admin": {
+      "passed": true,
+      "initialRawKB": 305.56,
+      "estimatedTransferKB": 85.85
+    },
+    "warningBudgetKB": 300,
+    "budgetsUnchanged": true,
+    "log": ".local/phase12-production-builds.log",
+    "newLighthouseMeasurement": false
+  },
+  "publicPreview": {
+    "measuredAt": "2026-11-11T21:26:50.791Z",
+    "origin": "https://localhost:7080",
+    "readOnly": true,
+    "checks": [
+      {
+        "device": "desktop",
+        "width": 1440,
+        "tlsVerified": true,
+        "homepageStatus": 200,
+        "unpublishedApiPages": [
+          "shipping-policy",
+          "returns-exchanges",
+          "privacy-policy",
+          "terms-and-conditions",
+          "cash-on-delivery",
+          "cancellation-policy",
+          "contact",
+          "faq"
+        ],
+        "unpublishedApiStatus": 404,
+        "contactAndFaqStatus": 404,
+        "unpublishedDraftBodyLeaked": false,
+        "unpublishedRobots": "noindex,follow",
+        "mobileFaqNavigationVerified": false,
+        "liveCheckoutEnabled": false,
+        "enabledCities": 0,
+        "anonymousShippingStatus": 401,
+        "pageErrors": []
+      },
+      {
+        "device": "mobile",
+        "width": 390,
+        "tlsVerified": true,
+        "homepageStatus": 200,
+        "unpublishedApiPages": [
+          "shipping-policy",
+          "returns-exchanges",
+          "privacy-policy",
+          "terms-and-conditions",
+          "cash-on-delivery",
+          "cancellation-policy",
+          "contact",
+          "faq"
+        ],
+        "unpublishedApiStatus": 404,
+        "contactAndFaqStatus": 404,
+        "unpublishedDraftBodyLeaked": false,
+        "unpublishedRobots": "noindex,follow",
+        "mobileFaqNavigationVerified": true,
+        "liveCheckoutEnabled": false,
+        "enabledCities": 0,
+        "anonymousShippingStatus": 401,
+        "pageErrors": []
+      }
+    ]
+  },
+  "urls": {
+    "business": "https://localhost:7080/admin/settings/business",
+    "policies": "https://localhost:7080/admin/content/pages",
+    "site": "https://localhost:7080/admin/content/site",
+    "banners": "https://localhost:7080/admin/content/banners",
+    "storefront": "https://localhost:7080/",
+    "directSsr": "http://localhost:4200/"
+  },
+  "screenshots": [
+    "docs/visual-qa/phase-12/business-draft-desktop.png",
+    "docs/visual-qa/phase-12/business-draft-mobile.png",
+    "docs/visual-qa/phase-12/contact-awaiting-desktop.png",
+    "docs/visual-qa/phase-12/contact-awaiting-mobile.png",
+    "docs/visual-qa/phase-12/faq-awaiting-desktop.png",
+    "docs/visual-qa/phase-12/faq-awaiting-mobile.png",
+    "docs/visual-qa/phase-12/policy-editor-desktop.png",
+    "docs/visual-qa/phase-12/policy-editor-mobile.png"
+  ],
+  "remainingApprovals": [
+    "Owner/legal-reviewed policies",
+    "Verified business contact/address/hours/social profiles",
+    "Original logo/favicon/campaign/product assets and approved copy",
+    "Actual courier coverage, weight/COD rates and delivery windows",
+    "Production notification provider integration and verified delivery",
+    "Hosting/domain/TLS, backups/recovery, monitoring and remote CI evidence",
+    "Separate deployment and checkout activation authorization"
+  ]
+}

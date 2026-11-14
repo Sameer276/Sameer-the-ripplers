@@ -1,0 +1,93 @@
+name: the-ripplers
+services:
+  postgres:
+    image: ripplers-postgres:phase10
+    build: { context: ., dockerfile: infra/docker/postgres.Dockerfile }
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-ripplers}
+      POSTGRES_USER: ${POSTGRES_USER:-ripplers}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Generate .env using scripts/init-dev.ps1}
+    ports: ["127.0.0.1:5432:5432"]
+    volumes: ["postgres-data:/var/lib/postgresql"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  redis:
+    image: ripplers-redis:phase10
+    build: { context: ., dockerfile: infra/docker/redis.Dockerfile }
+    environment:
+      REDIS_PASSWORD: ${REDIS_PASSWORD:?Generate .env using scripts/init-dev.ps1}
+    command: ["sh", "-c", "exec redis-server --appendonly yes --requirepass \"$$REDIS_PASSWORD\""]
+    ports: ["127.0.0.1:6379:6379"]
+    volumes: ["redis-data:/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "redis-cli --no-auth-warning -a \"$$REDIS_PASSWORD\" ping | grep -q PONG"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  storage:
+    image: dxflrs/garage:v2.5.0
+    command: /garage server --single-node --default-bucket
+    environment:
+      GARAGE_RPC_SECRET: ${GARAGE_RPC_SECRET:?Generate .env using scripts/init-dev.ps1}
+      GARAGE_ADMIN_TOKEN: ${GARAGE_ADMIN_TOKEN:?Generate .env using scripts/init-dev.ps1}
+      GARAGE_DEFAULT_ACCESS_KEY: ${GARAGE_DEFAULT_ACCESS_KEY:?Generate .env using scripts/init-dev.ps1}
+      GARAGE_DEFAULT_SECRET_KEY: ${GARAGE_DEFAULT_SECRET_KEY:?Generate .env using scripts/init-dev.ps1}
+      GARAGE_DEFAULT_BUCKET: ripplers-media
+      GARAGE_LOG_FORMAT: json
+    ports: ["127.0.0.1:3900:3900", "127.0.0.1:3903:3903"]
+    volumes:
+      - ./infra/garage/garage.toml:/etc/garage.toml:ro
+      - storage-data:/var/lib/garage
+    healthcheck:
+      test: ["CMD", "/garage", "status"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  api:
+    build:
+      context: .
+      dockerfile: infra/docker/api.Dockerfile
+    profiles: ["app"]
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ASPNETCORE_HTTP_PORTS: 8080
+      ConnectionStrings__Postgres: Host=postgres;Database=${POSTGRES_DB:-ripplers};Username=${POSTGRES_USER:-ripplers};Password=${POSTGRES_PASSWORD};Timeout=3
+      ConnectionStrings__Redis: redis:6379,password=${REDIS_PASSWORD},abortConnect=false
+      ObjectStorage__HealthEndpoint: http://storage:3903/health
+      ObjectStorage__ServiceUrl: http://storage:3900
+      ObjectStorage__AccessKey: ${GARAGE_DEFAULT_ACCESS_KEY}
+      ObjectStorage__SecretKey: ${GARAGE_DEFAULT_SECRET_KEY}
+      ObjectStorage__Region: garage
+      ObjectStorage__Bucket: ripplers-media
+      Catalog__MediaBaseUrl: http://localhost:5080/api/v1/catalog/assets
+    ports: ["127.0.0.1:5080:8080"]
+    volumes: ["api-key-data:/var/lib/ripplers/keys"]
+    depends_on:
+      postgres: { condition: service_healthy }
+      redis: { condition: service_healthy }
+      storage: { condition: service_healthy }
+  storefront:
+    build:
+      context: .
+      dockerfile: infra/docker/storefront.Dockerfile
+    profiles: ["app"]
+    environment:
+      PORT: 4000
+      API_ORIGIN: http://api:8080
+    ports: ["127.0.0.1:4200:4000"]
+    depends_on: [api]
+  admin:
+    build:
+      context: .
+      dockerfile: infra/docker/admin.Dockerfile
+    profiles: ["app"]
+    ports: ["127.0.0.1:4201:8080"]
+    depends_on: [api]
+volumes:
+  api-key-data:
+  postgres-data:
+  redis-data:
+  storage-data:

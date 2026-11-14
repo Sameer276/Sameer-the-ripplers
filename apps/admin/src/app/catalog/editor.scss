@@ -1,0 +1,7 @@
+.media-tile{min-width:0;display:grid;gap:9px}.media-tile img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;background:#f4f4f0;border-radius:8px}.media-tile label{font-size:11px}.media-tile input{font-size:11px;min-height:34px;padding:7px}.variant-card>h2{background:#f7f8f4;border-radius:7px;padding:10px 12px;margin-bottom:20px}.variant-card details{border-top:1px solid #e6e8e1;margin-top:18px;padding-top:15px}.variant-card summary{cursor:pointer;font-size:12px;margin-bottom:16px}.inventory-lines{border:1px solid #e5e8df;padding:15px;border-radius:9px;display:grid;gap:13px}.seo-preview{border-top:1px solid #e7e9e2;padding-top:14px}.seo-preview h3{color:#23479c;font-weight:400}.save-bar{position:sticky;bottom:0;z-index:10;background:#fff;border:1px solid #d8ddd0;box-shadow:0 -3px 15px #18221108;display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-radius:10px;margin-top:24px;font-size:12px}@media(max-width:600px){.save-bar{bottom:8px}}
+
+@media(max-width:1000px){.product-editor-grid>.stack{display:contents}}
+
+@media(max-width:1000px){.product-editor-grid>.organization>section:first-child{grid-row:2}}
+
+@media(max-width:1000px){.product-editor-grid>.organization>section:nth-child(2){grid-row:3}}

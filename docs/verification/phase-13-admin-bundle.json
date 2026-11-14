@@ -1,0 +1,71 @@
+{
+  "measuredAt": "2026-11-12T23:05:23.683Z",
+  "method": "Angular production esbuild stats; static browser import graph from main, excluding lazy imports, CSS and server outputs.",
+  "initialJavaScriptBytes": 298388,
+  "chunks": [
+    {
+      "name": "main-NE6JEE7Z.js",
+      "bytes": 12458
+    },
+    {
+      "name": "chunk-NQ6K5GZP.js",
+      "bytes": 3001
+    },
+    {
+      "name": "chunk-XNIZN4G4.js",
+      "bytes": 108972
+    },
+    {
+      "name": "chunk-BGTLLLWL.js",
+      "bytes": 173957
+    }
+  ],
+  "contributions": [
+    {
+      "name": "@angular/core",
+      "bytes": 128042
+    },
+    {
+      "name": "@angular/router",
+      "bytes": 75970
+    },
+    {
+      "name": "@angular/common",
+      "bytes": 43709
+    },
+    {
+      "name": "rxjs",
+      "bytes": 18733
+    },
+    {
+      "name": "application",
+      "bytes": 14777
+    },
+    {
+      "name": "@angular/platform-browser",
+      "bytes": 11572
+    },
+    {
+      "name": "tslib",
+      "bytes": 1905
+    }
+  ],
+  "applicationInputs": [
+    {
+      "path": "apps/admin/src/app/app.ts",
+      "bytes": 8342
+    },
+    {
+      "path": "apps/admin/src/app/app.routes.ts",
+      "bytes": 3547
+    },
+    {
+      "path": "apps/admin/src/main.ts",
+      "bytes": 120
+    },
+    {
+      "path": "apps/admin/src/app/auth/session.ts",
+      "bytes": 2768
+    }
+  ]
+}

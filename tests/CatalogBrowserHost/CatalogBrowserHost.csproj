@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><IsTestProject>false</IsTestProject></PropertyGroup>
+  <ItemGroup><ProjectReference Include="../TheRipplers.Api.Tests/TheRipplers.Api.Tests.csproj" /></ItemGroup>
+</Project>

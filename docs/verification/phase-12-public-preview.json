@@ -1,0 +1,57 @@
+{
+  "measuredAt": "2026-11-11T21:26:50.791Z",
+  "origin": "https://localhost:7080",
+  "readOnly": true,
+  "checks": [
+    {
+      "device": "desktop",
+      "width": 1440,
+      "tlsVerified": true,
+      "homepageStatus": 200,
+      "unpublishedApiPages": [
+        "shipping-policy",
+        "returns-exchanges",
+        "privacy-policy",
+        "terms-and-conditions",
+        "cash-on-delivery",
+        "cancellation-policy",
+        "contact",
+        "faq"
+      ],
+      "unpublishedApiStatus": 404,
+      "contactAndFaqStatus": 404,
+      "unpublishedDraftBodyLeaked": false,
+      "unpublishedRobots": "noindex,follow",
+      "mobileFaqNavigationVerified": false,
+      "liveCheckoutEnabled": false,
+      "enabledCities": 0,
+      "anonymousShippingStatus": 401,
+      "pageErrors": []
+    },
+    {
+      "device": "mobile",
+      "width": 390,
+      "tlsVerified": true,
+      "homepageStatus": 200,
+      "unpublishedApiPages": [
+        "shipping-policy",
+        "returns-exchanges",
+        "privacy-policy",
+        "terms-and-conditions",
+        "cash-on-delivery",
+        "cancellation-policy",
+        "contact",
+        "faq"
+      ],
+      "unpublishedApiStatus": 404,
+      "contactAndFaqStatus": 404,
+      "unpublishedDraftBodyLeaked": false,
+      "unpublishedRobots": "noindex,follow",
+      "mobileFaqNavigationVerified": true,
+      "liveCheckoutEnabled": false,
+      "enabledCities": 0,
+      "anonymousShippingStatus": 401,
+      "pageErrors": []
+    }
+  ]
+}

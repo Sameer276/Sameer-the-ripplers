@@ -1,0 +1,24 @@
+# Proposed thresholds; wire to an approved private Prometheus/Alertmanager setup.
+groups:
+  - name: ripplers
+    rules:
+      - alert: RipplersElevatedServerErrors
+        expr: sum(rate(ripplers_request_duration_seconds_count{http_response_status_code=~"5.."}[5m])) / clamp_min(sum(rate(ripplers_request_duration_seconds_count[5m])), 0.001) > 0.02
+        for: 5m
+        labels: { severity: warning }
+        annotations: { summary: 'More than 2% API requests are failing.' }
+      - alert: RipplersApiSlow
+        expr: histogram_quantile(0.95, sum by (le) (rate(ripplers_request_duration_seconds_bucket[5m]))) > 1
+        for: 10m
+        labels: { severity: warning }
+        annotations: { summary: 'API p95 latency exceeds proposed one-second threshold.' }
+      - alert: RipplersBackgroundWorkerErrors
+        expr: sum by (worker) (increase(ripplers_worker_failures_total[5m])) > 2
+        for: 5m
+        labels: { severity: warning }
+        annotations: { summary: 'A background worker repeatedly failed.' }
+      - alert: RipplersBackgroundWorkerStale
+        expr: ripplers_worker_last_success_age_seconds > 90
+        for: 2m
+        labels: { severity: warning }
+        annotations: { summary: 'A registered background worker has not completed a batch recently.' }

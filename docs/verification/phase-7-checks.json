@@ -1,0 +1,98 @@
+{
+  "date": "2026-11-09",
+  "timezone": "Asia/Karachi",
+  "phase": 7,
+  "phase8Started": false,
+  "backend": {
+    "passed": 90,
+    "failed": 0,
+    "skipped": 0,
+    "newCases": 32,
+    "releaseBuild": true,
+    "warnings": 0,
+    "errors": 0
+  },
+  "browser": {
+    "shopping": 4,
+    "adminInventory": 4,
+    "catalog": 30,
+    "foundation": 20,
+    "totalPassed": 58,
+    "failed": 0,
+    "devices": [
+      "desktop",
+      "Pixel 7"
+    ]
+  },
+  "builds": {
+    "storefront": true,
+    "admin": true,
+    "initialStorefrontKB": 332.18,
+    "estimatedStorefrontTransferKB": 94.43,
+    "initialAdminKB": 297.83,
+    "budgetWarningKB": 300,
+    "hardLimitKB": 350
+  },
+  "database": {
+    "migrationsApplied": 7,
+    "newMigration": "20261109160749_ShoppingAndCodCheckout",
+    "applicationAdministrators": 1,
+    "applicationProducts": 1,
+    "applicationVariants": 3,
+    "applicationOnHand": 0,
+    "applicationReserved": 0,
+    "applicationMovements": 0,
+    "realCustomerOrders": 0,
+    "shippingRates": 0,
+    "checkoutPolicyConfigured": false,
+    "existingDataUnchanged": true,
+    "automatedFixtureDatabasesRemaining": 0,
+    "interactivePreviewUsesSeparateDisposableDatabase": true
+  },
+  "security": {
+    "serverOwnedTotals": true,
+    "csrfAndOriginValidation": true,
+    "privateOrderScope": true,
+    "inventoryReservedTransactionally": true,
+    "pendingExpiryCancelsOrder": true,
+    "idempotentOrderReplay": true,
+    "privateDataExcludedFromSsr": true,
+    "administratorCredentialsChanged": false
+  },
+  "urls": {
+    "storefront": "http://localhost:4200/",
+    "cart": "http://localhost:4200/cart",
+    "checkout": "http://localhost:4200/checkout",
+    "admin": "https://localhost:7080/admin/login",
+    "apiDocumentation": "https://localhost:7080/openapi/v1.json",
+    "testConfirmation": "http://localhost:4300/order-confirmation/RP-000000000001"
+  },
+  "lighthouse": {
+    "mobileMedian": {
+      "performance": 98,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "lcpMs": 2462.644,
+      "cls": 0,
+      "tbtMs": 0,
+      "fcpMs": 665.1288
+    },
+    "desktop": {
+      "measuredAt": "2026-11-09T16:58:06.207Z",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "lcpMs": 656.82625,
+      "cls": 0,
+      "tbtMs": 0,
+      "fcpMs": 179.56525
+    },
+    "scope": "Homepage lab measurements only; no field INP claim"
+  },
+  "preview": {
+    "testOnly": true,
+    "confirmation": "http://localhost:4300/order-confirmation/RP-000000000001",
+    "requiresPreviewBrowserCookie": true,
+    "stopCommand": "Set-Content -LiteralPath .local/shopping-preview.stop -Value stop"
+  }
+}

@@ -1,0 +1,3521 @@
+{
+  "measuredAt": "2026-11-10T18:09:23.080Z",
+  "browser": "Microsoft Edge, Playwright Chromium engine",
+  "realBrowser": true,
+  "isolatedAuthenticatedData": true,
+  "noCredentialCaptures": true,
+  "axes": "axe-core 4.14.0: wcag2a, wcag2aa, wcag21aa, best-practice",
+  "before": {
+    "projects": [
+      {
+        "name": "desktop",
+        "pages": 32,
+        "violations": 37,
+        "affectedPages": 31,
+        "overflow": 0,
+        "brokenImages": [],
+        "consoleErrors": [],
+        "incompleteManualChecks": [
+          {
+            "name": "home",
+            "checks": [
+              {
+                "id": "aria-prohibited-attr",
+                "nodes": 1
+              },
+              {
+                "id": "color-contrast",
+                "nodes": 11
+              }
+            ]
+          },
+          {
+            "name": "search",
+            "checks": [
+              {
+                "id": "aria-prohibited-attr",
+                "nodes": 1
+              },
+              {
+                "id": "color-contrast",
+                "nodes": 1
+              }
+            ]
+          },
+          {
+            "name": "product-listing",
+            "checks": [
+              {
+                "id": "aria-prohibited-attr",
+                "nodes": 1
+              },
+              {
+                "id": "color-contrast",
+                "nodes": 1
+              }
+            ]
+          },
+          {
+            "name": "product-details",
+            "checks": [
+              {
+                "id": "color-contrast",
+                "nodes": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "tablet",
+        "pages": 32,
+        "violations": 37,
+        "affectedPages": 31,
+        "overflow": 0,
+        "brokenImages": [],
+        "consoleErrors": [],
+        "incompleteManualChecks": [
+          {
+            "name": "admin-products",
+            "checks": [
+              {
+                "id": "color-contrast",
+                "nodes": 5
+              }
+            ]
+          },
+          {
+            "name": "admin-inventory",
+            "checks": [
+              {
+                "id": "color-contrast",
+                "nodes": 2
+              }
+            ]
+          },
+          {
+            "name": "home",
+            "checks": [
+              {
+                "id": "aria-prohibited-attr",
+                "nodes": 1
+              },
+              {
+                "id": "color-contrast",
+                "nodes": 12
+              }
+            ]
+          },
+          {
+            "name": "search",
+            "checks": [
+              {
+                "id": "aria-prohibited-attr",
+                "nodes": 1
+              },
+              {
+                "id": "color-contrast",
+                "nodes": 2
+              }
+            ]
+          },
+          {
+            "name": "product-listing",
+            "checks": [
+              {
+                "id": "aria-prohibited-attr",
+                "nodes": 1
+              },
+              {
+                "id": "color-contrast",
+                "nodes": 2
+              }
+            ]
+          },
+          {
+            "name": "product-details",
+            "checks": [
+              {
+                "id": "color-contrast",
+                "nodes": 1
+              }
+            ]
+          },
+          {
+            "name": "cart-drawer",
+            "checks": [
+              {
+                "id": "color-contrast",
+                "nodes": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "mobile",
+        "pages": 34,
+        "violations": 41,
+        "affectedPages": 32,
+        "overflow": 0,
+        "brokenImages": [],
+        "consoleErrors": [],
+        "incompleteManualChecks": [
+          {
+            "name": "admin-products",
+            "checks": [
+              {
+                "id": "color-contrast",
+                "nodes": 8
+              }
+            ]
+          },
+          {
+            "name": "admin-inventory",
+            "checks": [
+              {
+                "id": "color-contrast",
+                "nodes": 6
+              }
+            ]
+          },
+          {
+            "name": "admin-orders-empty",
+            "checks": [
+              {
+                "id": "color-contrast",
+                "nodes": 6
+              }
+            ]
+          },
+          {
+            "name": "admin-cod",
+            "checks": [
+              {
+                "id": "color-contrast",
+                "nodes": 6
+              }
+            ]
+          },
+          {
+            "name": "home",
+            "checks": [
+              {
+                "id": "aria-prohibited-attr",
+                "nodes": 1
+              },
+              {
+                "id": "color-contrast",
+                "nodes": 11
+              }
+            ]
+          },
+          {
+            "name": "search",
+            "checks": [
+              {
+                "id": "aria-prohibited-attr",
+                "nodes": 1
+              },
+              {
+                "id": "color-contrast",
+                "nodes": 2
+              }
+            ]
+          },
+          {
+            "name": "product-listing",
+            "checks": [
+              {
+                "id": "aria-prohibited-attr",
+                "nodes": 1
+              },
+              {
+                "id": "color-contrast",
+                "nodes": 2
+              }
+            ]
+          },
+          {
+            "name": "filters-open",
+            "checks": [
+              {
+                "id": "aria-prohibited-attr",
+                "nodes": 1
+              },
+              {
+                "id": "color-contrast",
+                "nodes": 2
+              }
+            ]
+          },
+          {
+            "name": "product-details",
+            "checks": [
+              {
+                "id": "color-contrast",
+                "nodes": 1
+              }
+            ]
+          },
+          {
+            "name": "admin-orders",
+            "checks": [
+              {
+                "id": "color-contrast",
+                "nodes": 9
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "narrow",
+        "pages": 34,
+        "violations": 41,
+        "affectedPages": 32,
+        "overflow": 0,
+        "brokenImages": [],
+        "consoleErrors": [],
+        "incompleteManualChecks": [
+          {
+            "name": "admin-products",
+            "checks": [
+              {
+                "id": "color-contrast",
+                "nodes": 8
+              }
+            ]
+          },
+          {
+            "name": "admin-inventory",
+            "checks": [
+              {
+                "id": "color-contrast",
+                "nodes": 8
+              }
+            ]
+          },
+          {
+            "name": "home",
+            "checks": [
+              {
+                "id": "aria-prohibited-attr",
+                "nodes": 1
+              },
+              {
+                "id": "color-contrast",
+                "nodes": 12
+              }
+            ]
+          },
+          {
+            "name": "search",
+            "checks": [
+              {
+                "id": "aria-prohibited-attr",
+                "nodes": 1
+              },
+              {
+                "id": "color-contrast",
+                "nodes": 2
+              }
+            ]
+          },
+          {
+            "name": "product-listing",
+            "checks": [
+              {
+                "id": "aria-prohibited-attr",
+                "nodes": 1
+              },
+              {
+                "id": "color-contrast",
+                "nodes": 2
+              }
+            ]
+          },
+          {
+            "name": "filters-open",
+            "checks": [
+              {
+                "id": "aria-prohibited-attr",
+                "nodes": 1
+              },
+              {
+                "id": "color-contrast",
+                "nodes": 2
+              }
+            ]
+          },
+          {
+            "name": "product-details",
+            "checks": [
+              {
+                "id": "color-contrast",
+                "nodes": 1
+              }
+            ]
+          },
+          {
+            "name": "cart-drawer",
+            "checks": [
+              {
+                "id": "color-contrast",
+                "nodes": 1
+              }
+            ]
+          },
+          {
+            "name": "admin-orders",
+            "checks": [
+              {
+                "id": "color-contrast",
+                "nodes": 3
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "screensChecked": 132,
+    "rules": [
+      "color-contrast",
+      "empty-table-header",
+      "region",
+      "heading-order",
+      "scrollable-region-focusable"
+    ]
+  },
+  "after": {
+    "projects": [
+      {
+        "name": "desktop",
+        "pages": 33,
+        "violations": 0,
+        "affectedPages": 0,
+        "overflow": 0,
+        "brokenImages": [],
+        "consoleErrors": [],
+        "incompleteManualChecks": [
+          {
+            "name": "home",
+            "checks": [
+              {
+                "id": "aria-prohibited-attr",
+                "nodes": 1
+              },
+              {
+                "id": "color-contrast",
+                "nodes": 11
+              }
+            ]
+          },
+          {
+            "name": "search",
+            "checks": [
+              {
+                "id": "aria-prohibited-attr",
+                "nodes": 1
+              },
+              {
+                "id": "color-contrast",
+                "nodes": 1
+              }
+            ]
+          },
+          {
+            "name": "product-listing",
+            "checks": [
+              {
+                "id": "aria-prohibited-attr",
+                "nodes": 1
+              },
+              {
+                "id": "color-contrast",
+                "nodes": 1
+              }
+            ]
+          },
+          {
+            "name": "product-details",
+            "checks": [
+              {
+                "id": "color-contrast",
+                "nodes": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "tablet",
+        "pages": 33,
+        "violations": 0,
+        "affectedPages": 0,
+        "overflow": 0,
+        "brokenImages": [],
+        "consoleErrors": [],
+        "incompleteManualChecks": [
+          {
+            "name": "admin-products",
+            "checks": [
+              {
+                "id": "color-contrast",
+                "nodes": 5
+              }
+            ]
+          },
+          {
+            "name": "home",
+            "checks": [
+              {
+                "id": "aria-prohibited-attr",
+                "nodes": 1
+              },
+              {
+                "id": "color-contrast",
+                "nodes": 12
+              }
+            ]
+          },
+          {
+            "name": "search",
+            "checks": [
+              {
+                "id": "aria-prohibited-attr",
+                "nodes": 1
+              },
+              {
+                "id": "color-contrast",
+                "nodes": 2
+              }
+            ]
+          },
+          {
+            "name": "product-listing",
+            "checks": [
+              {
+                "id": "aria-prohibited-attr",
+                "nodes": 1
+              },
+              {
+                "id": "color-contrast",
+                "nodes": 2
+              }
+            ]
+          },
+          {
+            "name": "product-details",
+            "checks": [
+              {
+                "id": "color-contrast",
+                "nodes": 1
+              }
+            ]
+          },
+          {
+            "name": "cart-drawer",
+            "checks": [
+              {
+                "id": "color-contrast",
+                "nodes": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "mobile",
+        "pages": 35,
+        "violations": 0,
+        "affectedPages": 0,
+        "overflow": 0,
+        "brokenImages": [],
+        "consoleErrors": [],
+        "incompleteManualChecks": [
+          {
+            "name": "admin-product-edit",
+            "checks": [
+              {
+                "id": "aria-valid-attr-value",
+                "nodes": 1
+              }
+            ]
+          },
+          {
+            "name": "admin-dashboard",
+            "checks": [
+              {
+                "id": "aria-valid-attr-value",
+                "nodes": 1
+              }
+            ]
+          },
+          {
+            "name": "admin-product-editor",
+            "checks": [
+              {
+                "id": "aria-valid-attr-value",
+                "nodes": 1
+              }
+            ]
+          },
+          {
+            "name": "admin-products",
+            "checks": [
+              {
+                "id": "aria-valid-attr-value",
+                "nodes": 1
+              },
+              {
+                "id": "color-contrast",
+                "nodes": 8
+              }
+            ]
+          },
+          {
+            "name": "admin-inventory",
+            "checks": [
+              {
+                "id": "aria-valid-attr-value",
+                "nodes": 1
+              },
+              {
+                "id": "color-contrast",
+                "nodes": 6
+              }
+            ]
+          },
+          {
+            "name": "admin-orders-empty",
+            "checks": [
+              {
+                "id": "aria-valid-attr-value",
+                "nodes": 1
+              },
+              {
+                "id": "color-contrast",
+                "nodes": 4
+              }
+            ]
+          },
+          {
+            "name": "admin-shipping",
+            "checks": [
+              {
+                "id": "aria-valid-attr-value",
+                "nodes": 1
+              }
+            ]
+          },
+          {
+            "name": "admin-cod",
+            "checks": [
+              {
+                "id": "aria-valid-attr-value",
+                "nodes": 1
+              },
+              {
+                "id": "color-contrast",
+                "nodes": 4
+              }
+            ]
+          },
+          {
+            "name": "admin-customers",
+            "checks": [
+              {
+                "id": "aria-valid-attr-value",
+                "nodes": 1
+              }
+            ]
+          },
+          {
+            "name": "admin-discounts",
+            "checks": [
+              {
+                "id": "aria-valid-attr-value",
+                "nodes": 1
+              }
+            ]
+          },
+          {
+            "name": "admin-cms",
+            "checks": [
+              {
+                "id": "aria-valid-attr-value",
+                "nodes": 1
+              }
+            ]
+          },
+          {
+            "name": "admin-banners",
+            "checks": [
+              {
+                "id": "aria-valid-attr-value",
+                "nodes": 1
+              }
+            ]
+          },
+          {
+            "name": "admin-navigation",
+            "checks": [
+              {
+                "id": "aria-valid-attr-value",
+                "nodes": 1
+              }
+            ]
+          },
+          {
+            "name": "admin-newsletter",
+            "checks": [
+              {
+                "id": "aria-valid-attr-value",
+                "nodes": 1
+              }
+            ]
+          },
+          {
+            "name": "admin-notifications",
+            "checks": [
+              {
+                "id": "aria-valid-attr-value",
+                "nodes": 1
+              }
+            ]
+          },
+          {
+            "name": "home",
+            "checks": [
+              {
+                "id": "aria-prohibited-attr",
+                "nodes": 1
+              },
+              {
+                "id": "color-contrast",
+                "nodes": 11
+              }
+            ]
+          },
+          {
+            "name": "search",
+            "checks": [
+              {
+                "id": "aria-prohibited-attr",
+                "nodes": 1
+              },
+              {
+                "id": "color-contrast",
+                "nodes": 2
+              }
+            ]
+          },
+          {
+            "name": "product-listing",
+            "checks": [
+              {
+                "id": "aria-prohibited-attr",
+                "nodes": 1
+              },
+              {
+                "id": "color-contrast",
+                "nodes": 2
+              }
+            ]
+          },
+          {
+            "name": "filters-open",
+            "checks": [
+              {
+                "id": "aria-prohibited-attr",
+                "nodes": 1
+              },
+              {
+                "id": "color-contrast",
+                "nodes": 2
+              }
+            ]
+          },
+          {
+            "name": "product-details",
+            "checks": [
+              {
+                "id": "color-contrast",
+                "nodes": 1
+              }
+            ]
+          },
+          {
+            "name": "admin-orders",
+            "checks": [
+              {
+                "id": "aria-valid-attr-value",
+                "nodes": 1
+              },
+              {
+                "id": "color-contrast",
+                "nodes": 6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "narrow",
+        "pages": 35,
+        "violations": 0,
+        "affectedPages": 0,
+        "overflow": 0,
+        "brokenImages": [],
+        "consoleErrors": [],
+        "incompleteManualChecks": [
+          {
+            "name": "admin-product-edit",
+            "checks": [
+              {
+                "id": "aria-valid-attr-value",
+                "nodes": 1
+              }
+            ]
+          },
+          {
+            "name": "admin-dashboard",
+            "checks": [
+              {
+                "id": "aria-valid-attr-value",
+                "nodes": 1
+              }
+            ]
+          },
+          {
+            "name": "admin-product-editor",
+            "checks": [
+              {
+                "id": "aria-valid-attr-value",
+                "nodes": 1
+              }
+            ]
+          },
+          {
+            "name": "admin-products",
+            "checks": [
+              {
+                "id": "aria-valid-attr-value",
+                "nodes": 1
+              },
+              {
+                "id": "color-contrast",
+                "nodes": 8
+              }
+            ]
+          },
+          {
+            "name": "admin-inventory",
+            "checks": [
+              {
+                "id": "aria-valid-attr-value",
+                "nodes": 1
+              },
+              {
+                "id": "color-contrast",
+                "nodes": 8
+              }
+            ]
+          },
+          {
+            "name": "admin-orders-empty",
+            "checks": [
+              {
+                "id": "aria-valid-attr-value",
+                "nodes": 1
+              },
+              {
+                "id": "color-contrast",
+                "nodes": 9
+              }
+            ]
+          },
+          {
+            "name": "admin-shipping",
+            "checks": [
+              {
+                "id": "aria-valid-attr-value",
+                "nodes": 1
+              }
+            ]
+          },
+          {
+            "name": "admin-cod",
+            "checks": [
+              {
+                "id": "aria-valid-attr-value",
+                "nodes": 1
+              },
+              {
+                "id": "color-contrast",
+                "nodes": 9
+              }
+            ]
+          },
+          {
+            "name": "admin-customers",
+            "checks": [
+              {
+                "id": "aria-valid-attr-value",
+                "nodes": 1
+              }
+            ]
+          },
+          {
+            "name": "admin-discounts",
+            "checks": [
+              {
+                "id": "aria-valid-attr-value",
+                "nodes": 1
+              }
+            ]
+          },
+          {
+            "name": "admin-cms",
+            "checks": [
+              {
+                "id": "aria-valid-attr-value",
+                "nodes": 1
+              }
+            ]
+          },
+          {
+            "name": "admin-banners",
+            "checks": [
+              {
+                "id": "aria-valid-attr-value",
+                "nodes": 1
+              }
+            ]
+          },
+          {
+            "name": "admin-navigation",
+            "checks": [
+              {
+                "id": "aria-valid-attr-value",
+                "nodes": 1
+              }
+            ]
+          },
+          {
+            "name": "admin-newsletter",
+            "checks": [
+              {
+                "id": "aria-valid-attr-value",
+                "nodes": 1
+              }
+            ]
+          },
+          {
+            "name": "admin-notifications",
+            "checks": [
+              {
+                "id": "aria-valid-attr-value",
+                "nodes": 1
+              }
+            ]
+          },
+          {
+            "name": "home",
+            "checks": [
+              {
+                "id": "aria-prohibited-attr",
+                "nodes": 1
+              },
+              {
+                "id": "color-contrast",
+                "nodes": 12
+              }
+            ]
+          },
+          {
+            "name": "search",
+            "checks": [
+              {
+                "id": "aria-prohibited-attr",
+                "nodes": 1
+              },
+              {
+                "id": "color-contrast",
+                "nodes": 2
+              }
+            ]
+          },
+          {
+            "name": "product-listing",
+            "checks": [
+              {
+                "id": "aria-prohibited-attr",
+                "nodes": 1
+              },
+              {
+                "id": "color-contrast",
+                "nodes": 2
+              }
+            ]
+          },
+          {
+            "name": "filters-open",
+            "checks": [
+              {
+                "id": "aria-prohibited-attr",
+                "nodes": 1
+              },
+              {
+                "id": "color-contrast",
+                "nodes": 2
+              }
+            ]
+          },
+          {
+            "name": "product-details",
+            "checks": [
+              {
+                "id": "color-contrast",
+                "nodes": 1
+              }
+            ]
+          },
+          {
+            "name": "cart-drawer",
+            "checks": [
+              {
+                "id": "color-contrast",
+                "nodes": 1
+              }
+            ]
+          },
+          {
+            "name": "admin-orders",
+            "checks": [
+              {
+                "id": "aria-valid-attr-value",
+                "nodes": 1
+              },
+              {
+                "id": "color-contrast",
+                "nodes": 12
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "screensChecked": 136,
+    "rules": []
+  },
+  "live": [
+    {
+      "name": "home",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "name": "listing-empty",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "name": "account-login",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "name": "cart-empty",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "name": "checkout-disabled",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "name": "admin-login",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "name": "home",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "name": "listing-empty",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "name": "account-login",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "name": "cart-empty",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "name": "checkout-disabled",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "name": "admin-login",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "name": "home",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "name": "listing-empty",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "name": "account-login",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "name": "cart-empty",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "name": "checkout-disabled",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "name": "admin-login",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "name": "home",
+      "width": 320,
+      "status": 200,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "name": "listing-empty",
+      "width": 320,
+      "status": 200,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "name": "account-login",
+      "width": 320,
+      "status": 200,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "name": "cart-empty",
+      "width": 320,
+      "status": 200,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "name": "checkout-disabled",
+      "width": 320,
+      "status": 200,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "name": "admin-login",
+      "width": 320,
+      "status": 200,
+      "overflow": false,
+      "errors": []
+    }
+  ],
+  "manifest": [
+    {
+      "path": "before/account-forgot-desktop-viewport.png",
+      "bytes": 54867
+    },
+    {
+      "path": "before/account-forgot-desktop.png",
+      "bytes": 61843
+    },
+    {
+      "path": "before/account-forgot-mobile-viewport.png",
+      "bytes": 27446
+    },
+    {
+      "path": "before/account-forgot-mobile.png",
+      "bytes": 48205
+    },
+    {
+      "path": "before/account-forgot-narrow-viewport.png",
+      "bytes": 22833
+    },
+    {
+      "path": "before/account-forgot-narrow.png",
+      "bytes": 45789
+    },
+    {
+      "path": "before/account-forgot-tablet-viewport.png",
+      "bytes": 45583
+    },
+    {
+      "path": "before/account-forgot-tablet.png",
+      "bytes": 51988
+    },
+    {
+      "path": "before/account-login-desktop-viewport.png",
+      "bytes": 52661
+    },
+    {
+      "path": "before/account-login-desktop.png",
+      "bytes": 59648
+    },
+    {
+      "path": "before/account-login-mobile-viewport.png",
+      "bytes": 24432
+    },
+    {
+      "path": "before/account-login-mobile.png",
+      "bytes": 45464
+    },
+    {
+      "path": "before/account-login-narrow-viewport.png",
+      "bytes": 20155
+    },
+    {
+      "path": "before/account-login-narrow.png",
+      "bytes": 47341
+    },
+    {
+      "path": "before/account-login-tablet-viewport.png",
+      "bytes": 44019
+    },
+    {
+      "path": "before/account-login-tablet.png",
+      "bytes": 50394
+    },
+    {
+      "path": "before/account-register-desktop-viewport.png",
+      "bytes": 40963
+    },
+    {
+      "path": "before/account-register-desktop.png",
+      "bytes": 64407
+    },
+    {
+      "path": "before/account-register-mobile-viewport.png",
+      "bytes": 24520
+    },
+    {
+      "path": "before/account-register-mobile.png",
+      "bytes": 52521
+    },
+    {
+      "path": "before/account-register-narrow-viewport.png",
+      "bytes": 20645
+    },
+    {
+      "path": "before/account-register-narrow.png",
+      "bytes": 50126
+    },
+    {
+      "path": "before/account-register-tablet-viewport.png",
+      "bytes": 36847
+    },
+    {
+      "path": "before/account-register-tablet.png",
+      "bytes": 54635
+    },
+    {
+      "path": "before/admin-banners-desktop-viewport.png",
+      "bytes": 48318
+    },
+    {
+      "path": "before/admin-banners-desktop.png",
+      "bytes": 48318
+    },
+    {
+      "path": "before/admin-banners-mobile-viewport.png",
+      "bytes": 24945
+    },
+    {
+      "path": "before/admin-banners-mobile.png",
+      "bytes": 24945
+    },
+    {
+      "path": "before/admin-banners-narrow-viewport.png",
+      "bytes": 22755
+    },
+    {
+      "path": "before/admin-banners-narrow.png",
+      "bytes": 24263
+    },
+    {
+      "path": "before/admin-banners-tablet-viewport.png",
+      "bytes": 45849
+    },
+    {
+      "path": "before/admin-banners-tablet.png",
+      "bytes": 45849
+    },
+    {
+      "path": "before/admin-cms-desktop-viewport.png",
+      "bytes": 49821
+    },
+    {
+      "path": "before/admin-cms-desktop.png",
+      "bytes": 49821
+    },
+    {
+      "path": "before/admin-cms-mobile-viewport.png",
+      "bytes": 26624
+    },
+    {
+      "path": "before/admin-cms-mobile.png",
+      "bytes": 26624
+    },
+    {
+      "path": "before/admin-cms-narrow-viewport.png",
+      "bytes": 24412
+    },
+    {
+      "path": "before/admin-cms-narrow.png",
+      "bytes": 25927
+    },
+    {
+      "path": "before/admin-cms-tablet-viewport.png",
+      "bytes": 47227
+    },
+    {
+      "path": "before/admin-cms-tablet.png",
+      "bytes": 47227
+    },
+    {
+      "path": "before/admin-cod-desktop-viewport.png",
+      "bytes": 56381
+    },
+    {
+      "path": "before/admin-cod-desktop.png",
+      "bytes": 56381
+    },
+    {
+      "path": "before/admin-cod-mobile-viewport.png",
+      "bytes": 35310
+    },
+    {
+      "path": "before/admin-cod-mobile.png",
+      "bytes": 40997
+    },
+    {
+      "path": "before/admin-cod-narrow-viewport.png",
+      "bytes": 25760
+    },
+    {
+      "path": "before/admin-cod-narrow.png",
+      "bytes": 35113
+    },
+    {
+      "path": "before/admin-cod-tablet-viewport.png",
+      "bytes": 56729
+    },
+    {
+      "path": "before/admin-cod-tablet.png",
+      "bytes": 56729
+    },
+    {
+      "path": "before/admin-customers-desktop-viewport.png",
+      "bytes": 47720
+    },
+    {
+      "path": "before/admin-customers-desktop.png",
+      "bytes": 47720
+    },
+    {
+      "path": "before/admin-customers-mobile-viewport.png",
+      "bytes": 24446
+    },
+    {
+      "path": "before/admin-customers-mobile.png",
+      "bytes": 24446
+    },
+    {
+      "path": "before/admin-customers-narrow-viewport.png",
+      "bytes": 23848
+    },
+    {
+      "path": "before/admin-customers-narrow.png",
+      "bytes": 23848
+    },
+    {
+      "path": "before/admin-customers-tablet-viewport.png",
+      "bytes": 44442
+    },
+    {
+      "path": "before/admin-customers-tablet.png",
+      "bytes": 44442
+    },
+    {
+      "path": "before/admin-dashboard-desktop-viewport.png",
+      "bytes": 71805
+    },
+    {
+      "path": "before/admin-dashboard-desktop.png",
+      "bytes": 84758
+    },
+    {
+      "path": "before/admin-dashboard-mobile-viewport.png",
+      "bytes": 24492
+    },
+    {
+      "path": "before/admin-dashboard-mobile.png",
+      "bytes": 70255
+    },
+    {
+      "path": "before/admin-dashboard-narrow-viewport.png",
+      "bytes": 21366
+    },
+    {
+      "path": "before/admin-dashboard-narrow.png",
+      "bytes": 62903
+    },
+    {
+      "path": "before/admin-dashboard-tablet-viewport.png",
+      "bytes": 52721
+    },
+    {
+      "path": "before/admin-dashboard-tablet.png",
+      "bytes": 88770
+    },
+    {
+      "path": "before/admin-discounts-desktop-viewport.png",
+      "bytes": 49919
+    },
+    {
+      "path": "before/admin-discounts-desktop.png",
+      "bytes": 49919
+    },
+    {
+      "path": "before/admin-discounts-mobile-viewport.png",
+      "bytes": 27068
+    },
+    {
+      "path": "before/admin-discounts-mobile.png",
+      "bytes": 27068
+    },
+    {
+      "path": "before/admin-discounts-narrow-viewport.png",
+      "bytes": 25938
+    },
+    {
+      "path": "before/admin-discounts-narrow.png",
+      "bytes": 26010
+    },
+    {
+      "path": "before/admin-discounts-tablet-viewport.png",
+      "bytes": 47375
+    },
+    {
+      "path": "before/admin-discounts-tablet.png",
+      "bytes": 47375
+    },
+    {
+      "path": "before/admin-inventory-desktop-viewport.png",
+      "bytes": 64287
+    },
+    {
+      "path": "before/admin-inventory-desktop.png",
+      "bytes": 64287
+    },
+    {
+      "path": "before/admin-inventory-mobile-viewport.png",
+      "bytes": 37766
+    },
+    {
+      "path": "before/admin-inventory-mobile.png",
+      "bytes": 42995
+    },
+    {
+      "path": "before/admin-inventory-narrow-viewport.png",
+      "bytes": 26902
+    },
+    {
+      "path": "before/admin-inventory-narrow.png",
+      "bytes": 40547
+    },
+    {
+      "path": "before/admin-inventory-tablet-viewport.png",
+      "bytes": 63204
+    },
+    {
+      "path": "before/admin-inventory-tablet.png",
+      "bytes": 63204
+    },
+    {
+      "path": "before/admin-navigation-desktop-viewport.png",
+      "bytes": 48794
+    },
+    {
+      "path": "before/admin-navigation-desktop.png",
+      "bytes": 48794
+    },
+    {
+      "path": "before/admin-navigation-mobile-viewport.png",
+      "bytes": 26129
+    },
+    {
+      "path": "before/admin-navigation-mobile.png",
+      "bytes": 26129
+    },
+    {
+      "path": "before/admin-navigation-narrow-viewport.png",
+      "bytes": 23914
+    },
+    {
+      "path": "before/admin-navigation-narrow.png",
+      "bytes": 25431
+    },
+    {
+      "path": "before/admin-navigation-open-mobile-viewport.png",
+      "bytes": 17382
+    },
+    {
+      "path": "before/admin-navigation-open-mobile.png",
+      "bytes": 47425
+    },
+    {
+      "path": "before/admin-navigation-open-narrow-viewport.png",
+      "bytes": 14581
+    },
+    {
+      "path": "before/admin-navigation-open-narrow.png",
+      "bytes": 44133
+    },
+    {
+      "path": "before/admin-navigation-tablet-viewport.png",
+      "bytes": 46556
+    },
+    {
+      "path": "before/admin-navigation-tablet.png",
+      "bytes": 46556
+    },
+    {
+      "path": "before/admin-newsletter-desktop-viewport.png",
+      "bytes": 60582
+    },
+    {
+      "path": "before/admin-newsletter-desktop.png",
+      "bytes": 60582
+    },
+    {
+      "path": "before/admin-newsletter-mobile-viewport.png",
+      "bytes": 30440
+    },
+    {
+      "path": "before/admin-newsletter-mobile.png",
+      "bytes": 36526
+    },
+    {
+      "path": "before/admin-newsletter-narrow-viewport.png",
+      "bytes": 24543
+    },
+    {
+      "path": "before/admin-newsletter-narrow.png",
+      "bytes": 37317
+    },
+    {
+      "path": "before/admin-newsletter-tablet-viewport.png",
+      "bytes": 57748
+    },
+    {
+      "path": "before/admin-newsletter-tablet.png",
+      "bytes": 57748
+    },
+    {
+      "path": "before/admin-notifications-desktop-viewport.png",
+      "bytes": 52267
+    },
+    {
+      "path": "before/admin-notifications-desktop.png",
+      "bytes": 52267
+    },
+    {
+      "path": "before/admin-notifications-mobile-viewport.png",
+      "bytes": 29513
+    },
+    {
+      "path": "before/admin-notifications-mobile.png",
+      "bytes": 29513
+    },
+    {
+      "path": "before/admin-notifications-narrow-viewport.png",
+      "bytes": 26877
+    },
+    {
+      "path": "before/admin-notifications-narrow.png",
+      "bytes": 28720
+    },
+    {
+      "path": "before/admin-notifications-tablet-viewport.png",
+      "bytes": 50145
+    },
+    {
+      "path": "before/admin-notifications-tablet.png",
+      "bytes": 50145
+    },
+    {
+      "path": "before/admin-orders-desktop-viewport.png",
+      "bytes": 55792
+    },
+    {
+      "path": "before/admin-orders-desktop.png",
+      "bytes": 55792
+    },
+    {
+      "path": "before/admin-orders-empty-desktop-viewport.png",
+      "bytes": 54464
+    },
+    {
+      "path": "before/admin-orders-empty-desktop.png",
+      "bytes": 54464
+    },
+    {
+      "path": "before/admin-orders-empty-mobile-viewport.png",
+      "bytes": 32948
+    },
+    {
+      "path": "before/admin-orders-empty-mobile.png",
+      "bytes": 38633
+    },
+    {
+      "path": "before/admin-orders-empty-narrow-viewport.png",
+      "bytes": 23914
+    },
+    {
+      "path": "before/admin-orders-empty-narrow.png",
+      "bytes": 33275
+    },
+    {
+      "path": "before/admin-orders-empty-tablet-viewport.png",
+      "bytes": 54717
+    },
+    {
+      "path": "before/admin-orders-empty-tablet.png",
+      "bytes": 54717
+    },
+    {
+      "path": "before/admin-orders-mobile-viewport.png",
+      "bytes": 32982
+    },
+    {
+      "path": "before/admin-orders-mobile.png",
+      "bytes": 42675
+    },
+    {
+      "path": "before/admin-orders-narrow-viewport.png",
+      "bytes": 27026
+    },
+    {
+      "path": "before/admin-orders-narrow.png",
+      "bytes": 32436
+    },
+    {
+      "path": "before/admin-orders-tablet-viewport.png",
+      "bytes": 60299
+    },
+    {
+      "path": "before/admin-orders-tablet.png",
+      "bytes": 60299
+    },
+    {
+      "path": "before/admin-product-edit-desktop-viewport.png",
+      "bytes": 66565
+    },
+    {
+      "path": "before/admin-product-edit-desktop.png",
+      "bytes": 184806
+    },
+    {
+      "path": "before/admin-product-edit-mobile-viewport.png",
+      "bytes": 25408
+    },
+    {
+      "path": "before/admin-product-edit-mobile.png",
+      "bytes": 147786
+    },
+    {
+      "path": "before/admin-product-edit-narrow-viewport.png",
+      "bytes": 22323
+    },
+    {
+      "path": "before/admin-product-edit-narrow.png",
+      "bytes": 133874
+    },
+    {
+      "path": "before/admin-product-edit-tablet-viewport.png",
+      "bytes": 49208
+    },
+    {
+      "path": "before/admin-product-edit-tablet.png",
+      "bytes": 177536
+    },
+    {
+      "path": "before/admin-product-editor-desktop-viewport.png",
+      "bytes": 65347
+    },
+    {
+      "path": "before/admin-product-editor-desktop.png",
+      "bytes": 142872
+    },
+    {
+      "path": "before/admin-product-editor-mobile-viewport.png",
+      "bytes": 24312
+    },
+    {
+      "path": "before/admin-product-editor-mobile.png",
+      "bytes": 117026
+    },
+    {
+      "path": "before/admin-product-editor-narrow-viewport.png",
+      "bytes": 21264
+    },
+    {
+      "path": "before/admin-product-editor-narrow.png",
+      "bytes": 113913
+    },
+    {
+      "path": "before/admin-product-editor-tablet-viewport.png",
+      "bytes": 47888
+    },
+    {
+      "path": "before/admin-product-editor-tablet.png",
+      "bytes": 142141
+    },
+    {
+      "path": "before/admin-products-desktop-viewport.png",
+      "bytes": 60951
+    },
+    {
+      "path": "before/admin-products-desktop.png",
+      "bytes": 60951
+    },
+    {
+      "path": "before/admin-products-mobile-viewport.png",
+      "bytes": 33535
+    },
+    {
+      "path": "before/admin-products-mobile.png",
+      "bytes": 33556
+    },
+    {
+      "path": "before/admin-products-narrow-viewport.png",
+      "bytes": 26810
+    },
+    {
+      "path": "before/admin-products-narrow.png",
+      "bytes": 31605
+    },
+    {
+      "path": "before/admin-products-tablet-viewport.png",
+      "bytes": 56032
+    },
+    {
+      "path": "before/admin-products-tablet.png",
+      "bytes": 56032
+    },
+    {
+      "path": "before/admin-shipping-desktop-viewport.png",
+      "bytes": 76382
+    },
+    {
+      "path": "before/admin-shipping-desktop.png",
+      "bytes": 119030
+    },
+    {
+      "path": "before/admin-shipping-mobile-viewport.png",
+      "bytes": 32143
+    },
+    {
+      "path": "before/admin-shipping-mobile.png",
+      "bytes": 92097
+    },
+    {
+      "path": "before/admin-shipping-narrow-viewport.png",
+      "bytes": 26420
+    },
+    {
+      "path": "before/admin-shipping-narrow.png",
+      "bytes": 92662
+    },
+    {
+      "path": "before/admin-shipping-tablet-viewport.png",
+      "bytes": 63561
+    },
+    {
+      "path": "before/admin-shipping-tablet.png",
+      "bytes": 118706
+    },
+    {
+      "path": "before/cart-desktop-viewport.png",
+      "bytes": 64169
+    },
+    {
+      "path": "before/cart-desktop.png",
+      "bytes": 81583
+    },
+    {
+      "path": "before/cart-drawer-desktop-viewport.png",
+      "bytes": 286527
+    },
+    {
+      "path": "before/cart-drawer-desktop.png",
+      "bytes": 429213
+    },
+    {
+      "path": "before/cart-drawer-mobile-viewport.png",
+      "bytes": 41313
+    },
+    {
+      "path": "before/cart-drawer-mobile.png",
+      "bytes": 99392
+    },
+    {
+      "path": "before/cart-drawer-narrow-viewport.png",
+      "bytes": 39681
+    },
+    {
+      "path": "before/cart-drawer-narrow.png",
+      "bytes": 96858
+    },
+    {
+      "path": "before/cart-drawer-tablet-viewport.png",
+      "bytes": 125350
+    },
+    {
+      "path": "before/cart-drawer-tablet.png",
+      "bytes": 171159
+    },
+    {
+      "path": "before/cart-mobile-viewport.png",
+      "bytes": 41937
+    },
+    {
+      "path": "before/cart-mobile.png",
+      "bytes": 67299
+    },
+    {
+      "path": "before/cart-narrow-viewport.png",
+      "bytes": 39272
+    },
+    {
+      "path": "before/cart-narrow.png",
+      "bytes": 66886
+    },
+    {
+      "path": "before/cart-tablet-viewport.png",
+      "bytes": 59484
+    },
+    {
+      "path": "before/cart-tablet.png",
+      "bytes": 71879
+    },
+    {
+      "path": "before/categories-desktop-viewport.png",
+      "bytes": 39696
+    },
+    {
+      "path": "before/categories-desktop.png",
+      "bytes": 62236
+    },
+    {
+      "path": "before/categories-mobile-viewport.png",
+      "bytes": 22783
+    },
+    {
+      "path": "before/categories-mobile.png",
+      "bytes": 48315
+    },
+    {
+      "path": "before/categories-narrow-viewport.png",
+      "bytes": 21700
+    },
+    {
+      "path": "before/categories-narrow.png",
+      "bytes": 49081
+    },
+    {
+      "path": "before/categories-tablet-viewport.png",
+      "bytes": 34351
+    },
+    {
+      "path": "before/categories-tablet.png",
+      "bytes": 52060
+    },
+    {
+      "path": "before/checkout-desktop-viewport.png",
+      "bytes": 58857
+    },
+    {
+      "path": "before/checkout-desktop.png",
+      "bytes": 93052
+    },
+    {
+      "path": "before/checkout-mobile-viewport.png",
+      "bytes": 25029
+    },
+    {
+      "path": "before/checkout-mobile.png",
+      "bytes": 82533
+    },
+    {
+      "path": "before/checkout-narrow-viewport.png",
+      "bytes": 22337
+    },
+    {
+      "path": "before/checkout-narrow.png",
+      "bytes": 81032
+    },
+    {
+      "path": "before/checkout-review-desktop-viewport.png",
+      "bytes": 75279
+    },
+    {
+      "path": "before/checkout-review-desktop.png",
+      "bytes": 92585
+    },
+    {
+      "path": "before/checkout-review-mobile-viewport.png",
+      "bytes": 35857
+    },
+    {
+      "path": "before/checkout-review-mobile.png",
+      "bytes": 73542
+    },
+    {
+      "path": "before/checkout-review-narrow-viewport.png",
+      "bytes": 30931
+    },
+    {
+      "path": "before/checkout-review-narrow.png",
+      "bytes": 78634
+    },
+    {
+      "path": "before/checkout-review-tablet-viewport.png",
+      "bytes": 67390
+    },
+    {
+      "path": "before/checkout-review-tablet.png",
+      "bytes": 85281
+    },
+    {
+      "path": "before/checkout-tablet-viewport.png",
+      "bytes": 53337
+    },
+    {
+      "path": "before/checkout-tablet.png",
+      "bytes": 85259
+    },
+    {
+      "path": "before/collections-desktop-viewport.png",
+      "bytes": 42146
+    },
+    {
+      "path": "before/collections-desktop.png",
+      "bytes": 64618
+    },
+    {
+      "path": "before/collections-mobile-viewport.png",
+      "bytes": 25130
+    },
+    {
+      "path": "before/collections-mobile.png",
+      "bytes": 50629
+    },
+    {
+      "path": "before/collections-narrow-viewport.png",
+      "bytes": 24092
+    },
+    {
+      "path": "before/collections-narrow.png",
+      "bytes": 51478
+    },
+    {
+      "path": "before/collections-tablet-viewport.png",
+      "bytes": 36894
+    },
+    {
+      "path": "before/collections-tablet.png",
+      "bytes": 54521
+    },
+    {
+      "path": "before/filters-open-mobile-viewport.png",
+      "bytes": 24897
+    },
+    {
+      "path": "before/filters-open-mobile.png",
+      "bytes": 109104
+    },
+    {
+      "path": "before/filters-open-narrow-viewport.png",
+      "bytes": 22553
+    },
+    {
+      "path": "before/filters-open-narrow.png",
+      "bytes": 93962
+    },
+    {
+      "path": "before/home-desktop-viewport.png",
+      "bytes": 1048101
+    },
+    {
+      "path": "before/home-desktop.png",
+      "bytes": 1712292
+    },
+    {
+      "path": "before/home-mobile-viewport.png",
+      "bytes": 238065
+    },
+    {
+      "path": "before/home-mobile.png",
+      "bytes": 549476
+    },
+    {
+      "path": "before/home-narrow-viewport.png",
+      "bytes": 177875
+    },
+    {
+      "path": "before/home-narrow.png",
+      "bytes": 427897
+    },
+    {
+      "path": "before/home-tablet-viewport.png",
+      "bytes": 504630
+    },
+    {
+      "path": "before/home-tablet.png",
+      "bytes": 833408
+    },
+    {
+      "path": "before/live-account-login-1440.png",
+      "bytes": 59266
+    },
+    {
+      "path": "before/live-account-login-320.png",
+      "bytes": 45238
+    },
+    {
+      "path": "before/live-account-login-390.png",
+      "bytes": 47892
+    },
+    {
+      "path": "before/live-account-login-768.png",
+      "bytes": 49943
+    },
+    {
+      "path": "before/live-admin-login-1440.png",
+      "bytes": 22901
+    },
+    {
+      "path": "before/live-admin-login-320.png",
+      "bytes": 18661
+    },
+    {
+      "path": "before/live-admin-login-390.png",
+      "bytes": 18741
+    },
+    {
+      "path": "before/live-admin-login-768.png",
+      "bytes": 20664
+    },
+    {
+      "path": "before/live-cart-empty-1440.png",
+      "bytes": 59645
+    },
+    {
+      "path": "before/live-cart-empty-320.png",
+      "bytes": 47422
+    },
+    {
+      "path": "before/live-cart-empty-390.png",
+      "bytes": 48684
+    },
+    {
+      "path": "before/live-cart-empty-768.png",
+      "bytes": 51374
+    },
+    {
+      "path": "before/live-checkout-disabled-1440.png",
+      "bytes": 55899
+    },
+    {
+      "path": "before/live-checkout-disabled-320.png",
+      "bytes": 45682
+    },
+    {
+      "path": "before/live-checkout-disabled-390.png",
+      "bytes": 46996
+    },
+    {
+      "path": "before/live-checkout-disabled-768.png",
+      "bytes": 49765
+    },
+    {
+      "path": "before/live-home-1440.png",
+      "bytes": 1769531
+    },
+    {
+      "path": "before/live-home-320.png",
+      "bytes": 477548
+    },
+    {
+      "path": "before/live-home-390.png",
+      "bytes": 590798
+    },
+    {
+      "path": "before/live-home-768.png",
+      "bytes": 852005
+    },
+    {
+      "path": "before/live-listing-empty-1440.png",
+      "bytes": 188937
+    },
+    {
+      "path": "before/live-listing-empty-320.png",
+      "bytes": 67774
+    },
+    {
+      "path": "before/live-listing-empty-390.png",
+      "bytes": 78357
+    },
+    {
+      "path": "before/live-listing-empty-768.png",
+      "bytes": 125151
+    },
+    {
+      "path": "before/newsletter-desktop-viewport.png",
+      "bytes": 54754
+    },
+    {
+      "path": "before/newsletter-desktop.png",
+      "bytes": 61730
+    },
+    {
+      "path": "before/newsletter-mobile-viewport.png",
+      "bytes": 27284
+    },
+    {
+      "path": "before/newsletter-mobile.png",
+      "bytes": 48051
+    },
+    {
+      "path": "before/newsletter-narrow-viewport.png",
+      "bytes": 24746
+    },
+    {
+      "path": "before/newsletter-narrow.png",
+      "bytes": 45200
+    },
+    {
+      "path": "before/newsletter-tablet-viewport.png",
+      "bytes": 44808
+    },
+    {
+      "path": "before/newsletter-tablet.png",
+      "bytes": 51202
+    },
+    {
+      "path": "before/order-confirmation-desktop-viewport.png",
+      "bytes": 60400
+    },
+    {
+      "path": "before/order-confirmation-desktop.png",
+      "bytes": 88734
+    },
+    {
+      "path": "before/order-confirmation-mobile-viewport.png",
+      "bytes": 37656
+    },
+    {
+      "path": "before/order-confirmation-mobile.png",
+      "bytes": 72146
+    },
+    {
+      "path": "before/order-confirmation-narrow-viewport.png",
+      "bytes": 28071
+    },
+    {
+      "path": "before/order-confirmation-narrow.png",
+      "bytes": 68256
+    },
+    {
+      "path": "before/order-confirmation-tablet-viewport.png",
+      "bytes": 50537
+    },
+    {
+      "path": "before/order-confirmation-tablet.png",
+      "bytes": 76936
+    },
+    {
+      "path": "before/product-details-desktop-viewport.png",
+      "bytes": 340382
+    },
+    {
+      "path": "before/product-details-desktop.png",
+      "bytes": 478355
+    },
+    {
+      "path": "before/product-details-mobile-viewport.png",
+      "bytes": 143584
+    },
+    {
+      "path": "before/product-details-mobile.png",
+      "bytes": 199642
+    },
+    {
+      "path": "before/product-details-narrow-viewport.png",
+      "bytes": 96592
+    },
+    {
+      "path": "before/product-details-narrow.png",
+      "bytes": 151369
+    },
+    {
+      "path": "before/product-details-tablet-viewport.png",
+      "bytes": 168687
+    },
+    {
+      "path": "before/product-details-tablet.png",
+      "bytes": 211132
+    },
+    {
+      "path": "before/product-listing-desktop-viewport.png",
+      "bytes": 152005
+    },
+    {
+      "path": "before/product-listing-desktop.png",
+      "bytes": 219244
+    },
+    {
+      "path": "before/product-listing-mobile-viewport.png",
+      "bytes": 61598
+    },
+    {
+      "path": "before/product-listing-mobile.png",
+      "bytes": 88652
+    },
+    {
+      "path": "before/product-listing-narrow-viewport.png",
+      "bytes": 42616
+    },
+    {
+      "path": "before/product-listing-narrow.png",
+      "bytes": 71575
+    },
+    {
+      "path": "before/product-listing-tablet-viewport.png",
+      "bytes": 104011
+    },
+    {
+      "path": "before/product-listing-tablet.png",
+      "bytes": 137911
+    },
+    {
+      "path": "before/search-desktop-viewport.png",
+      "bytes": 155385
+    },
+    {
+      "path": "before/search-desktop.png",
+      "bytes": 222429
+    },
+    {
+      "path": "before/search-mobile-viewport.png",
+      "bytes": 63826
+    },
+    {
+      "path": "before/search-mobile.png",
+      "bytes": 91031
+    },
+    {
+      "path": "before/search-narrow-viewport.png",
+      "bytes": 44896
+    },
+    {
+      "path": "before/search-narrow.png",
+      "bytes": 73795
+    },
+    {
+      "path": "before/search-tablet-viewport.png",
+      "bytes": 105420
+    },
+    {
+      "path": "before/search-tablet.png",
+      "bytes": 139197
+    },
+    {
+      "path": "before/track-desktop-viewport.png",
+      "bytes": 54503
+    },
+    {
+      "path": "before/track-desktop.png",
+      "bytes": 61469
+    },
+    {
+      "path": "before/track-mobile-viewport.png",
+      "bytes": 28310
+    },
+    {
+      "path": "before/track-mobile.png",
+      "bytes": 49048
+    },
+    {
+      "path": "before/track-narrow-viewport.png",
+      "bytes": 21960
+    },
+    {
+      "path": "before/track-narrow.png",
+      "bytes": 45561
+    },
+    {
+      "path": "before/track-tablet-viewport.png",
+      "bytes": 45749
+    },
+    {
+      "path": "before/track-tablet.png",
+      "bytes": 52163
+    },
+    {
+      "path": "after/account-forgot-desktop-viewport.png",
+      "bytes": 55411
+    },
+    {
+      "path": "after/account-forgot-desktop.png",
+      "bytes": 62384
+    },
+    {
+      "path": "after/account-forgot-mobile-viewport.png",
+      "bytes": 27182
+    },
+    {
+      "path": "after/account-forgot-mobile.png",
+      "bytes": 48195
+    },
+    {
+      "path": "after/account-forgot-narrow-viewport.png",
+      "bytes": 22600
+    },
+    {
+      "path": "after/account-forgot-narrow.png",
+      "bytes": 45776
+    },
+    {
+      "path": "after/account-forgot-tablet-viewport.png",
+      "bytes": 46034
+    },
+    {
+      "path": "after/account-forgot-tablet.png",
+      "bytes": 52450
+    },
+    {
+      "path": "after/account-login-desktop-viewport.png",
+      "bytes": 53209
+    },
+    {
+      "path": "after/account-login-desktop.png",
+      "bytes": 60193
+    },
+    {
+      "path": "after/account-login-mobile-viewport.png",
+      "bytes": 24155
+    },
+    {
+      "path": "after/account-login-mobile.png",
+      "bytes": 45429
+    },
+    {
+      "path": "after/account-login-narrow-viewport.png",
+      "bytes": 19906
+    },
+    {
+      "path": "after/account-login-narrow.png",
+      "bytes": 47324
+    },
+    {
+      "path": "after/account-login-tablet-viewport.png",
+      "bytes": 44480
+    },
+    {
+      "path": "after/account-login-tablet.png",
+      "bytes": 50868
+    },
+    {
+      "path": "after/account-register-desktop-viewport.png",
+      "bytes": 41502
+    },
+    {
+      "path": "after/account-register-desktop.png",
+      "bytes": 64955
+    },
+    {
+      "path": "after/account-register-mobile-viewport.png",
+      "bytes": 24200
+    },
+    {
+      "path": "after/account-register-mobile.png",
+      "bytes": 52475
+    },
+    {
+      "path": "after/account-register-narrow-viewport.png",
+      "bytes": 20380
+    },
+    {
+      "path": "after/account-register-narrow.png",
+      "bytes": 50109
+    },
+    {
+      "path": "after/account-register-tablet-viewport.png",
+      "bytes": 37341
+    },
+    {
+      "path": "after/account-register-tablet.png",
+      "bytes": 55097
+    },
+    {
+      "path": "after/admin-banners-desktop-viewport.png",
+      "bytes": 48808
+    },
+    {
+      "path": "after/admin-banners-desktop.png",
+      "bytes": 48808
+    },
+    {
+      "path": "after/admin-banners-mobile-viewport.png",
+      "bytes": 25249
+    },
+    {
+      "path": "after/admin-banners-mobile.png",
+      "bytes": 25249
+    },
+    {
+      "path": "after/admin-banners-narrow-viewport.png",
+      "bytes": 23251
+    },
+    {
+      "path": "after/admin-banners-narrow.png",
+      "bytes": 24760
+    },
+    {
+      "path": "after/admin-banners-tablet-viewport.png",
+      "bytes": 46428
+    },
+    {
+      "path": "after/admin-banners-tablet.png",
+      "bytes": 46428
+    },
+    {
+      "path": "after/admin-cms-desktop-viewport.png",
+      "bytes": 50310
+    },
+    {
+      "path": "after/admin-cms-desktop.png",
+      "bytes": 50310
+    },
+    {
+      "path": "after/admin-cms-mobile-viewport.png",
+      "bytes": 26930
+    },
+    {
+      "path": "after/admin-cms-mobile.png",
+      "bytes": 26930
+    },
+    {
+      "path": "after/admin-cms-narrow-viewport.png",
+      "bytes": 24925
+    },
+    {
+      "path": "after/admin-cms-narrow.png",
+      "bytes": 26419
+    },
+    {
+      "path": "after/admin-cms-tablet-viewport.png",
+      "bytes": 47732
+    },
+    {
+      "path": "after/admin-cms-tablet.png",
+      "bytes": 47732
+    },
+    {
+      "path": "after/admin-cod-desktop-viewport.png",
+      "bytes": 56397
+    },
+    {
+      "path": "after/admin-cod-desktop.png",
+      "bytes": 56397
+    },
+    {
+      "path": "after/admin-cod-mobile-viewport.png",
+      "bytes": 36486
+    },
+    {
+      "path": "after/admin-cod-mobile.png",
+      "bytes": 42387
+    },
+    {
+      "path": "after/admin-cod-narrow-viewport.png",
+      "bytes": 29693
+    },
+    {
+      "path": "after/admin-cod-narrow.png",
+      "bytes": 42808
+    },
+    {
+      "path": "after/admin-cod-tablet-viewport.png",
+      "bytes": 57336
+    },
+    {
+      "path": "after/admin-cod-tablet.png",
+      "bytes": 57336
+    },
+    {
+      "path": "after/admin-customers-desktop-viewport.png",
+      "bytes": 47891
+    },
+    {
+      "path": "after/admin-customers-desktop.png",
+      "bytes": 47891
+    },
+    {
+      "path": "after/admin-customers-mobile-viewport.png",
+      "bytes": 24653
+    },
+    {
+      "path": "after/admin-customers-mobile.png",
+      "bytes": 24653
+    },
+    {
+      "path": "after/admin-customers-narrow-viewport.png",
+      "bytes": 23911
+    },
+    {
+      "path": "after/admin-customers-narrow.png",
+      "bytes": 23911
+    },
+    {
+      "path": "after/admin-customers-tablet-viewport.png",
+      "bytes": 44569
+    },
+    {
+      "path": "after/admin-customers-tablet.png",
+      "bytes": 44569
+    },
+    {
+      "path": "after/admin-dashboard-desktop-viewport.png",
+      "bytes": 78537
+    },
+    {
+      "path": "after/admin-dashboard-desktop.png",
+      "bytes": 84387
+    },
+    {
+      "path": "after/admin-dashboard-mobile-viewport.png",
+      "bytes": 28227
+    },
+    {
+      "path": "after/admin-dashboard-mobile.png",
+      "bytes": 67660
+    },
+    {
+      "path": "after/admin-dashboard-narrow-viewport.png",
+      "bytes": 24345
+    },
+    {
+      "path": "after/admin-dashboard-narrow.png",
+      "bytes": 70661
+    },
+    {
+      "path": "after/admin-dashboard-tablet-viewport.png",
+      "bytes": 55764
+    },
+    {
+      "path": "after/admin-dashboard-tablet.png",
+      "bytes": 86698
+    },
+    {
+      "path": "after/admin-discounts-desktop-viewport.png",
+      "bytes": 50185
+    },
+    {
+      "path": "after/admin-discounts-desktop.png",
+      "bytes": 50185
+    },
+    {
+      "path": "after/admin-discounts-mobile-viewport.png",
+      "bytes": 26965
+    },
+    {
+      "path": "after/admin-discounts-mobile.png",
+      "bytes": 26965
+    },
+    {
+      "path": "after/admin-discounts-narrow-viewport.png",
+      "bytes": 25866
+    },
+    {
+      "path": "after/admin-discounts-narrow.png",
+      "bytes": 25938
+    },
+    {
+      "path": "after/admin-discounts-tablet-viewport.png",
+      "bytes": 47855
+    },
+    {
+      "path": "after/admin-discounts-tablet.png",
+      "bytes": 47855
+    },
+    {
+      "path": "after/admin-inventory-desktop-viewport.png",
+      "bytes": 64579
+    },
+    {
+      "path": "after/admin-inventory-desktop.png",
+      "bytes": 64579
+    },
+    {
+      "path": "after/admin-inventory-mobile-viewport.png",
+      "bytes": 33828
+    },
+    {
+      "path": "after/admin-inventory-mobile.png",
+      "bytes": 44077
+    },
+    {
+      "path": "after/admin-inventory-narrow-viewport.png",
+      "bytes": 26835
+    },
+    {
+      "path": "after/admin-inventory-narrow.png",
+      "bytes": 42422
+    },
+    {
+      "path": "after/admin-inventory-tablet-viewport.png",
+      "bytes": 64207
+    },
+    {
+      "path": "after/admin-inventory-tablet.png",
+      "bytes": 64207
+    },
+    {
+      "path": "after/admin-navigation-desktop-viewport.png",
+      "bytes": 49270
+    },
+    {
+      "path": "after/admin-navigation-desktop.png",
+      "bytes": 49270
+    },
+    {
+      "path": "after/admin-navigation-mobile-viewport.png",
+      "bytes": 26442
+    },
+    {
+      "path": "after/admin-navigation-mobile.png",
+      "bytes": 26442
+    },
+    {
+      "path": "after/admin-navigation-narrow-viewport.png",
+      "bytes": 24418
+    },
+    {
+      "path": "after/admin-navigation-narrow.png",
+      "bytes": 25923
+    },
+    {
+      "path": "after/admin-navigation-open-mobile-viewport.png",
+      "bytes": 19449
+    },
+    {
+      "path": "after/admin-navigation-open-mobile.png",
+      "bytes": 19449
+    },
+    {
+      "path": "after/admin-navigation-open-narrow-viewport.png",
+      "bytes": 14997
+    },
+    {
+      "path": "after/admin-navigation-open-narrow.png",
+      "bytes": 17020
+    },
+    {
+      "path": "after/admin-navigation-tablet-viewport.png",
+      "bytes": 47040
+    },
+    {
+      "path": "after/admin-navigation-tablet.png",
+      "bytes": 47040
+    },
+    {
+      "path": "after/admin-newsletter-desktop-viewport.png",
+      "bytes": 60753
+    },
+    {
+      "path": "after/admin-newsletter-desktop.png",
+      "bytes": 60753
+    },
+    {
+      "path": "after/admin-newsletter-mobile-viewport.png",
+      "bytes": 30597
+    },
+    {
+      "path": "after/admin-newsletter-mobile.png",
+      "bytes": 36676
+    },
+    {
+      "path": "after/admin-newsletter-narrow-viewport.png",
+      "bytes": 24573
+    },
+    {
+      "path": "after/admin-newsletter-narrow.png",
+      "bytes": 37454
+    },
+    {
+      "path": "after/admin-newsletter-tablet-viewport.png",
+      "bytes": 57982
+    },
+    {
+      "path": "after/admin-newsletter-tablet.png",
+      "bytes": 57982
+    },
+    {
+      "path": "after/admin-notifications-desktop-viewport.png",
+      "bytes": 52358
+    },
+    {
+      "path": "after/admin-notifications-desktop.png",
+      "bytes": 52358
+    },
+    {
+      "path": "after/admin-notifications-mobile-viewport.png",
+      "bytes": 29454
+    },
+    {
+      "path": "after/admin-notifications-mobile.png",
+      "bytes": 29454
+    },
+    {
+      "path": "after/admin-notifications-narrow-viewport.png",
+      "bytes": 26826
+    },
+    {
+      "path": "after/admin-notifications-narrow.png",
+      "bytes": 28670
+    },
+    {
+      "path": "after/admin-notifications-tablet-viewport.png",
+      "bytes": 50260
+    },
+    {
+      "path": "after/admin-notifications-tablet.png",
+      "bytes": 50260
+    },
+    {
+      "path": "after/admin-orders-desktop-viewport.png",
+      "bytes": 55854
+    },
+    {
+      "path": "after/admin-orders-desktop.png",
+      "bytes": 55854
+    },
+    {
+      "path": "after/admin-orders-empty-desktop-viewport.png",
+      "bytes": 54466
+    },
+    {
+      "path": "after/admin-orders-empty-desktop.png",
+      "bytes": 54466
+    },
+    {
+      "path": "after/admin-orders-empty-mobile-viewport.png",
+      "bytes": 34209
+    },
+    {
+      "path": "after/admin-orders-empty-mobile.png",
+      "bytes": 40099
+    },
+    {
+      "path": "after/admin-orders-empty-narrow-viewport.png",
+      "bytes": 27433
+    },
+    {
+      "path": "after/admin-orders-empty-narrow.png",
+      "bytes": 40534
+    },
+    {
+      "path": "after/admin-orders-empty-tablet-viewport.png",
+      "bytes": 55255
+    },
+    {
+      "path": "after/admin-orders-empty-tablet.png",
+      "bytes": 55255
+    },
+    {
+      "path": "after/admin-orders-mobile-viewport.png",
+      "bytes": 34211
+    },
+    {
+      "path": "after/admin-orders-mobile.png",
+      "bytes": 44721
+    },
+    {
+      "path": "after/admin-orders-narrow-viewport.png",
+      "bytes": 27433
+    },
+    {
+      "path": "after/admin-orders-narrow.png",
+      "bytes": 44275
+    },
+    {
+      "path": "after/admin-orders-tablet-viewport.png",
+      "bytes": 60817
+    },
+    {
+      "path": "after/admin-orders-tablet.png",
+      "bytes": 60817
+    },
+    {
+      "path": "after/admin-product-edit-desktop-viewport.png",
+      "bytes": 66757
+    },
+    {
+      "path": "after/admin-product-edit-desktop.png",
+      "bytes": 185988
+    },
+    {
+      "path": "after/admin-product-edit-mobile-viewport.png",
+      "bytes": 20843
+    },
+    {
+      "path": "after/admin-product-edit-mobile.png",
+      "bytes": 146172
+    },
+    {
+      "path": "after/admin-product-edit-narrow-viewport.png",
+      "bytes": 17324
+    },
+    {
+      "path": "after/admin-product-edit-narrow.png",
+      "bytes": 133409
+    },
+    {
+      "path": "after/admin-product-edit-tablet-viewport.png",
+      "bytes": 45848
+    },
+    {
+      "path": "after/admin-product-edit-tablet.png",
+      "bytes": 177587
+    },
+    {
+      "path": "after/admin-product-editor-desktop-viewport.png",
+      "bytes": 65678
+    },
+    {
+      "path": "after/admin-product-editor-desktop.png",
+      "bytes": 145593
+    },
+    {
+      "path": "after/admin-product-editor-mobile-viewport.png",
+      "bytes": 19590
+    },
+    {
+      "path": "after/admin-product-editor-mobile.png",
+      "bytes": 116321
+    },
+    {
+      "path": "after/admin-product-editor-narrow-viewport.png",
+      "bytes": 16069
+    },
+    {
+      "path": "after/admin-product-editor-narrow.png",
+      "bytes": 116028
+    },
+    {
+      "path": "after/admin-product-editor-tablet-viewport.png",
+      "bytes": 44134
+    },
+    {
+      "path": "after/admin-product-editor-tablet.png",
+      "bytes": 142555
+    },
+    {
+      "path": "after/admin-products-desktop-viewport.png",
+      "bytes": 61143
+    },
+    {
+      "path": "after/admin-products-desktop.png",
+      "bytes": 61143
+    },
+    {
+      "path": "after/admin-products-mobile-viewport.png",
+      "bytes": 32501
+    },
+    {
+      "path": "after/admin-products-mobile.png",
+      "bytes": 34112
+    },
+    {
+      "path": "after/admin-products-narrow-viewport.png",
+      "bytes": 26971
+    },
+    {
+      "path": "after/admin-products-narrow.png",
+      "bytes": 32076
+    },
+    {
+      "path": "after/admin-products-tablet-viewport.png",
+      "bytes": 56361
+    },
+    {
+      "path": "after/admin-products-tablet.png",
+      "bytes": 56361
+    },
+    {
+      "path": "after/admin-shipping-desktop-viewport.png",
+      "bytes": 76833
+    },
+    {
+      "path": "after/admin-shipping-desktop.png",
+      "bytes": 119693
+    },
+    {
+      "path": "after/admin-shipping-mobile-viewport.png",
+      "bytes": 32468
+    },
+    {
+      "path": "after/admin-shipping-mobile.png",
+      "bytes": 92740
+    },
+    {
+      "path": "after/admin-shipping-narrow-viewport.png",
+      "bytes": 26666
+    },
+    {
+      "path": "after/admin-shipping-narrow.png",
+      "bytes": 93371
+    },
+    {
+      "path": "after/admin-shipping-tablet-viewport.png",
+      "bytes": 63959
+    },
+    {
+      "path": "after/admin-shipping-tablet.png",
+      "bytes": 119491
+    },
+    {
+      "path": "after/cart-desktop-viewport.png",
+      "bytes": 64752
+    },
+    {
+      "path": "after/cart-desktop.png",
+      "bytes": 82188
+    },
+    {
+      "path": "after/cart-drawer-desktop-viewport.png",
+      "bytes": 287962
+    },
+    {
+      "path": "after/cart-drawer-desktop.png",
+      "bytes": 430867
+    },
+    {
+      "path": "after/cart-drawer-mobile-viewport.png",
+      "bytes": 41313
+    },
+    {
+      "path": "after/cart-drawer-mobile.png",
+      "bytes": 99652
+    },
+    {
+      "path": "after/cart-drawer-narrow-viewport.png",
+      "bytes": 39722
+    },
+    {
+      "path": "after/cart-drawer-narrow.png",
+      "bytes": 97115
+    },
+    {
+      "path": "after/cart-drawer-tablet-viewport.png",
+      "bytes": 126331
+    },
+    {
+      "path": "after/cart-drawer-tablet.png",
+      "bytes": 172075
+    },
+    {
+      "path": "after/cart-mobile-viewport.png",
+      "bytes": 41655
+    },
+    {
+      "path": "after/cart-mobile.png",
+      "bytes": 67291
+    },
+    {
+      "path": "after/cart-narrow-viewport.png",
+      "bytes": 39038
+    },
+    {
+      "path": "after/cart-narrow.png",
+      "bytes": 66925
+    },
+    {
+      "path": "after/cart-tablet-viewport.png",
+      "bytes": 59963
+    },
+    {
+      "path": "after/cart-tablet.png",
+      "bytes": 72356
+    },
+    {
+      "path": "after/categories-desktop-viewport.png",
+      "bytes": 40226
+    },
+    {
+      "path": "after/categories-desktop.png",
+      "bytes": 62770
+    },
+    {
+      "path": "after/categories-mobile-viewport.png",
+      "bytes": 22506
+    },
+    {
+      "path": "after/categories-mobile.png",
+      "bytes": 48277
+    },
+    {
+      "path": "after/categories-narrow-viewport.png",
+      "bytes": 21477
+    },
+    {
+      "path": "after/categories-narrow.png",
+      "bytes": 49086
+    },
+    {
+      "path": "after/categories-tablet-viewport.png",
+      "bytes": 34849
+    },
+    {
+      "path": "after/categories-tablet.png",
+      "bytes": 52528
+    },
+    {
+      "path": "after/checkout-desktop-viewport.png",
+      "bytes": 59463
+    },
+    {
+      "path": "after/checkout-desktop.png",
+      "bytes": 93620
+    },
+    {
+      "path": "after/checkout-mobile-viewport.png",
+      "bytes": 24735
+    },
+    {
+      "path": "after/checkout-mobile.png",
+      "bytes": 82571
+    },
+    {
+      "path": "after/checkout-narrow-viewport.png",
+      "bytes": 22094
+    },
+    {
+      "path": "after/checkout-narrow.png",
+      "bytes": 81064
+    },
+    {
+      "path": "after/checkout-review-desktop-viewport.png",
+      "bytes": 71874
+    },
+    {
+      "path": "after/checkout-review-desktop.png",
+      "bytes": 93734
+    },
+    {
+      "path": "after/checkout-review-mobile-viewport.png",
+      "bytes": 38472
+    },
+    {
+      "path": "after/checkout-review-mobile.png",
+      "bytes": 79167
+    },
+    {
+      "path": "after/checkout-review-narrow-viewport.png",
+      "bytes": 32430
+    },
+    {
+      "path": "after/checkout-review-narrow.png",
+      "bytes": 76614
+    },
+    {
+      "path": "after/checkout-review-tablet-viewport.png",
+      "bytes": 63299
+    },
+    {
+      "path": "after/checkout-review-tablet.png",
+      "bytes": 85970
+    },
+    {
+      "path": "after/checkout-tablet-viewport.png",
+      "bytes": 53819
+    },
+    {
+      "path": "after/checkout-tablet.png",
+      "bytes": 85818
+    },
+    {
+      "path": "after/checkout-validation-desktop-viewport.png",
+      "bytes": 71368
+    },
+    {
+      "path": "after/checkout-validation-desktop.png",
+      "bytes": 119144
+    },
+    {
+      "path": "after/checkout-validation-mobile-viewport.png",
+      "bytes": 28815
+    },
+    {
+      "path": "after/checkout-validation-mobile.png",
+      "bytes": 100616
+    },
+    {
+      "path": "after/checkout-validation-narrow-viewport.png",
+      "bytes": 25750
+    },
+    {
+      "path": "after/checkout-validation-narrow.png",
+      "bytes": 100176
+    },
+    {
+      "path": "after/checkout-validation-tablet-viewport.png",
+      "bytes": 65600
+    },
+    {
+      "path": "after/checkout-validation-tablet.png",
+      "bytes": 110861
+    },
+    {
+      "path": "after/collections-desktop-viewport.png",
+      "bytes": 42705
+    },
+    {
+      "path": "after/collections-desktop.png",
+      "bytes": 65161
+    },
+    {
+      "path": "after/collections-mobile-viewport.png",
+      "bytes": 24861
+    },
+    {
+      "path": "after/collections-mobile.png",
+      "bytes": 50614
+    },
+    {
+      "path": "after/collections-narrow-viewport.png",
+      "bytes": 23853
+    },
+    {
+      "path": "after/collections-narrow.png",
+      "bytes": 51475
+    },
+    {
+      "path": "after/collections-tablet-viewport.png",
+      "bytes": 37395
+    },
+    {
+      "path": "after/collections-tablet.png",
+      "bytes": 54994
+    },
+    {
+      "path": "after/filters-open-mobile-viewport.png",
+      "bytes": 24564
+    },
+    {
+      "path": "after/filters-open-mobile.png",
+      "bytes": 109054
+    },
+    {
+      "path": "after/filters-open-narrow-viewport.png",
+      "bytes": 22288
+    },
+    {
+      "path": "after/filters-open-narrow.png",
+      "bytes": 93918
+    },
+    {
+      "path": "after/home-desktop-viewport.png",
+      "bytes": 1048663
+    },
+    {
+      "path": "after/home-desktop.png",
+      "bytes": 1712872
+    },
+    {
+      "path": "after/home-mobile-viewport.png",
+      "bytes": 239494
+    },
+    {
+      "path": "after/home-mobile.png",
+      "bytes": 550600
+    },
+    {
+      "path": "after/home-narrow-viewport.png",
+      "bytes": 184133
+    },
+    {
+      "path": "after/home-narrow.png",
+      "bytes": 433993
+    },
+    {
+      "path": "after/home-tablet-viewport.png",
+      "bytes": 504833
+    },
+    {
+      "path": "after/home-tablet.png",
+      "bytes": 833585
+    },
+    {
+      "path": "after/live-account-login-1440.png",
+      "bytes": 59811
+    },
+    {
+      "path": "after/live-account-login-320.png",
+      "bytes": 45163
+    },
+    {
+      "path": "after/live-account-login-390.png",
+      "bytes": 47861
+    },
+    {
+      "path": "after/live-account-login-768.png",
+      "bytes": 50420
+    },
+    {
+      "path": "after/live-admin-login-1440.png",
+      "bytes": 23042
+    },
+    {
+      "path": "after/live-admin-login-320.png",
+      "bytes": 18738
+    },
+    {
+      "path": "after/live-admin-login-390.png",
+      "bytes": 18870
+    },
+    {
+      "path": "after/live-admin-login-768.png",
+      "bytes": 20809
+    },
+    {
+      "path": "after/live-cart-empty-1440.png",
+      "bytes": 60190
+    },
+    {
+      "path": "after/live-cart-empty-320.png",
+      "bytes": 47443
+    },
+    {
+      "path": "after/live-cart-empty-390.png",
+      "bytes": 48695
+    },
+    {
+      "path": "after/live-cart-empty-768.png",
+      "bytes": 51855
+    },
+    {
+      "path": "after/live-checkout-disabled-1440.png",
+      "bytes": 56457
+    },
+    {
+      "path": "after/live-checkout-disabled-320.png",
+      "bytes": 45655
+    },
+    {
+      "path": "after/live-checkout-disabled-390.png",
+      "bytes": 46981
+    },
+    {
+      "path": "after/live-checkout-disabled-768.png",
+      "bytes": 50258
+    },
+    {
+      "path": "after/live-home-1440.png",
+      "bytes": 1770010
+    },
+    {
+      "path": "after/live-home-320.png",
+      "bytes": 478678
+    },
+    {
+      "path": "after/live-home-390.png",
+      "bytes": 593189
+    },
+    {
+      "path": "after/live-home-768.png",
+      "bytes": 852323
+    },
+    {
+      "path": "after/live-listing-empty-1440.png",
+      "bytes": 189584
+    },
+    {
+      "path": "after/live-listing-empty-320.png",
+      "bytes": 67795
+    },
+    {
+      "path": "after/live-listing-empty-390.png",
+      "bytes": 78347
+    },
+    {
+      "path": "after/live-listing-empty-768.png",
+      "bytes": 125586
+    },
+    {
+      "path": "after/newsletter-desktop-viewport.png",
+      "bytes": 55298
+    },
+    {
+      "path": "after/newsletter-desktop.png",
+      "bytes": 62271
+    },
+    {
+      "path": "after/newsletter-mobile-viewport.png",
+      "bytes": 27014
+    },
+    {
+      "path": "after/newsletter-mobile.png",
+      "bytes": 48033
+    },
+    {
+      "path": "after/newsletter-narrow-viewport.png",
+      "bytes": 24492
+    },
+    {
+      "path": "after/newsletter-narrow.png",
+      "bytes": 45223
+    },
+    {
+      "path": "after/newsletter-tablet-viewport.png",
+      "bytes": 45264
+    },
+    {
+      "path": "after/newsletter-tablet.png",
+      "bytes": 51657
+    },
+    {
+      "path": "after/order-confirmation-desktop-viewport.png",
+      "bytes": 64049
+    },
+    {
+      "path": "after/order-confirmation-desktop.png",
+      "bytes": 92669
+    },
+    {
+      "path": "after/order-confirmation-mobile-viewport.png",
+      "bytes": 37347
+    },
+    {
+      "path": "after/order-confirmation-mobile.png",
+      "bytes": 72100
+    },
+    {
+      "path": "after/order-confirmation-narrow-viewport.png",
+      "bytes": 27798
+    },
+    {
+      "path": "after/order-confirmation-narrow.png",
+      "bytes": 71202
+    },
+    {
+      "path": "after/order-confirmation-tablet-viewport.png",
+      "bytes": 53870
+    },
+    {
+      "path": "after/order-confirmation-tablet.png",
+      "bytes": 80342
+    },
+    {
+      "path": "after/product-details-desktop-viewport.png",
+      "bytes": 340879
+    },
+    {
+      "path": "after/product-details-desktop.png",
+      "bytes": 478936
+    },
+    {
+      "path": "after/product-details-mobile-viewport.png",
+      "bytes": 143248
+    },
+    {
+      "path": "after/product-details-mobile.png",
+      "bytes": 199561
+    },
+    {
+      "path": "after/product-details-narrow-viewport.png",
+      "bytes": 96293
+    },
+    {
+      "path": "after/product-details-narrow.png",
+      "bytes": 151320
+    },
+    {
+      "path": "after/product-details-tablet-viewport.png",
+      "bytes": 169141
+    },
+    {
+      "path": "after/product-details-tablet.png",
+      "bytes": 211612
+    },
+    {
+      "path": "after/product-listing-desktop-viewport.png",
+      "bytes": 152552
+    },
+    {
+      "path": "after/product-listing-desktop.png",
+      "bytes": 219697
+    },
+    {
+      "path": "after/product-listing-mobile-viewport.png",
+      "bytes": 61236
+    },
+    {
+      "path": "after/product-listing-mobile.png",
+      "bytes": 88653
+    },
+    {
+      "path": "after/product-listing-narrow-viewport.png",
+      "bytes": 42430
+    },
+    {
+      "path": "after/product-listing-narrow.png",
+      "bytes": 71588
+    },
+    {
+      "path": "after/product-listing-tablet-viewport.png",
+      "bytes": 104403
+    },
+    {
+      "path": "after/product-listing-tablet.png",
+      "bytes": 138270
+    },
+    {
+      "path": "after/search-desktop-viewport.png",
+      "bytes": 155923
+    },
+    {
+      "path": "after/search-desktop.png",
+      "bytes": 222990
+    },
+    {
+      "path": "after/search-mobile-viewport.png",
+      "bytes": 63518
+    },
+    {
+      "path": "after/search-mobile.png",
+      "bytes": 91005
+    },
+    {
+      "path": "after/search-narrow-viewport.png",
+      "bytes": 44565
+    },
+    {
+      "path": "after/search-narrow.png",
+      "bytes": 73743
+    },
+    {
+      "path": "after/search-tablet-viewport.png",
+      "bytes": 105893
+    },
+    {
+      "path": "after/search-tablet.png",
+      "bytes": 139681
+    },
+    {
+      "path": "after/track-desktop-viewport.png",
+      "bytes": 55041
+    },
+    {
+      "path": "after/track-desktop.png",
+      "bytes": 62016
+    },
+    {
+      "path": "after/track-mobile-viewport.png",
+      "bytes": 28032
+    },
+    {
+      "path": "after/track-mobile.png",
+      "bytes": 49020
+    },
+    {
+      "path": "after/track-narrow-viewport.png",
+      "bytes": 21688
+    },
+    {
+      "path": "after/track-narrow.png",
+      "bytes": 45532
+    },
+    {
+      "path": "after/track-tablet-viewport.png",
+      "bytes": 46227
+    },
+    {
+      "path": "after/track-tablet.png",
+      "bytes": 52632
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "version": "2026-11-11.1",
+  "source": "Geographic starter names for owner/courier verification; NOT an exhaustive delivery directory or serviceability assertion. Region reference: https://www.pbs.gov.pk/gis/",
+  "provinces": {
+    "PK-PB": "Punjab",
+    "PK-SD": "Sindh",
+    "PK-KP": "Khyber Pakhtunkhwa",
+    "PK-BA": "Balochistan",
+    "PK-ICT": "Islamabad Capital Territory",
+    "PK-AJK": "Azad Jammu and Kashmir",
+    "PK-GB": "Gilgit-Baltistan"
+  },
+  "cities": [
+    {
+      "provinceCode": "PK-PB",
+      "cityCode": "pk-pb-lahore",
+      "city": "Lahore",
+      "proposedZone": "A"
+    },
+    {
+      "provinceCode": "PK-PB",
+      "cityCode": "pk-pb-rawalpindi",
+      "city": "Rawalpindi",
+      "proposedZone": "A"
+    },
+    {
+      "provinceCode": "PK-PB",
+      "cityCode": "pk-pb-faisalabad",
+      "city": "Faisalabad",
+      "proposedZone": "A"
+    },
+    {
+      "provinceCode": "PK-PB",
+      "cityCode": "pk-pb-multan",
+      "city": "Multan",
+      "proposedZone": "B"
+    },
+    {
+      "provinceCode": "PK-PB",
+      "cityCode": "pk-pb-gujranwala",
+      "city": "Gujranwala",
+      "proposedZone": "B"
+    },
+    {
+      "provinceCode": "PK-PB",
+      "cityCode": "pk-pb-sialkot",
+      "city": "Sialkot",
+      "proposedZone": "B"
+    },
+    {
+      "provinceCode": "PK-PB",
+      "cityCode": "pk-pb-bahawalpur",
+      "city": "Bahawalpur",
+      "proposedZone": "B"
+    },
+    {
+      "provinceCode": "PK-PB",
+      "cityCode": "pk-pb-sargodha",
+      "city": "Sargodha",
+      "proposedZone": "B"
+    },
+    {
+      "provinceCode": "PK-PB",
+      "cityCode": "pk-pb-sheikhupura",
+      "city": "Sheikhupura",
+      "proposedZone": "B"
+    },
+    {
+      "provinceCode": "PK-PB",
+      "cityCode": "pk-pb-gujrat",
+      "city": "Gujrat",
+      "proposedZone": "B"
+    },
+    {
+      "provinceCode": "PK-PB",
+      "cityCode": "pk-pb-rahim-yar-khan",
+      "city": "Rahim Yar Khan",
+      "proposedZone": "B"
+    },
+    {
+      "provinceCode": "PK-PB",
+      "cityCode": "pk-pb-sahiwal",
+      "city": "Sahiwal",
+      "proposedZone": "B"
+    },
+    {
+      "provinceCode": "PK-SD",
+      "cityCode": "pk-sd-karachi",
+      "city": "Karachi",
+      "proposedZone": "A"
+    },
+    {
+      "provinceCode": "PK-SD",
+      "cityCode": "pk-sd-hyderabad",
+      "city": "Hyderabad",
+      "proposedZone": "B"
+    },
+    {
+      "provinceCode": "PK-SD",
+      "cityCode": "pk-sd-sukkur",
+      "city": "Sukkur",
+      "proposedZone": "B"
+    },
+    {
+      "provinceCode": "PK-SD",
+      "cityCode": "pk-sd-larkana",
+      "city": "Larkana",
+      "proposedZone": "B"
+    },
+    {
+      "provinceCode": "PK-SD",
+      "cityCode": "pk-sd-mirpur-khas",
+      "city": "Mirpur Khas",
+      "proposedZone": "B"
+    },
+    {
+      "provinceCode": "PK-SD",
+      "cityCode": "pk-sd-nawabshah",
+      "city": "Nawabshah",
+      "proposedZone": "B"
+    },
+    {
+      "provinceCode": "PK-KP",
+      "cityCode": "pk-kp-peshawar",
+      "city": "Peshawar",
+      "proposedZone": "B"
+    },
+    {
+      "provinceCode": "PK-KP",
+      "cityCode": "pk-kp-mardan",
+      "city": "Mardan",
+      "proposedZone": "B"
+    },
+    {
+      "provinceCode": "PK-KP",
+      "cityCode": "pk-kp-abbottabad",
+      "city": "Abbottabad",
+      "proposedZone": "B"
+    },
+    {
+      "provinceCode": "PK-KP",
+      "cityCode": "pk-kp-mingora",
+      "city": "Mingora",
+      "proposedZone": "B"
+    },
+    {
+      "provinceCode": "PK-KP",
+      "cityCode": "pk-kp-kohat",
+      "city": "Kohat",
+      "proposedZone": "B"
+    },
+    {
+      "provinceCode": "PK-KP",
+      "cityCode": "pk-kp-dera-ismail-khan",
+      "city": "Dera Ismail Khan",
+      "proposedZone": "B"
+    },
+    {
+      "provinceCode": "PK-BA",
+      "cityCode": "pk-ba-quetta",
+      "city": "Quetta",
+      "proposedZone": "B"
+    },
+    {
+      "provinceCode": "PK-BA",
+      "cityCode": "pk-ba-khuzdar",
+      "city": "Khuzdar",
+      "proposedZone": "B"
+    },
+    {
+      "provinceCode": "PK-BA",
+      "cityCode": "pk-ba-turbat",
+      "city": "Turbat",
+      "proposedZone": "B"
+    },
+    {
+      "provinceCode": "PK-BA",
+      "cityCode": "pk-ba-gwadar",
+      "city": "Gwadar",
+      "proposedZone": "B"
+    },
+    {
+      "provinceCode": "PK-ICT",
+      "cityCode": "pk-ict-islamabad",
+      "city": "Islamabad",
+      "proposedZone": "A"
+    },
+    {
+      "provinceCode": "PK-AJK",
+      "cityCode": "pk-ajk-muzaffarabad",
+      "city": "Muzaffarabad",
+      "proposedZone": "B"
+    },
+    {
+      "provinceCode": "PK-AJK",
+      "cityCode": "pk-ajk-mirpur",
+      "city": "Mirpur",
+      "proposedZone": "B"
+    },
+    {
+      "provinceCode": "PK-AJK",
+      "cityCode": "pk-ajk-kotli",
+      "city": "Kotli",
+      "proposedZone": "B"
+    },
+    {
+      "provinceCode": "PK-GB",
+      "cityCode": "pk-gb-gilgit",
+      "city": "Gilgit",
+      "proposedZone": "B"
+    },
+    {
+      "provinceCode": "PK-GB",
+      "cityCode": "pk-gb-skardu",
+      "city": "Skardu",
+      "proposedZone": "B"
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "phase": 11,
+  "date": "2026-11-10",
+  "timezone": "Asia/Karachi",
+  "measuredAt": "2026-11-10T18:15:31.064Z",
+  "productionDeployed": false,
+  "publicAccessEnabled": false,
+  "liveCheckoutEnabled": false,
+  "realAdministratorCredentialsChanged": false,
+  "realCustomerDataChanged": false,
+  "realOrdersCreated": 0,
+  "realMessagesSent": 0,
+  "backend": {
+    "buildPassed": true,
+    "warnings": 0,
+    "errors": 0,
+    "passed": 144,
+    "failed": 0,
+    "skipped": 0,
+    "postgresql": true,
+    "trx": "tests/TheRipplers.Api.Tests/TestResults/LOQ_SAMEER_2026-11-10_22_53_32_net10.0.trx"
+  },
+  "frontendBuilds": {
+    "storefront": {
+      "passed": true,
+      "initialKB": 333.94,
+      "estimatedTransferKB": 95.19,
+      "softWarning": true,
+      "phase10InitialKB": 333.5
+    },
+    "admin": {
+      "passed": true,
+      "initialKB": 302.72,
+      "estimatedTransferKB": 84.94,
+      "softWarning": true,
+      "phase10InitialKB": 299.95
+    },
+    "warningBudgetKB": 300,
+    "hardBudgetKB": 350,
+    "node": "24.22.2",
+    "schemaChanges": 0,
+    "newRuntimeDependencies": 0,
+    "developmentOnlyDependency": "axe-core 4.14.0"
+  },
+  "browserTests": {
+    "distinctPassed": 72,
+    "failed": 0,
+    "suites": [
+      {
+        "suite": "foundation",
+        "passed": 22,
+        "failed": 0,
+        "log": ".local/phase11-test.log"
+      },
+      {
+        "suite": "catalog",
+        "passed": 30,
+        "failed": 0,
+        "log": ".local/phase11-test-catalog.log"
+      },
+      {
+        "suite": "adminInventory",
+        "passed": 4,
+        "failed": 0,
+        "log": ".local/phase11-test-admin.log"
+      },
+      {
+        "suite": "shopping",
+        "passed": 4,
+        "failed": 0,
+        "log": ".local/phase11-test-shopping.log"
+      },
+      {
+        "suite": "orders",
+        "passed": 4,
+        "failed": 0,
+        "log": ".local/phase11-test-orders.log"
+      },
+      {
+        "suite": "engagement",
+        "passed": 4,
+        "failed": 0,
+        "log": ".local/phase11-test-engagement.log"
+      },
+      {
+        "suite": "visual",
+        "passed": 4,
+        "failed": 0,
+        "log": ".local/phase11-visual-after.log"
+      }
+    ]
+  },
+  "visual": {
+    "engine": "Microsoft Edge 157 via Playwright 1.65.0",
+    "widths": [
+      1440,
+      768,
+      390,
+      320
+    ],
+    "checkedFinalStates": 136,
+    "violations": 0,
+    "overflow": 0,
+    "brokenVisibleImages": 0,
+    "consoleErrors": 0,
+    "developmentSmokePages": 24,
+    "automatedRules": [
+      "wcag2a",
+      "wcag2aa",
+      "wcag21aa",
+      "best-practice"
+    ],
+    "manualLimitations": [
+      "Image-background/native-control incomplete checks retained in manifest",
+      "No formal WCAG certification",
+      "No physical-device, Safari or Firefox verification"
+    ],
+    "evidence": "docs/visual-qa/manifest.json",
+    "gallery": "docs/visual-qa/index.html"
+  },
+  "lighthouse": {
+    "tool": "Lighthouse 13.6.0",
+    "methodology": "Three fresh-browser cold-cache mobile trials per page, warm SSR/API processes, default simulated mobile network/CPU. Desktop preset once per page. Populated pages use explicitly isolated test records and conceptual image fixtures, not real inventory. No field INP claim.",
+    "rawReports": ".local/phase11-preview",
+    "pages": [
+      {
+        "name": "home",
+        "url": "https://localhost:7080/",
+        "mobileScores": [
+          100,
+          100,
+          100
+        ],
+        "mobileMedian": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 1808.394,
+          "cls": 0,
+          "tbtMs": 13,
+          "fcpMs": 836.55
+        },
+        "desktop": {
+          "measuredAt": "2026-11-10T18:11:07.654Z",
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 474.481,
+          "cls": 0,
+          "tbtMs": 0,
+          "fcpMs": 224.981
+        }
+      },
+      {
+        "name": "listing",
+        "url": "http://127.0.0.1:4300/products?sort=price-asc",
+        "mobileScores": [
+          98,
+          98,
+          98
+        ],
+        "mobileMedian": {
+          "performance": 98,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 2480.8714999999993,
+          "cls": 0,
+          "tbtMs": 19,
+          "fcpMs": 670.64045
+        },
+        "desktop": {
+          "measuredAt": "2026-11-10T18:12:04.689Z",
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 595.09025,
+          "cls": 0,
+          "tbtMs": 0,
+          "fcpMs": 181.81805
+        }
+      },
+      {
+        "name": "product",
+        "url": "http://127.0.0.1:4300/products/test-cotton-study",
+        "mobileScores": [
+          99,
+          98,
+          99
+        ],
+        "mobileMedian": {
+          "performance": 99,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 2155.8838,
+          "cls": 0,
+          "tbtMs": 6.5,
+          "fcpMs": 659.4419
+        },
+        "desktop": {
+          "measuredAt": "2026-11-10T18:13:01.674Z",
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 625.4295000000001,
+          "cls": 0,
+          "tbtMs": 0,
+          "fcpMs": 176.4859
+        }
+      }
+    ],
+    "fieldINPMeasured": false
+  },
+  "npmAudit": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0,
+    "total": 0
+  },
+  "database": {
+    "users": 1,
+    "customers": 0,
+    "products": 1,
+    "variants": 3,
+    "onHand": 0,
+    "reserved": 0,
+    "movements": 0,
+    "orders": 0,
+    "migrations": 9,
+    "sentMessages": 0,
+    "testDatabases": 0
+  },
+  "preview": {
+    "measuredAt": "2026-11-10T18:14:46.109Z",
+    "origin": "https://localhost:7080",
+    "homepageStatus": 200,
+    "tlsVerified": true,
+    "readyStatus": 200,
+    "checkoutOptionsStatus": 200,
+    "liveCheckoutEnabled": false,
+    "currency": "PKR",
+    "anonymousOperationsStatus": 401
+  },
+  "reference": {
+    "home": "https://www.kottonfruit.com/",
+    "listing": "https://www.kottonfruit.com/collections/new-in",
+    "product": "https://www.kottonfruit.com/products/kotn-legacy-faux-leather-jacket",
+    "realBrowserInspected": true,
+    "proprietaryAssetsCopiedIntoApplication": false,
+    "temporaryRepeatTimeoutResolved": true
+  },
+  "remaining": [
+    "Approved brand/campaign/product assets and business/legal content",
+    "Public best-seller ranking unavailable",
+    "Notification/recovery provider verification",
+    "Soft bundle warnings: storefront 333.94 kB, admin 302.72 kB",
+    "Physical-device/cross-browser/assistive technology review",
+    "Phase 10 hosting, access, monitoring, recovery and launch approvals"
+  ],
+  "stopAfterPhase11": true
+}

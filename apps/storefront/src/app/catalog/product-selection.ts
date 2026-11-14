@@ -1,0 +1,51 @@
+import { ChangeDetectionStrategy, Component, computed, effect, inject, input, output, signal, DestroyRef } from '@angular/core';
+import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
+import { CatalogApi } from './catalog.api';
+import { WishlistStore } from './wishlist.store';
+import { discountPercent, pkr } from './catalog.models';
+import type { CatalogProduct, CatalogVariant } from './catalog.models';
+import { Icon } from '../ui/icon';
+import { CartState } from '../shopping/cart.state';
+import { OverlayState } from '../core/overlay-state';
+
+@Component({ selector: 'rip-product-selection', imports: [Icon], changeDetection: ChangeDetectionStrategy.OnPush,
+  template: `@if (selected(); as variant) {
+    <div class="price"><strong>{{ money(variant.price) }}</strong>@if (variant.compareAtPrice && variant.compareAtPrice > variant.price) {<s>{{ money(variant.compareAtPrice) }}</s><span class="discount">−{{ discount() }}%</span>}</div>
+    @for (option of options(); track option.name) {<fieldset><legend>{{ option.name }}: <strong>{{ selectedValues()[option.name] }}</strong></legend><div class="choices">@for (value of option.values; track value.value) {<button type="button" [attr.aria-pressed]="selectedValues()[option.name] === value.value" (click)="choose(option.name, value.value)">@if (value.color) {<i [style.background-color]="value.color" aria-hidden="true"></i>}{{ value.value }}</button>}</div></fieldset>}
+    <div class="availability" role="status" aria-live="polite">@if (checking()) {Checking current availability…} @else if (stockError()) {{{ stockError() }}} @else if (stock(); as value) {@if (value.available) {<span class="stock-dot" aria-hidden="true"></span>In stock @if (value.availableQuantity !== null) {<span>· {{ value.availableQuantity }} available</span>}} @else {Out of stock for this selection.}}</div>
+    <div class="purchase-tools"><label>Quantity<input type="number" min="1" [max]="maxQuantity()" [value]="quantity()" [disabled]="!stock()?.available || checking()" (input)="setQuantity($event)"></label><button type="button" class="wish" [attr.aria-pressed]="wishlist.slugs().includes(product().slug)" (click)="wishlist.toggle(product().slug)"><rip-icon name="heart"/>{{ wishlist.slugs().includes(product().slug) ? 'Saved to wishlist' : 'Save to wishlist' }}</button></div>
+    <p class="wishlist-note" role="status">{{ wishlist.message() || 'Wishlist is saved on this browser, without an account.' }}</p>
+    <button class="add-to-bag" type="button" [disabled]="!stock()?.available||stock()?.availableQuantity===null||checking()||!!stockError()||cart.busy()" (click)="add()">{{cart.busy()?'Adding…':'Add to bag'}}</button>
+    @if(stock()?.availableQuantity===null){<p class="cart-note">Stock tracking must be configured before this item can be ordered.</p>}
+    @if(cart.error()){<p class="cart-note" role="alert">{{cart.error()}}</p>}
+    <button class="refresh" type="button" [disabled]="checking()" (click)="refreshStock()">Refresh availability</button>
+  }`, styleUrl: './product-selection.scss' })
+export class ProductSelection {
+  readonly product = input.required<CatalogProduct>(); readonly mediaSelected = output<string | null>(); readonly selectedValues = signal<Record<string, string>>({}); readonly quantity = signal(1);
+  readonly checking = signal(false); readonly stockError = signal(''); readonly freshStock = signal<Record<string, Pick<CatalogVariant, 'available' | 'availableQuantity'>>>({});
+  readonly wishlist = inject(WishlistStore); private readonly api = inject(CatalogApi); private readonly destroy = inject(DestroyRef); private request = 0;
+  readonly cart=inject(CartState);private readonly overlay=inject(OverlayState);
+  readonly money = pkr;
+  readonly options = computed(() => {
+    const result = new Map<string, Map<string, { value: string; color: string | null }>>();
+    for (const variant of this.product().variants) for (const option of variant.options) { if (!result.has(option.name)) result.set(option.name, new Map()); result.get(option.name)!.set(option.value, option); }
+    return [...result].map(([name, values]) => ({ name, values: [...values.values()] }));
+  });
+  readonly selected = computed(() => this.product().variants.find(variant => variant.options.every(option => this.selectedValues()[option.name] === option.value)) ?? null);
+  readonly stock = computed(() => { const selected = this.selected(); return selected ? this.freshStock()[selected.id] ?? selected : null; });
+  readonly maxQuantity = computed(() => Math.max(1, Math.min(99, this.stock()?.availableQuantity ?? 99)));
+  readonly discount = computed(() => { const variant = this.selected(); return variant ? discountPercent(variant.price, variant.compareAtPrice) : 0; });
+  constructor() { effect(()=>this.mediaSelected.emit(this.selected()?.mediaId??null)); effect(() => { const product = this.product(); const variant = product.variants.find(item => item.available) ?? product.variants[0]; this.selectedValues.set(Object.fromEntries(variant?.options.map(option => [option.name, option.value]) ?? [])); this.quantity.set(1); this.freshStock.set({}); this.stockError.set(''); }); }
+  choose(name: string, value: string): void {
+    const matches = this.product().variants.filter(variant => variant.options.some(option => option.name === name && option.value === value));
+    const variant = matches.find(item => item.options.every(option => option.name === name || this.selectedValues()[option.name] === option.value)) ?? matches[0];
+    if (!variant) return;
+    this.selectedValues.set(Object.fromEntries(variant.options.map(option => [option.name, option.value]))); this.quantity.set(1); this.refreshStock();
+  }
+  setQuantity(event: Event): void { this.quantity.set(Math.min(this.maxQuantity(), Math.max(1, Math.trunc(Number((event.target as HTMLInputElement).value)) || 1))); }
+  async add():Promise<void>{const variant=this.selected();if(variant&&await this.cart.add(variant.id,this.quantity()))this.overlay.active.set('cart');}
+  refreshStock(): void {
+    const request = ++this.request; this.checking.set(true); this.stockError.set('');
+    this.api.availability(this.product().slug).pipe(takeUntilDestroyed(this.destroy)).subscribe({ next: values => { if (request !== this.request) return; this.freshStock.set(Object.fromEntries(values.map(value => [value.id, value]))); this.checking.set(false); this.quantity.set(Math.min(this.quantity(), this.maxQuantity())); }, error: () => { if (request !== this.request) return; this.checking.set(false); this.freshStock.set({}); this.stockError.set('Current availability could not be verified. Please retry.'); } });
+  }
+}

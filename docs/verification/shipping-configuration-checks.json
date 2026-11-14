@@ -1,0 +1,237 @@
+{
+  "reviewDate": "2026-11-12",
+  "timezone": "Asia/Karachi",
+  "measuredAt": "2026-11-11T20:09:20.867Z",
+  "scope": "Shipping completion verification; no deployment or live activation",
+  "database": {
+    "database": "ripplers",
+    "migrations": [
+      "20261108180212_InitialFoundation",
+      "20261108180300_FoundationGuards",
+      "20261108195511_PublicCatalog",
+      "20261108211415_CatalogQueryIndexes",
+      "20261108222156_AdminCatalog",
+      "20261109151536_InventoryManagementIndexes",
+      "20261109160749_ShoppingAndCodCheckout",
+      "20261109173940_OrderFulfillmentAndCod",
+      "20261109182932_CustomersMarketingAndContent",
+      "20261110212829_NationalShipping"
+    ],
+    "regions": 7,
+    "cities": 34,
+    "enabledCities": 0,
+    "zones": [
+      {
+        "code": "A",
+        "enabled": false
+      },
+      {
+        "code": "B",
+        "enabled": false
+      },
+      {
+        "code": "C",
+        "enabled": false
+      }
+    ],
+    "couriers": [
+      {
+        "code": "leopards",
+        "enabled": false
+      },
+      {
+        "code": "postex",
+        "enabled": false
+      },
+      {
+        "code": "tcs",
+        "enabled": false
+      }
+    ],
+    "rateCount": 12,
+    "enabledRates": 0,
+    "approvedRates": 0,
+    "coverage": 0,
+    "localities": 0,
+    "profile": {
+      "DispatchCity": "Lahore",
+      "Country": "PK",
+      "Currency": "PKR",
+      "Payment": "Cash on Delivery",
+      "PackagingWeightGrams": null
+    },
+    "checkout": "false",
+    "users": 1,
+    "customers": 0,
+    "orders": 0,
+    "products": 1,
+    "variants": 3,
+    "onHand": 0,
+    "reserved": 0,
+    "movements": 0,
+    "testDatabasesRemaining": 0
+  },
+  "existingBusinessCountsUnchanged": {
+    "users": 1,
+    "customers": 0,
+    "orders": 0,
+    "products": 1,
+    "variants": 3,
+    "onHand": 0,
+    "reserved": 0,
+    "movements": 0
+  },
+  "migrations": {
+    "applied": 10,
+    "pending": 0,
+    "pendingModelChanges": false,
+    "additiveShippingMigration": "20261110212829_NationalShipping"
+  },
+  "backend": {
+    "passed": 154,
+    "failed": 0,
+    "skipped": 0,
+    "releaseBuildWarnings": 0,
+    "releaseBuildErrors": 0,
+    "log": ".local/shipping-backend-final.log"
+  },
+  "browser": {
+    "uniqueCasesPassed": 74,
+    "failed": 0,
+    "channel": "msedge",
+    "suites": [
+      {
+        "name": "test",
+        "passed": 22,
+        "failed": 0,
+        "log": ".local/shipping-final-test.log"
+      },
+      {
+        "name": "test-catalog",
+        "passed": 30,
+        "failed": 0,
+        "log": ".local/shipping-final-test-catalog.log"
+      },
+      {
+        "name": "test-admin",
+        "passed": 6,
+        "failed": 0,
+        "log": ".local/shipping-final-test-admin.log"
+      },
+      {
+        "name": "test-shopping",
+        "passed": 4,
+        "failed": 0,
+        "log": ".local/shipping-final-test-shopping.log"
+      },
+      {
+        "name": "test-orders",
+        "passed": 4,
+        "failed": 0,
+        "log": ".local/shipping-final-test-orders.log"
+      },
+      {
+        "name": "test-engagement",
+        "passed": 4,
+        "failed": 0,
+        "log": ".local/shipping-final-test-engagement.log"
+      },
+      {
+        "name": "test-visual",
+        "passed": 4,
+        "failed": 0,
+        "log": ".local/shipping-final-test-visual.log"
+      }
+    ],
+    "additionalFreshMobileScreenshotCasePassed": 1,
+    "visual": [
+      {
+        "project": "desktop",
+        "width": 1440,
+        "states": 33,
+        "accessibilityViolations": 0,
+        "overflows": 0,
+        "brokenImages": 0,
+        "consoleErrors": 0
+      },
+      {
+        "project": "mobile",
+        "width": 390,
+        "states": 35,
+        "accessibilityViolations": 0,
+        "overflows": 0,
+        "brokenImages": 0,
+        "consoleErrors": 0
+      },
+      {
+        "project": "narrow",
+        "width": 320,
+        "states": 35,
+        "accessibilityViolations": 0,
+        "overflows": 0,
+        "brokenImages": 0,
+        "consoleErrors": 0
+      },
+      {
+        "project": "tablet",
+        "width": 768,
+        "states": 33,
+        "accessibilityViolations": 0,
+        "overflows": 0,
+        "brokenImages": 0,
+        "consoleErrors": 0
+      }
+    ]
+  },
+  "builds": {
+    "storefront": {
+      "passed": true,
+      "ssr": true,
+      "initialRawKB": 334.26,
+      "estimatedTransferKB": 95.26
+    },
+    "admin": {
+      "passed": true,
+      "initialRawKB": 302.72,
+      "estimatedTransferKB": 84.94
+    },
+    "warningBudgetKB": 300,
+    "budgetsUnchanged": true,
+    "log": ".local/shipping-production-builds-final.log",
+    "lighthouseRerun": false
+  },
+  "preview": {
+    "measuredAt": "2026-11-11T20:05:00.028Z",
+    "origin": "https://localhost:7080",
+    "homepageStatus": 200,
+    "tlsVerified": true,
+    "readyStatus": 200,
+    "checkoutOptionsStatus": 200,
+    "liveCheckoutEnabled": false,
+    "currency": "PKR",
+    "anonymousOperationsStatus": 401,
+    "anonymousShippingConfigurationStatus": 401,
+    "regions": 7,
+    "enabledCities": 0
+  },
+  "urls": {
+    "shipping": "https://localhost:7080/admin/shipping",
+    "login": "https://localhost:7080/admin/login",
+    "storefront": "https://localhost:7080/",
+    "directSsr": "http://localhost:4200/"
+  },
+  "screenshots": [
+    "docs/visual-qa/shipping/inactive-drafts-desktop.png",
+    "docs/visual-qa/shipping/inactive-drafts-mobile.png",
+    "docs/visual-qa/shipping/test-comparison-desktop.png",
+    "docs/visual-qa/shipping/test-comparison-mobile.png"
+  ],
+  "remainingBusinessApprovals": [
+    "Courier merchant coverage/exclusion files",
+    "Actual customer-facing weight/COD rates and terms",
+    "Delivery windows and day definitions",
+    "Verified packaging and product weights",
+    "Lahore pickup/return details",
+    "Pending-confirmation hold and manual COD/return procedures"
+  ]
+}

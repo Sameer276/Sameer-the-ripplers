@@ -1,0 +1,35 @@
+server {
+    listen 8443 ssl default_server;
+    server_name ${PUBLIC_HOST};
+    if ($host != "${PUBLIC_HOST}") { return 444; }
+    ssl_certificate /run/secrets/tls_cert;
+    ssl_certificate_key /run/secrets/tls_key;
+    ssl_protocols TLSv1.2 TLSv1.3;
+    server_tokens off;
+    client_max_body_size 9m;
+    client_header_timeout 15s;
+    client_body_timeout 20s;
+    keepalive_timeout 20s;
+    # No request lines/query strings, addresses, tokens or customer identifiers.
+    access_log off;
+    error_log /dev/stderr crit;
+    add_header Strict-Transport-Security 'max-age=31536000' always;
+    add_header X-Content-Type-Options nosniff always;
+    location /admin {
+        proxy_pass http://admin:8080;
+        proxy_set_header Host $host;
+    }
+    location / {
+        proxy_pass http://api:8080;
+        proxy_http_version 1.1;
+        proxy_set_header Host $host;
+        proxy_set_header X-Forwarded-Proto https;
+        proxy_set_header X-Forwarded-For $remote_addr;
+        proxy_set_header X-Forwarded-Host '';
+        proxy_set_header X-Ripplers-Proxy-Key '';
+        proxy_set_header X-Ripplers-Client-IP '';
+        proxy_set_header X-Ripplers-Render-Origin '';
+        proxy_read_timeout 30s;
+        proxy_buffering off;
+    }
+}

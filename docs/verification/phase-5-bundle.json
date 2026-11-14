@@ -1,0 +1,49 @@
+{
+  "initialRawBytes": 325130,
+  "estimatedTransferBytes": 90640,
+  "warningBudgetBytes": 300000,
+  "hardBudgetBytes": 350000,
+  "tiptapInputs": [],
+  "largestSharedInputs": [
+    {
+      "path": "node_modules/@angular/core/fesm2022/_debug_node-chunk.mjs",
+      "bytes": 114632
+    },
+    {
+      "path": "node_modules/@angular/router/fesm2022/_router-chunk.mjs",
+      "bytes": 68269
+    },
+    {
+      "path": "node_modules/@angular/core/fesm2022/_effect-chunk2.mjs",
+      "bytes": 26854
+    },
+    {
+      "path": "node_modules/@angular/common/fesm2022/_module-chunk.mjs",
+      "bytes": 21463
+    },
+    {
+      "path": "node_modules/@angular/core/fesm2022/primitives-event-dispatch.mjs",
+      "bytes": 10902
+    },
+    {
+      "path": "node_modules/@angular/platform-browser/fesm2022/_dom_renderer-chunk.mjs",
+      "bytes": 8103
+    },
+    {
+      "path": "node_modules/@angular/router/fesm2022/_router_module-chunk.mjs",
+      "bytes": 7980
+    },
+    {
+      "path": "node_modules/@angular/core/fesm2022/core.mjs",
+      "bytes": 5160
+    },
+    {
+      "path": "node_modules/@angular/core/fesm2022/_effect-chunk.mjs",
+      "bytes": 4289
+    },
+    {
+      "path": "node_modules/@angular/common/fesm2022/_location-chunk.mjs",
+      "bytes": 3864
+    }
+  ]
+}

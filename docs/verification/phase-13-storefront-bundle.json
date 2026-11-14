@@ -1,0 +1,115 @@
+{
+  "measuredAt": "2026-11-12T23:05:23.633Z",
+  "method": "Angular production esbuild stats; static browser import graph from main, excluding lazy imports, CSS and server outputs.",
+  "initialJavaScriptBytes": 332726,
+  "chunks": [
+    {
+      "name": "main-ZLXDHGT7.js",
+      "bytes": 12087
+    },
+    {
+      "name": "chunk-SJ4HT76D.js",
+      "bytes": 1384
+    },
+    {
+      "name": "chunk-5VCKA3TY.js",
+      "bytes": 330
+    },
+    {
+      "name": "chunk-7G5S6YSK.js",
+      "bytes": 219361
+    },
+    {
+      "name": "chunk-7CGTOI24.js",
+      "bytes": 618
+    },
+    {
+      "name": "chunk-Z2P6VTDY.js",
+      "bytes": 96160
+    },
+    {
+      "name": "chunk-MVLWOVKD.js",
+      "bytes": 237
+    },
+    {
+      "name": "chunk-MZXJ33NA.js",
+      "bytes": 1093
+    },
+    {
+      "name": "chunk-PXLIBZ26.js",
+      "bytes": 1456
+    }
+  ],
+  "contributions": [
+    {
+      "name": "@angular/core",
+      "bytes": 168319
+    },
+    {
+      "name": "@angular/router",
+      "bytes": 76047
+    },
+    {
+      "name": "@angular/common",
+      "bytes": 32023
+    },
+    {
+      "name": "rxjs",
+      "bytes": 20729
+    },
+    {
+      "name": "application",
+      "bytes": 15426
+    },
+    {
+      "name": "@angular/platform-browser",
+      "bytes": 14017
+    },
+    {
+      "name": "tslib",
+      "bytes": 1905
+    }
+  ],
+  "applicationInputs": [
+    {
+      "path": "apps/storefront/src/app/core/store-state.ts",
+      "bytes": 440
+    },
+    {
+      "path": "apps/storefront/src/app/app.ts",
+      "bytes": 8676
+    },
+    {
+      "path": "apps/storefront/src/app/app.routes.ts",
+      "bytes": 2246
+    },
+    {
+      "path": "apps/storefront/src/app/app.config.ts",
+      "bytes": 106
+    },
+    {
+      "path": "apps/storefront/src/main.ts",
+      "bytes": 28
+    },
+    {
+      "path": "apps/storefront/src/app/content/content.store.ts",
+      "bytes": 1157
+    },
+    {
+      "path": "apps/storefront/src/app/catalog/catalog.tokens.ts",
+      "bytes": 258
+    },
+    {
+      "path": "apps/storefront/src/app/core/overlay-state.ts",
+      "bytes": 173
+    },
+    {
+      "path": "apps/storefront/src/app/shopping/cart.state.ts",
+      "bytes": 1006
+    },
+    {
+      "path": "apps/storefront/src/app/ui/icon.ts",
+      "bytes": 1336
+    }
+  ]
+}

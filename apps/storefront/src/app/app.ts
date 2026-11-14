@@ -1,0 +1,28 @@
+import { ChangeDetectionStrategy, Component, afterNextRender, inject } from '@angular/core';
+import { RouterLink, RouterOutlet } from '@angular/router';
+import { Icon } from './ui/icon';
+import { StoreNavigation } from './ui/navigation';
+import { StoreFooter } from './ui/footer';
+import { StoreOverlay } from './ui/store-overlay';
+import type { OverlayKind } from './core/overlay-kind';
+import { StoreState } from './core/store-state';
+import { OverlayState } from './core/overlay-state';
+import { CartState } from './shopping/cart.state';
+import {ContentStore} from './content/content.store';
+
+@Component({ selector: 'rip-root', imports: [RouterLink, RouterOutlet, Icon, StoreNavigation, StoreFooter, StoreOverlay], changeDetection: ChangeDetectionStrategy.OnPush,
+  template: `<a class="skip-link" href="#main">Skip to content</a><div class="storefront">
+    <div class="announcement" role="region" aria-label="Store announcement"><span>PAKISTAN / PKR</span><a routerLink="/" fragment="new-arrivals">A first look at The Ripplers <span aria-hidden="true">↗</span></a><span>CASH ON DELIVERY</span></div>
+    <header class="store-header"><div class="masthead sf-container"><div class="left-tools"><button type="button" class="icon-button menu-button" aria-label="Open menu" aria-haspopup="dialog" (click)="open('menu')"><rip-icon name="menu"/></button><button type="button" class="search-button" aria-label="Search products" aria-haspopup="dialog" (click)="open('search')"><rip-icon name="search"/><span>Search</span></button><span class="market-label">PAKISTAN</span></div>
+    <a class="wordmark" routerLink="/">@if(content.data()?.site?.logo;as logo){<img [src]="logo.url" [width]="logo.width" [height]="logo.height" [alt]="content.business()?.logoAlt||store.brandName()" style="height:48px;width:auto;max-width:190px;object-fit:contain">}@else{{{ store.brandName().toUpperCase() }}<small>TEXT IDENTITY / LOGO PLACEHOLDER</small>}</a>
+    <div class="right-tools"><button type="button" class="icon-button mobile-search" aria-label="Search products" aria-haspopup="dialog" (click)="open('search')"><rip-icon name="search"/></button><button type="button" class="icon-button desktop-tool" aria-label="Open wishlist" aria-haspopup="dialog" (click)="open('wishlist')"><rip-icon name="heart"/></button><button type="button" class="icon-button desktop-tool" aria-label="Open account" aria-haspopup="dialog" (click)="open('account')"><rip-icon name="user"/></button><button type="button" class="icon-button bag-button" [attr.aria-label]="'Open shopping bag, '+cart.count()+' items'" aria-haspopup="dialog" (click)="open('cart')"><rip-icon name="bag"/><span>{{cart.count()}}</span></button></div></div>@defer (hydrate on hover; hydrate on interaction) {<rip-store-navigation class="desktop-navigation"/>}</header>
+    <main id="main" tabindex="-1"><router-outlet /></main>@defer (hydrate on viewport; hydrate on interaction) {<rip-store-footer (requested)="open($event)"/>}
+    <nav class="mobile-bottom" aria-label="Quick navigation"><a routerLink="/" aria-label="Home"><rip-icon name="grid"/><span>Home</span></a><a routerLink="/collections"><rip-icon name="box"/><span>Collections</span></a><button type="button" (click)="open('wishlist')"><rip-icon name="heart"/><span>Wishlist</span></button><button type="button" (click)="open('account')"><rip-icon name="user"/><span>Account</span></button></nav>
+    @defer (when overlay()) {@if (overlay(); as kind) {<rip-store-overlay [kind]="kind" (closed)="overlay.set(null)"/>}}
+  </div>`, styleUrl: './store-shell.scss' })
+export class App {
+  readonly store = inject(StoreState); readonly overlay = inject(OverlayState).active;
+  readonly cart=inject(CartState);readonly content=inject(ContentStore);
+  constructor() { afterNextRender(() => this.store.load()); }
+  open(kind: OverlayKind): void { this.overlay.set(kind); }
+}

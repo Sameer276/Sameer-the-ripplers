@@ -1,0 +1,57 @@
+{
+  "measuredAt": "2026-11-12T23:04:50.677Z",
+  "origin": "https://localhost:7080",
+  "homepageStatus": 200,
+  "tlsVerified": true,
+  "readyStatus": 200,
+  "checkoutOptionsStatus": 200,
+  "liveCheckoutEnabled": false,
+  "currency": "PKR",
+  "anonymousOperationsStatus": 401,
+  "routeChecks": [
+    {
+      "path": "/",
+      "status": 200,
+      "finalUrl": "https://localhost:7080/",
+      "heading": "A first lookat The Ripplers."
+    },
+    {
+      "path": "/products",
+      "status": 200,
+      "finalUrl": "https://localhost:7080/products",
+      "heading": "All products"
+    },
+    {
+      "path": "/admin/login",
+      "status": 200,
+      "finalUrl": "https://localhost:7080/admin/login",
+      "heading": "Welcome back"
+    },
+    {
+      "path": "/admin/products",
+      "status": 200,
+      "finalUrl": "https://localhost:7080/admin/login",
+      "heading": "Welcome back"
+    },
+    {
+      "path": "/admin/products/new",
+      "status": 200,
+      "finalUrl": "https://localhost:7080/admin/login",
+      "heading": "Welcome back"
+    },
+    {
+      "path": "/admin/collections",
+      "status": 200,
+      "finalUrl": "https://localhost:7080/admin/login",
+      "heading": "Welcome back"
+    },
+    {
+      "path": "/admin/content/site",
+      "status": 200,
+      "finalUrl": "https://localhost:7080/admin/login",
+      "heading": "Welcome back"
+    }
+  ],
+  "directSsrStatus": 200,
+  "pageErrors": []
+}

@@ -1,0 +1,268 @@
+{
+  "measuredAt": "2026-11-08T21:42:23.608Z",
+  "tool": "Lighthouse 13.6.0",
+  "platform": "win32",
+  "cpu": "Intel(R) Core(TM) i7-14700HX",
+  "node": "v24.11.1",
+  "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36 Edg/157.0.0.0",
+  "methodology": "Three fresh-browser cold-cache mobile trials per page, warm SSR/API processes, default simulated mobile network/CPU. Desktop preset once per page. Populated pages use explicitly isolated test records and conceptual image fixtures, not real inventory. No field INP claim.",
+  "mobileSettings": {
+    "throttlingMethod": "simulate",
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "screenEmulation": {
+      "mobile": true,
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75,
+      "disabled": false
+    }
+  },
+  "pages": [
+    {
+      "name": "home",
+      "url": "http://127.0.0.1:4200/",
+      "mobile": [
+        {
+          "measuredAt": "2026-11-08T21:35:42.779Z",
+          "performance": 98,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 2458.7567500000005,
+          "cls": 0,
+          "tbtMs": 20,
+          "fcpMs": 673.55135
+        },
+        {
+          "measuredAt": "2026-11-08T21:35:57.231Z",
+          "performance": 98,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 2457.05,
+          "cls": 0,
+          "tbtMs": 8,
+          "fcpMs": 660.61
+        },
+        {
+          "measuredAt": "2026-11-08T21:36:11.598Z",
+          "performance": 98,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 2457.1305,
+          "cls": 0,
+          "tbtMs": 0,
+          "fcpMs": 662.0261
+        }
+      ],
+      "mobileMedian": {
+        "performance": 98,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "lcpMs": 2457.1305,
+        "cls": 0,
+        "tbtMs": 8,
+        "fcpMs": 662.0261
+      },
+      "desktop": {
+        "measuredAt": "2026-11-08T21:36:25.912Z",
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "lcpMs": 614.37175,
+        "cls": 0,
+        "tbtMs": 0,
+        "fcpMs": 178.67435
+      }
+    },
+    {
+      "name": "listing",
+      "url": "http://127.0.0.1:4300/products?sort=price-asc",
+      "mobile": [
+        {
+          "measuredAt": "2026-11-08T21:41:27.439Z",
+          "performance": 98,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 2309.80975,
+          "cls": 0,
+          "tbtMs": 8,
+          "fcpMs": 684.56195
+        },
+        {
+          "measuredAt": "2026-11-08T21:41:42.203Z",
+          "performance": 98,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 2335.0095,
+          "cls": 0,
+          "tbtMs": 45,
+          "fcpMs": 674.0019
+        },
+        {
+          "measuredAt": "2026-11-08T21:41:56.971Z",
+          "performance": 98,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 2340.095,
+          "cls": 0,
+          "tbtMs": 21,
+          "fcpMs": 678.819
+        }
+      ],
+      "mobileMedian": {
+        "performance": 98,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "lcpMs": 2335.0095,
+        "cls": 0,
+        "tbtMs": 21,
+        "fcpMs": 678.819
+      },
+      "desktop": {
+        "measuredAt": "2026-11-08T21:42:11.693Z",
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "lcpMs": 586.56,
+        "cls": 0,
+        "tbtMs": 0,
+        "fcpMs": 190.712
+      }
+    },
+    {
+      "name": "product",
+      "url": "http://127.0.0.1:4300/products/test-cotton-study",
+      "mobile": [
+        {
+          "measuredAt": "2026-11-08T21:37:38.119Z",
+          "performance": 99,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 2148.8314,
+          "cls": 0,
+          "tbtMs": 0,
+          "fcpMs": 652.4157
+        },
+        {
+          "measuredAt": "2026-11-08T21:37:52.352Z",
+          "performance": 98,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 2301.7066,
+          "cls": 0,
+          "tbtMs": 0,
+          "fcpMs": 657.3533
+        },
+        {
+          "measuredAt": "2026-11-08T21:38:06.656Z",
+          "performance": 99,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 2156.9898000000003,
+          "cls": 0,
+          "tbtMs": 2,
+          "fcpMs": 655.4949
+        }
+      ],
+      "mobileMedian": {
+        "performance": 99,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "lcpMs": 2156.9898000000003,
+        "cls": 0,
+        "tbtMs": 0,
+        "fcpMs": 655.4949
+      },
+      "desktop": {
+        "measuredAt": "2026-11-08T21:38:21.029Z",
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "lcpMs": 631.74075,
+        "cls": 0,
+        "tbtMs": 0,
+        "fcpMs": 182.34815
+      }
+    }
+  ],
+  "rawReports": ".local/phase4-preview",
+  "browserChecks": {
+    "measuredAt": "2026-11-08T21:32:46.080Z",
+    "origin": "http://127.0.0.1:4300",
+    "browser": "157.0.4341.42",
+    "firstProductSlug": "test-cotton-study",
+    "methodology": "Native Event Timing and CLS session windows, 4x CPU throttling; quick view, variants, zoom and wishlist. Scripted lab sample, not field INP.",
+    "results": [
+      {
+        "width": 360,
+        "errors": [],
+        "overflow": false,
+        "initialCatalogReadsAfterSsr": [],
+        "listing": {
+          "observedInteractionsAtLeast16ms": 2,
+          "slowestObservedInteractionMs": 40,
+          "cls": 0
+        },
+        "detail": {
+          "observedInteractionsAtLeast16ms": 5,
+          "slowestObservedInteractionMs": 48,
+          "cls": 0
+        }
+      },
+      {
+        "width": 390,
+        "errors": [],
+        "overflow": false,
+        "initialCatalogReadsAfterSsr": [],
+        "listing": {
+          "observedInteractionsAtLeast16ms": 2,
+          "slowestObservedInteractionMs": 40,
+          "cls": 0
+        },
+        "detail": {
+          "observedInteractionsAtLeast16ms": 5,
+          "slowestObservedInteractionMs": 32,
+          "cls": 0
+        }
+      },
+      {
+        "width": 768,
+        "errors": [],
+        "overflow": false,
+        "initialCatalogReadsAfterSsr": [],
+        "listing": {
+          "observedInteractionsAtLeast16ms": 2,
+          "slowestObservedInteractionMs": 56,
+          "cls": 0
+        },
+        "detail": {
+          "observedInteractionsAtLeast16ms": 5,
+          "slowestObservedInteractionMs": 40,
+          "cls": 0
+        }
+      },
+      {
+        "width": 1440,
+        "errors": [],
+        "overflow": false,
+        "initialCatalogReadsAfterSsr": [],
+        "listing": {
+          "observedInteractionsAtLeast16ms": 2,
+          "slowestObservedInteractionMs": 48,
+          "cls": 0
+        },
+        "detail": {
+          "observedInteractionsAtLeast16ms": 5,
+          "slowestObservedInteractionMs": 32,
+          "cls": 0
+        }
+      }
+    ]
+  }
+}

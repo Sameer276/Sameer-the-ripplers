@@ -1,0 +1,4 @@
+<Solution>
+  <Folder Name="/services/"><Project Path="services/api/TheRipplers.Api.csproj" /></Folder>
+  <Folder Name="/tests/"><Project Path="tests/TheRipplers.Api.Tests/TheRipplers.Api.Tests.csproj" /><Project Path="tests/CatalogBrowserHost/CatalogBrowserHost.csproj" /></Folder>
+</Solution>

@@ -1,0 +1,163 @@
+{
+  "phase": 10,
+  "scanner": "Trivy 0.69.3",
+  "mode": "Local exported image archives; no image upload or Docker socket access",
+  "sourceSecretScanner": "Gitleaks 8.30.1; zero source findings",
+  "npmKnownVulnerabilities": 0,
+  "nugetKnownVulnerabilities": 0,
+  "allPreparedImagesHighCriticalZero": true,
+  "garageCoverage": "No detectable OS/package inventory in the vendor image; zero findings is not comprehensive dependency assurance.",
+  "remainingVendorAdvisories": "CVE-2025-5222 (LOW) in API libicu74 has no fixed vendor package in this scan; track and obtain a release risk decision.",
+  "images": [
+    {
+      "service": "api",
+      "imageId": "sha256:caff31869f75bd8acf1533daaa1178c1dcd985a6f5355454432babe868839a25",
+      "scannedAt": "2026-11-09T22:59:52.388254753Z",
+      "os": {
+        "Family": "ubuntu",
+        "Name": "24.04"
+      },
+      "packageInventoryDetected": true,
+      "counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 1,
+        "unknown": 0
+      },
+      "findings": [
+        {
+          "id": "CVE-2025-5222",
+          "severity": "LOW",
+          "package": "libicu74",
+          "installed": "74.2-1ubuntu3.1",
+          "fixed": null,
+          "title": "icu: Stack buffer overflow in the SRBRoot::addTag function"
+        }
+      ]
+    },
+    {
+      "service": "storefront",
+      "imageId": "sha256:65b2aba836d8b55c3c94de34de2922ad75e204c583e146a52e210fce63cb2ad2",
+      "scannedAt": "2026-11-09T22:59:59.674370536Z",
+      "os": {
+        "Family": "alpine",
+        "Name": "3.24.4"
+      },
+      "packageInventoryDetected": true,
+      "counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "unknown": 0
+      },
+      "findings": []
+    },
+    {
+      "service": "admin",
+      "imageId": "sha256:8abcfbac4d8cce9baf54676ebe421ae775e7c6361f40462bfa20146871fc3685",
+      "scannedAt": "2026-11-09T23:00:09.031400959Z",
+      "os": {
+        "Family": "alpine",
+        "Name": "3.24.2"
+      },
+      "packageInventoryDetected": true,
+      "counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "unknown": 0
+      },
+      "findings": []
+    },
+    {
+      "service": "gateway",
+      "imageId": "sha256:742203a77741b28e0833bd761a37ef16973840eac007978a9291428426a6f01f",
+      "scannedAt": "2026-11-09T23:00:10.840120825Z",
+      "os": {
+        "Family": "alpine",
+        "Name": "3.24.2"
+      },
+      "packageInventoryDetected": true,
+      "counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "unknown": 0
+      },
+      "findings": []
+    },
+    {
+      "service": "postgres",
+      "imageId": "sha256:b5882f6dbd615c6b330b844ee481a8e154addcf02e54df185ab6a96231937e08",
+      "scannedAt": "2026-11-09T23:09:22.725456112Z",
+      "os": {
+        "Family": "alpine",
+        "Name": "3.24.4"
+      },
+      "packageInventoryDetected": true,
+      "counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "unknown": 0
+      },
+      "findings": []
+    },
+    {
+      "service": "redis",
+      "imageId": "sha256:ad565521055d07e20a5594858c34a9daf91ee77c7bf59c8699ba0edf614ba85c",
+      "scannedAt": "2026-11-09T23:07:14.208975537Z",
+      "os": {
+        "Family": "alpine",
+        "Name": "3.22.8"
+      },
+      "packageInventoryDetected": true,
+      "counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "unknown": 0
+      },
+      "findings": []
+    },
+    {
+      "service": "garage",
+      "imageId": "sha256:f4af09f8ad02d2b89b9af178934f16d2af36f8daf405041f30fe3a1f6923b968",
+      "scannedAt": "2026-11-09T23:00:48.854959932Z",
+      "os": null,
+      "packageInventoryDetected": false,
+      "counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "unknown": 0
+      },
+      "findings": []
+    },
+    {
+      "service": "backup",
+      "imageId": "sha256:a845d4923dbfe92dc4c8092d4728fcd1a8abe6f2566dee023042ada2e6652144",
+      "scannedAt": "2026-11-09T23:10:24.695574162Z",
+      "os": {
+        "Family": "alpine",
+        "Name": "3.24.4"
+      },
+      "packageInventoryDetected": true,
+      "counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "unknown": 0
+      },
+      "findings": []
+    }
+  ]
+}

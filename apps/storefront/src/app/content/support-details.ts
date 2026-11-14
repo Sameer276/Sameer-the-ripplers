@@ -1,0 +1,6 @@
+import {Component,inject,ChangeDetectionStrategy} from '@angular/core';
+import {ContentStore} from './content.store';
+@Component({selector:'rip-support-details',changeDetection:ChangeDetectionStrategy.OnPush,template:`
+@if(content.business();as b){<div class="support-details">@if(b.contactEmail){<a [href]="'mailto:'+b.contactEmail">{{b.contactEmail}}</a>}@if(b.supportPhone){<a [href]="'tel:'+b.supportPhone">Support: {{b.supportPhone}}</a>}@if(b.whatsApp){<a [href]="'https://wa.me/'+b.whatsApp.slice(1)" target="_blank" rel="noopener noreferrer">WhatsApp: {{b.whatsApp}}</a>}@if(b.address){<p class="plain">{{b.address}}</p>}@if(b.hours){<p class="plain">{{b.hours}}</p>}@for(l of b.socialLinks||[];track l.href){<a [href]="l.href" target="_blank" rel="noopener noreferrer">{{l.label}}</a>}@if(!b.contactEmail&&!b.supportPhone&&!b.whatsApp){<p>Customer support contact details await publication.</p>}</div>}@else{<p>Customer support contact details await publication.</p>}
+`,styles:`:host{display:block}.support-details{display:grid;gap:.4rem}a{display:inline-flex;align-items:center;min-height:32px;overflow-wrap:anywhere;font-size:.85em}.plain{white-space:pre-line;overflow-wrap:anywhere;line-height:1.7}`})
+export class SupportDetails{readonly content=inject(ContentStore);}

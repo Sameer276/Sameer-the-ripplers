@@ -1,0 +1,13 @@
+.shell { display: grid; grid-template-columns: 240px minmax(0, 1fr); min-height: 100vh; }
+.shell.signed-out { grid-template-columns: 1fr; }.content{min-width:0}.signed-out main{max-width:none}aside{overflow-y:auto;position:sticky;top:0;height:100dvh} main{width:100%}
+aside { background: #151714; color: #d6d8d2; padding: 1.75rem 1rem; display: flex; flex-direction: column; }
+.brand { color: #fff; font-size: 1.3rem; font-weight: 700; text-decoration: none; padding: 0 0.7rem 2rem; } .brand span { display: block; color: #959b8d; font-size: 0.55rem; letter-spacing: 0.2em; margin-top: 0.3rem; }
+nav { display: grid; gap: 0.25rem; } nav a { display: flex; align-items: center; gap: 0.8rem; min-height: 44px; padding: 0.5rem 0.75rem; border-radius: 0.5rem; font-size: 0.85rem; text-decoration: none; } nav a.selected { background: #30342d; color: #fff; }
+.sidebar-foot { margin-top: auto; padding: 1rem 0.75rem 0; border-top: 1px solid #353a30; color: #9ca391; font-size: 0.7rem; }
+header { min-height: 74px; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1rem 2.5rem; background: white; border-bottom: 1px solid var(--color-line); font-size: 0.6rem; letter-spacing: 0.1em; }
+ main { max-width: 1280px; margin: auto; padding: 2.5rem; } footer { padding: 0 2.5rem 1.5rem; font-size: 0.7rem; color: var(--color-muted); }.mobile-menu { display: none; }
+@media (max-width: 800px) { .shell { grid-template-columns: 180px minmax(0, 1fr); } main { padding: 1.5rem; } header { padding: 1rem 1.5rem; } }
+nav a:hover{background:#252923;color:white}
+@media (max-width: 600px) { .shell { grid-template-columns: 1fr; } aside { display: none; } .mobile-menu { display: inline-flex; } header { flex-wrap: wrap; } .preview { display: none; } main { padding: 1.25rem; } footer { padding: 1.25rem; } }
+
+dialog{margin:0;margin-right:auto;max-width:min(340px,calc(100% - 24px));width:100%;height:100dvh;max-height:100dvh;padding:20px 16px;border:0;background:#151714;color:#d6d8d2;overflow:auto;overscroll-behavior:contain;font-size:14px;letter-spacing:normal}dialog::backdrop{background:#15171499}.drawer-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:24px;color:white;font-size:18px;font-weight:650}.drawer-heading button{min-height:44px}

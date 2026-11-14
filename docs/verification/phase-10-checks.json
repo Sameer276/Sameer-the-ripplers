@@ -1,0 +1,600 @@
+{
+  "phase": 10,
+  "date": "2026-11-10",
+  "timezone": "Asia/Karachi",
+  "productionReady": false,
+  "productionDeployed": false,
+  "publicAccessEnabled": false,
+  "liveCheckoutEnabled": false,
+  "realMessagesSent": 0,
+  "administratorCredentialsChanged": false,
+  "realCustomerRecordsChanged": false,
+  "builds": {
+    "backendRelease": true,
+    "backendWarnings": 0,
+    "backendErrors": 0,
+    "storefront": true,
+    "admin": true,
+    "nodeRuntime": "24.22.2",
+    "initialStorefrontKB": 333.5,
+    "estimatedStorefrontTransferKB": 95.13,
+    "initialAdminKB": 299.95,
+    "warningBudgetKB": 300,
+    "hardBudgetKB": 350,
+    "storefrontWarningRemains": true
+  },
+  "backendTests": {
+    "passed": 144,
+    "failed": 0,
+    "skipped": 0,
+    "newPhase10Cases": 22,
+    "trx": "LOQ_SAMEER_2026-11-10_04_11_18_net10.0.trx",
+    "realPostgreSQL": true,
+    "disasterRecovery": true,
+    "isolatedImageStartup": true
+  },
+  "browserTests": {
+    "passed": 68,
+    "failed": 0,
+    "engagement": 4,
+    "orders": 4,
+    "shopping": 4,
+    "adminInventory": 4,
+    "catalog": 30,
+    "foundation": 22,
+    "devices": [
+      "desktop",
+      "Pixel 7"
+    ],
+    "runtimeErrorsInVerifiedFlows": 0,
+    "liveSmoke": [
+      {
+        "device": "desktop",
+        "path": "/",
+        "status": 200,
+        "horizontalOverflow": false
+      },
+      {
+        "device": "desktop",
+        "path": "/products",
+        "status": 200,
+        "horizontalOverflow": false
+      },
+      {
+        "device": "desktop",
+        "path": "/account/login",
+        "status": 200,
+        "horizontalOverflow": false
+      },
+      {
+        "device": "desktop",
+        "path": "/admin/login",
+        "status": 200,
+        "horizontalOverflow": false
+      },
+      {
+        "device": "desktop",
+        "runtimeErrors": 0
+      },
+      {
+        "device": "mobile",
+        "path": "/",
+        "status": 200,
+        "horizontalOverflow": false
+      },
+      {
+        "device": "mobile",
+        "path": "/products",
+        "status": 200,
+        "horizontalOverflow": false
+      },
+      {
+        "device": "mobile",
+        "path": "/account/login",
+        "status": 200,
+        "horizontalOverflow": false
+      },
+      {
+        "device": "mobile",
+        "path": "/admin/login",
+        "status": 200,
+        "horizontalOverflow": false
+      },
+      {
+        "device": "mobile",
+        "runtimeErrors": 0
+      },
+      {
+        "readiness": 200,
+        "checkoutEnabled": false,
+        "anonymousOperationsStatus": 401
+      }
+    ]
+  },
+  "database": {
+    "users": 1,
+    "customers": 0,
+    "products": 1,
+    "variants": 3,
+    "onHand": 0,
+    "reserved": 0,
+    "movements": 0,
+    "orders": 0,
+    "migrations": 9,
+    "coupons": 0,
+    "content": 0,
+    "subscribers": 0,
+    "sentMessages": 0,
+    "testDatabases": 0,
+    "pendingModelChanges": false,
+    "newMigrations": 0,
+    "existingDataUnchanged": true,
+    "localContainerVolumesPreserved": true
+  },
+  "recovery": {
+    "testOnly": true,
+    "tool": "PostgreSQL 18 pg_dump/pg_restore and restic",
+    "encryptedAuthenticatedRepository": true,
+    "plaintextDumpOnDisk": false,
+    "backupAndIntegrityCheckSeconds": 9.3004362,
+    "restoreAndVerificationSeconds": 2.8229653,
+    "migrations": 9,
+    "onHand": 10,
+    "reserved": 2,
+    "activeReservations": 1,
+    "movements": 1,
+    "realDatabaseOverwriteRefused": true,
+    "nonemptyTargetRefused": true,
+    "objectStorageFullDisasterRestoreVerified": false
+  },
+  "images": {
+    "testOnly": true,
+    "productionComposeDeployed": false,
+    "images": [
+      {
+        "service": "api",
+        "user": "1654",
+        "readOnly": true,
+        "network": "none",
+        "publishedPorts": 0,
+        "liveness": true,
+        "sizeBytes": 278038386
+      },
+      {
+        "service": "storefront",
+        "user": "node",
+        "readOnly": true,
+        "network": "none",
+        "publishedPorts": 0,
+        "liveness": true,
+        "sizeBytes": 248258491
+      },
+      {
+        "service": "admin",
+        "user": "101",
+        "readOnly": true,
+        "network": "none",
+        "publishedPorts": 0,
+        "liveness": true,
+        "sizeBytes": 31930412
+      }
+    ]
+  },
+  "imageSecurity": {
+    "phase": 10,
+    "scanner": "Trivy 0.69.3",
+    "mode": "Local exported image archives; no image upload or Docker socket access",
+    "sourceSecretScanner": "Gitleaks 8.30.1; zero source findings",
+    "npmKnownVulnerabilities": 0,
+    "nugetKnownVulnerabilities": 0,
+    "allPreparedImagesHighCriticalZero": true,
+    "garageCoverage": "No detectable OS/package inventory in the vendor image; zero findings is not comprehensive dependency assurance.",
+    "remainingVendorAdvisories": "CVE-2025-5222 (LOW) in API libicu74 has no fixed vendor package in this scan; track and obtain a release risk decision.",
+    "images": [
+      {
+        "service": "api",
+        "imageId": "sha256:caff31869f75bd8acf1533daaa1178c1dcd985a6f5355454432babe868839a25",
+        "scannedAt": "2026-11-09T22:59:52.388254753Z",
+        "os": {
+          "Family": "ubuntu",
+          "Name": "24.04"
+        },
+        "packageInventoryDetected": true,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 1,
+          "unknown": 0
+        },
+        "findings": [
+          {
+            "id": "CVE-2025-5222",
+            "severity": "LOW",
+            "package": "libicu74",
+            "installed": "74.2-1ubuntu3.1",
+            "fixed": null,
+            "title": "icu: Stack buffer overflow in the SRBRoot::addTag function"
+          }
+        ]
+      },
+      {
+        "service": "storefront",
+        "imageId": "sha256:65b2aba836d8b55c3c94de34de2922ad75e204c583e146a52e210fce63cb2ad2",
+        "scannedAt": "2026-11-09T22:59:59.674370536Z",
+        "os": {
+          "Family": "alpine",
+          "Name": "3.24.4"
+        },
+        "packageInventoryDetected": true,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "unknown": 0
+        },
+        "findings": []
+      },
+      {
+        "service": "admin",
+        "imageId": "sha256:8abcfbac4d8cce9baf54676ebe421ae775e7c6361f40462bfa20146871fc3685",
+        "scannedAt": "2026-11-09T23:00:09.031400959Z",
+        "os": {
+          "Family": "alpine",
+          "Name": "3.24.2"
+        },
+        "packageInventoryDetected": true,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "unknown": 0
+        },
+        "findings": []
+      },
+      {
+        "service": "gateway",
+        "imageId": "sha256:742203a77741b28e0833bd761a37ef16973840eac007978a9291428426a6f01f",
+        "scannedAt": "2026-11-09T23:00:10.840120825Z",
+        "os": {
+          "Family": "alpine",
+          "Name": "3.24.2"
+        },
+        "packageInventoryDetected": true,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "unknown": 0
+        },
+        "findings": []
+      },
+      {
+        "service": "postgres",
+        "imageId": "sha256:b5882f6dbd615c6b330b844ee481a8e154addcf02e54df185ab6a96231937e08",
+        "scannedAt": "2026-11-09T23:09:22.725456112Z",
+        "os": {
+          "Family": "alpine",
+          "Name": "3.24.4"
+        },
+        "packageInventoryDetected": true,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "unknown": 0
+        },
+        "findings": []
+      },
+      {
+        "service": "redis",
+        "imageId": "sha256:ad565521055d07e20a5594858c34a9daf91ee77c7bf59c8699ba0edf614ba85c",
+        "scannedAt": "2026-11-09T23:07:14.208975537Z",
+        "os": {
+          "Family": "alpine",
+          "Name": "3.22.8"
+        },
+        "packageInventoryDetected": true,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "unknown": 0
+        },
+        "findings": []
+      },
+      {
+        "service": "garage",
+        "imageId": "sha256:f4af09f8ad02d2b89b9af178934f16d2af36f8daf405041f30fe3a1f6923b968",
+        "scannedAt": "2026-11-09T23:00:48.854959932Z",
+        "os": null,
+        "packageInventoryDetected": false,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "unknown": 0
+        },
+        "findings": []
+      },
+      {
+        "service": "backup",
+        "imageId": "sha256:a845d4923dbfe92dc4c8092d4728fcd1a8abe6f2566dee023042ada2e6652144",
+        "scannedAt": "2026-11-09T23:10:24.695574162Z",
+        "os": {
+          "Family": "alpine",
+          "Name": "3.24.4"
+        },
+        "packageInventoryDetected": true,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "unknown": 0
+        },
+        "findings": []
+      }
+    ]
+  },
+  "performance": {
+    "tool": "Lighthouse 13.6.0",
+    "fieldPerformanceVerified": false,
+    "pages": [
+      {
+        "name": "home",
+        "url": "https://localhost:7080/",
+        "mobileMedian": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 1798.728,
+          "cls": 0,
+          "tbtMs": 0,
+          "fcpMs": 835.228
+        },
+        "desktop": {
+          "measuredAt": "2026-11-10T07:23:28.389Z",
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 433.23199999999997,
+          "cls": 0,
+          "tbtMs": 0,
+          "fcpMs": 223.232
+        },
+        "failedHttpRequests": 0,
+        "consoleErrors": 0
+      },
+      {
+        "name": "listing",
+        "url": "http://127.0.0.1:4300/products?sort=price-asc",
+        "mobileMedian": {
+          "performance": 98,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 2456.468,
+          "cls": 0,
+          "tbtMs": 0,
+          "fcpMs": 654.8936
+        },
+        "desktop": {
+          "measuredAt": "2026-11-10T07:24:25.345Z",
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 580.83075,
+          "cls": 0,
+          "tbtMs": 0,
+          "fcpMs": 178.96615
+        },
+        "failedHttpRequests": 0,
+        "consoleErrors": 0
+      },
+      {
+        "name": "product",
+        "url": "http://127.0.0.1:4300/products/test-cotton-study",
+        "mobileMedian": {
+          "performance": 99,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 2227.3281,
+          "cls": 0,
+          "tbtMs": 0,
+          "fcpMs": 657.66405
+        },
+        "desktop": {
+          "measuredAt": "2026-11-10T07:25:21.703Z",
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 620.6865,
+          "cls": 0,
+          "tbtMs": 0,
+          "fcpMs": 174.7373
+        },
+        "failedHttpRequests": 0,
+        "consoleErrors": 0
+      }
+    ]
+  },
+  "load": {
+    "testOnly": true,
+    "measuredAt": "2026-11-10T07:18:38.644Z",
+    "hardware": {
+      "platform": "win32",
+      "cpu": "Intel(R) Core(TM) i7-14700HX",
+      "logicalCpus": 28,
+      "node": "v24.22.2"
+    },
+    "methodology": "Bounded loopback HTTPS Kestrel and production Angular SSR, disposable PostgreSQL with 5000 additional synthetic products. Warm process and query compilation; no external load generator, CDN, WAN, multi-host or field-performance claim. Nearest-rank latency percentiles; small sample p99 is approximate.",
+    "phases": [
+      {
+        "name": "homepage",
+        "requests": 20,
+        "concurrency": 2,
+        "p50Ms": 57.585000000000036,
+        "p95Ms": 66.94269999999995,
+        "p99Ms": 68.17060000000004,
+        "durationMs": 595.5129999999999,
+        "errorRate": 0,
+        "statuses": {
+          "200": 20
+        },
+        "averageResponseBytes": 75882
+      },
+      {
+        "name": "listing",
+        "requests": 60,
+        "concurrency": 4,
+        "p50Ms": 34.796100000000024,
+        "p95Ms": 44.3119999999999,
+        "p99Ms": 45.27340000000004,
+        "durationMs": 529.1983,
+        "errorRate": 0,
+        "statuses": {
+          "200": 60
+        },
+        "averageResponseBytes": 5686
+      },
+      {
+        "name": "search",
+        "requests": 60,
+        "concurrency": 4,
+        "p50Ms": 15.830500000000029,
+        "p95Ms": 17.063300000000027,
+        "p99Ms": 18.152599999999893,
+        "durationMs": 240.59040000000005,
+        "errorRate": 0,
+        "statuses": {
+          "200": 60
+        },
+        "averageResponseBytes": 430
+      },
+      {
+        "name": "product",
+        "requests": 60,
+        "concurrency": 4,
+        "p50Ms": 16.229100000000017,
+        "p95Ms": 18.28020000000015,
+        "p99Ms": 19.606399999999667,
+        "durationMs": 247.5551999999998,
+        "errorRate": 0,
+        "statuses": {
+          "200": 60
+        },
+        "averageResponseBytes": 1007
+      },
+      {
+        "name": "cart",
+        "requests": 60,
+        "concurrency": 4,
+        "p50Ms": 9.797000000000025,
+        "p95Ms": 11.82490000000007,
+        "p99Ms": 12.745400000000245,
+        "durationMs": 150.61519999999973,
+        "errorRate": 0,
+        "statuses": {
+          "200": 60
+        },
+        "averageResponseBytes": 411
+      },
+      {
+        "name": "checkout-quote",
+        "requests": 24,
+        "concurrency": 2,
+        "p50Ms": 16.961499999999887,
+        "p95Ms": 20.045700000000124,
+        "p99Ms": 20.707100000000082,
+        "durationMs": 207.58359999999993,
+        "errorRate": 0,
+        "statuses": {
+          "200": 24
+        },
+        "averageResponseBytes": 658
+      }
+    ],
+    "concurrentOrders": {
+      "requests": 16,
+      "concurrentClients": 8,
+      "initialStock": 6,
+      "uniqueOrders": 6,
+      "reserved": 6,
+      "onHand": 6,
+      "duplicateOrders": 0,
+      "oversoldUnits": 0,
+      "expectedStockConflicts": 4,
+      "p50Ms": 374.91740000000027,
+      "p95Ms": 458.06439999999975,
+      "p99Ms": 458.06439999999975
+    }
+  },
+  "quality": {
+    "npmKnownVulnerabilities": 0,
+    "nugetKnownVulnerabilities": 0,
+    "gitleaksSourceFindings": 0,
+    "actionlintPassed": true,
+    "productionComposeValidationPassed": true,
+    "remoteCiRun": false
+  },
+  "endToEnd": [
+    {
+      "device": "desktop",
+      "testOnly": true,
+      "customer": true,
+      "orderNumber": "RP-000000000001",
+      "total": 1200,
+      "reservationVerified": true,
+      "committedOnce": true,
+      "status": "Delivered",
+      "cod": "Collected",
+      "customerHistory": true,
+      "guestTracking": true,
+      "dashboardVerified": true,
+      "realMessages": 0
+    },
+    {
+      "device": "mobile",
+      "testOnly": true,
+      "customer": true,
+      "orderNumber": "RP-000000000002",
+      "total": 1200,
+      "reservationVerified": true,
+      "committedOnce": true,
+      "status": "Delivered",
+      "cod": "Collected",
+      "customerHistory": true,
+      "guestTracking": true,
+      "dashboardVerified": true,
+      "realMessages": 0
+    }
+  ],
+  "urls": {
+    "storefront": "https://localhost:7080/",
+    "adminLogin": "https://localhost:7080/admin/login",
+    "products": "https://localhost:7080/admin/products",
+    "customerLogin": "https://localhost:7080/account/login",
+    "readiness": "https://localhost:7080/health/ready",
+    "openapi": "https://localhost:7080/openapi/v1.json"
+  },
+  "launchBlockers": [
+    "Approved notification provider and actual recovery/message delivery verification",
+    "Approved legal/contact content, stock and shipping/COD business settings",
+    "Coordinated off-host PostgreSQL/Garage/Data Protection recovery and key escrow",
+    "Production host/TLS/secrets/access-MFA/monitoring and operator handover verification",
+    "Remote CI, representative staging and explicit launch approval"
+  ],
+  "trackedLimitations": [
+    "CVE-2025-5222 LOW in libicu74, no fixed package reported",
+    "Garage image has no detectable package inventory; vendor provenance/SBOM review required",
+    "Field p75 LCP/INP/CLS unverified",
+    "Process-local rate limiting; one API replica until shared limits verified",
+    "Storefront initial bundle warning remains"
+  ]
+}

@@ -1,0 +1,17 @@
+import { ChangeDetectionStrategy, Component, inject, signal } from '@angular/core';
+import { DatePipe } from '@angular/common';
+import { RouterLink } from '@angular/router';
+import { FormControl, ReactiveFormsModule } from '@angular/forms';
+import { apiError } from '../auth/session';
+import { InventoryApi, Page, Reservation } from './inventory.api';
+@Component({imports:[RouterLink,ReactiveFormsModule,DatePipe],changeDetection:ChangeDetectionStrategy.OnPush,template:`
+<div class="page-heading"><div><a routerLink="/inventory">← Inventory</a><h1>Stock reservations</h1><p class="muted">Internal reservation foundation. Checkout is not enabled. Expired holds are released automatically.</p></div><button class="button secondary" [disabled]="busy()" (click)="load(page())">Refresh reservations</button></div>
+<section class="panel"><div class="filters"><label>Reservation state<select aria-label="Reservation state" [formControl]="state" (change)="load(1)"><option value="">All states</option><option>Active</option><option>Released</option><option>Committed</option><option>Expired</option></select></label><label>Release reason<input [formControl]="reason" maxlength="500" placeholder="Required for a manual release"></label></div>@if(error()){<p role="alert" class="error">{{error()}}</p>}
+@if(busy()){<p role="status">Loading reservations…</p>}@else if(result()?.items?.length){<div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable data table"><table><thead><tr><th>Reservation</th><th>State</th><th>Units</th><th>Expires</th><th>Action</th></tr></thead><tbody>@for(r of result()!.items;track r.id){<tr><td>{{r.id}}</td><td>{{r.state}}</td><td>{{r.units}}</td><td>{{r.expiresAt|date:'medium'}}</td><td>@if(r.state==='Active'){<button type="button" class="button secondary" (click)="release(r)">Release hold</button>}</td></tr>}</tbody></table></div>}@else{<div class="empty"><h2>No stock reservations</h2><p>No reservations match this filter.</p></div>}
+<div class="pagination"><span>{{result()?.totalItems||0}} reservations</span><button class="button secondary" [disabled]="busy()||page()<=1" (click)="load(page()-1)">Previous</button><button class="button secondary" [disabled]="busy()||page()>=(result()?.totalPages||1)" (click)="load(page()+1)">Next</button></div></section>`})
+export class Reservations {
+ readonly api=inject(InventoryApi);readonly state=new FormControl('',{nonNullable:true});readonly reason=new FormControl('',{nonNullable:true});readonly result=signal<Page<Reservation>|null>(null);readonly error=signal('');readonly busy=signal(false);readonly page=signal(1);private serial=0;
+ constructor(){void this.load(1);}
+ async load(page:number):Promise<void>{const serial=++this.serial;this.busy.set(true);this.error.set('');try{const result=await this.api.get<Page<Reservation>>('/reservations',{state:this.state.value,page});if(serial===this.serial){this.result.set(result);this.page.set(page);}}catch(e){if(serial===this.serial)this.error.set(apiError(e));}finally{if(serial===this.serial)this.busy.set(false);}}
+ async release(r:Reservation):Promise<void>{if(this.busy())return;if(!this.reason.value.trim()){this.error.set('Explain why this hold is being released.');return;}if(!window.confirm('Release this stock hold? This cannot reactivate a finalized reservation.'))return;this.busy.set(true);this.error.set('');try{await this.api.release(r.id,this.reason.value.trim());await this.load(this.page());}catch(e){this.error.set(apiError(e));}finally{this.busy.set(false);}}
+}

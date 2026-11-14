@@ -1,0 +1,7 @@
+title = "The Ripplers source secret scanning"
+[extend]
+useDefault = true
+[allowlist]
+description = "Generated local state and explicitly public disposable CI constants"
+paths = ['''(^|/)(node_modules|dist|\.angular|\.tools|\.local|\.git|playwright-report|test-results|TestResults|bin|obj)/''', '''(^|/)\.env$''', '''package-lock\.json$''']
+regexes = ['''ci-only-not-a-production-secret''', '''ci-disposable-database-only''', '''0123456789abcdef0123456789abcdef''', '''GK0123456789abcdef0123456789abcdef''']

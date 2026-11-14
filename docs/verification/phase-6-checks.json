@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-09",
+  "timezone": "Asia/Karachi",
+  "phase": 6,
+  "nextPhaseStarted": false,
+  "backendReleaseBuild": { "passed": true, "warnings": 0, "errors": 0 },
+  "backendIntegrationTests": { "passed": 58, "failed": 0, "skipped": 0, "newTests": 11, "database": "PostgreSQL" },
+  "browserTests": {
+    "adminAndInventory": { "passed": 4, "failed": 0, "devices": ["desktop", "Pixel 7"] },
+    "catalog": { "passed": 30, "failed": 0 },
+    "foundation": { "passed": 20, "failed": 0, "isolatedEmptyPostgres": true },
+    "totalPassed": 54
+  },
+  "productionBuilds": {
+    "storefront": { "passed": true, "initialKB": 325.13, "warningBudgetKB": 300 },
+    "admin": { "passed": true, "initialKB": 297.83, "inventoryRoutesLazyLoaded": true }
+  },
+  "database": {
+    "migration": "20261109151536_InventoryManagementIndexes",
+    "appliedMigrations": 6,
+    "pendingModelChanges": false,
+    "remainingDisposableDatabases": 0,
+    "applicationCountsUnchanged": true,
+    "administrators": 1,
+    "products": 1,
+    "variants": 3,
+    "onHand": 0,
+    "reserved": 0,
+    "movements": 0,
+    "activeProducts": 1
+  },
+  "services": {
+    "readiness": { "url": "http://localhost:5080/health/ready", "status": 200 },
+    "inventoryPage": { "url": "https://localhost:7080/admin/inventory", "status": 200 },
+    "storefront": { "url": "http://localhost:4200/", "status": 200 },
+    "anonymousInventoryApiStatus": 401,
+    "openApiInventoryPaths": 8,
+    "strictLocalTlsVerification": true
+  },
+  "limitations": [
+    "No checkout, order placement, or customer reservation/commitment endpoints.",
+    "Low-stock alerts are dashboard views/badges; no email, SMS, or push notifications.",
+    "Existing storefront bundle warning remains; no new performance score claimed.",
+    "After closing a page with an uncertain stock adjustment, inspect its movement history before recreating the request."
+  ]
+}
