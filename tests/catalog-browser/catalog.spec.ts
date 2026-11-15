@@ -4,6 +4,29 @@ async function openFilters(page: Page, mobile: boolean): Promise<void> {
   if (mobile) await page.getByRole('button', { name: /^Filters/ }).click();
 }
 
+test('product purchasing waits for hydration and preserves entered quantity',async({page})=>{
+ let release!:()=>void;const gate=new Promise<void>(resolve=>release=resolve);
+ let releaseBootstrap!:()=>void;const bootstrapGate=new Promise<void>(resolve=>releaseBootstrap=resolve);
+ let started!:()=>void;const bootstrapStarted=new Promise<void>(resolve=>started=resolve);
+ await page.route('**/main-*.js',async route=>{await gate;await route.continue();});
+ await page.route('**/api/v1/store',async route=>{started();await bootstrapGate;await route.continue();});
+ try{
+  await page.goto('/products/test-cotton-study',{waitUntil:'commit'});
+  await expect(page.getByRole('heading',{name:'Test cotton study',exact:true})).toBeVisible();
+  const product=page.locator('rip-product-selection');
+  await expect(product.getByRole('button',{name:'S',exact:true})).toBeDisabled();
+  await expect(product.getByRole('spinbutton',{name:'Quantity',exact:true})).toBeDisabled();
+  await expect(product.getByRole('button',{name:'Add to bag',exact:true})).toBeDisabled();
+  release();await bootstrapStarted;
+  await page.evaluate(()=>new Promise<void>(resolve=>requestAnimationFrame(()=>requestAnimationFrame(()=>resolve()))));
+  await expect(product.getByRole('button',{name:'S',exact:true})).toBeDisabled();
+  await expect(product.getByRole('spinbutton',{name:'Quantity',exact:true})).toBeDisabled();
+  releaseBootstrap();await expect(product.getByRole('button',{name:'S',exact:true})).toBeEnabled();await product.getByRole('button',{name:'S',exact:true}).click();await expect(product.getByRole('button',{name:'Add to bag',exact:true})).toBeEnabled();
+  const quantity=product.getByRole('spinbutton',{name:'Quantity',exact:true});await quantity.fill('2');await quantity.press('Tab');await expect(quantity).toHaveValue('2');
+  await product.getByRole('button',{name:'Refresh availability',exact:true}).click();await expect(product.getByRole('button',{name:'Add to bag',exact:true})).toBeEnabled();await expect(quantity).toHaveValue('2');
+ }finally{release();releaseBootstrap();}
+});
+
 test('LCP images are discovered by SSR without duplicate hero requests or eager below-fold cards', async ({ page }) => {
   const response=await page.request.get('/');
   const html=await response.text();
@@ -19,6 +42,13 @@ test('LCP images are discovered by SSR without duplicate hero requests or eager 
   await expect(hero).toHaveAttribute('loading','eager');
   expect(await hero.evaluate((img:HTMLImageElement)=>performance.getEntriesByName(img.currentSrc).length)).toBe(1);
   await expect(page.locator('#featured-products rip-product-card img').first()).toHaveAttribute('loading','lazy');
+  const featured=page.locator('#featured-products rip-product-card').first();
+  const wishlist=featured.getByRole('button',{name:/^Save .* to wishlist$/});
+  await wishlist.click();
+  await expect(featured.getByRole('button',{name:/^Remove .* from wishlist$/})).toHaveAttribute('aria-pressed','true');
+  await featured.getByRole('button',{name:/^Quick view /}).click();
+  await expect(page.getByRole('dialog')).toBeVisible();
+  await page.keyboard.press('Escape');await expect(page.getByRole('dialog')).toHaveCount(0);
   await page.locator('#new-arrivals').getByRole('link',{name:'View all arrivals'}).click();
   await expect(preload).toHaveCount(0);
   await page.goto('/products?sort=price-asc');

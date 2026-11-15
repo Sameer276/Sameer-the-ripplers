@@ -1,0 +1,117 @@
+{
+  "verifiedAt": "2026-11-15T16:25:43.296Z",
+  "backend": {
+    "passed": 165,
+    "failed": 0,
+    "skipped": 0,
+    "releaseBuild": {
+      "warnings": 0,
+      "errors": 0
+    },
+    "trx": "tests/TheRipplers.Api.Tests/TestResults/LOQ_SAMEER_2026-11-15_21_11_28_net10.0.trx"
+  },
+  "browser": {
+    "passed": 80,
+    "failed": 0,
+    "suites": [
+      {
+        "name": "test",
+        "passed": 22,
+        "failed": 0
+      },
+      {
+        "name": "test-catalog",
+        "passed": 32,
+        "failed": 0
+      },
+      {
+        "name": "test-admin",
+        "passed": 10,
+        "failed": 0
+      },
+      {
+        "name": "test-shopping",
+        "passed": 4,
+        "failed": 0
+      },
+      {
+        "name": "test-orders",
+        "passed": 4,
+        "failed": 0
+      },
+      {
+        "name": "test-engagement",
+        "passed": 4,
+        "failed": 0
+      },
+      {
+        "name": "test-visual",
+        "passed": 4,
+        "failed": 0
+      }
+    ],
+    "initialFoundationStartupTimeout": "Resolved by starting the existing development API required by the secure admin redirect; complete rerun passed."
+  },
+  "visual": {
+    "states": 140,
+    "widths": [
+      1440,
+      768,
+      390,
+      320
+    ],
+    "axeViolations": 0,
+    "overflow": 0,
+    "brokenImages": 0,
+    "pageErrors": 0,
+    "smallControlHeuristicFlags": 214,
+    "manualCertification": false
+  },
+  "builds": {
+    "storefront": {
+      "passed": true,
+      "initialRawKB": 336.52,
+      "estimatedTransferKB": 96.46
+    },
+    "admin": {
+      "passed": true,
+      "initialRawKB": 305,
+      "estimatedTransferKB": 85.65
+    },
+    "warningBudgetKB": 300,
+    "hardBudgetKB": 350,
+    "newDependencies": 0
+  },
+  "dataSafety": {
+    "differences": [],
+    "after": {
+      "database": "ripplers",
+      "users": 1,
+      "customers": 0,
+      "orders": 0,
+      "products": 1,
+      "variants": 3,
+      "media": 1,
+      "onHand": 0,
+      "reserved": 0,
+      "productDigest": "11c2b7124aeccf95872af2e563ed4195",
+      "variantDigest": "7cdc5615e0eed69a301965bd7756d838",
+      "stockDigest": "d41d8cd98f00b204e9800998ecf8427e",
+      "cmsDigest": "048da2346f484127f5f40a5354c685cf",
+      "shippingDigest": "ccc83054841480a1372a811b5733fa76",
+      "checkoutEnabled": false,
+      "enabledRates": 0,
+      "approvedRates": 0,
+      "migrations": 11,
+      "testDatabases": 0
+    },
+    "testDatabasesCleaned": true,
+    "newMigrations": 0,
+    "administratorCredentialsChanged": false,
+    "realOrdersCreated": false,
+    "deployed": false
+  },
+  "performanceComparison": "phase-13-performance-comparison.json",
+  "preview": "phase-13-correction-preview.json",
+  "remainingIssue": "Homepage mobile LCP 2798ms exceeds target and is worse than fresh control; overall homepage performance correction is not established."
+}

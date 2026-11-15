@@ -1,0 +1,782 @@
+{
+  "verifiedAt": "2026-11-15T16:12:41.436Z",
+  "methodology": "Three fresh-browser cold-cache mobile trials per page, warm SSR/API processes, default simulated mobile network/CPU. Desktop preset once per page. Populated pages use explicitly isolated test records and conceptual image fixtures, not real inventory. No field INP claim.",
+  "environment": {
+    "tool": "Lighthouse 13.6.0",
+    "node": "v24.22.2",
+    "cpu": "Intel(R) Core(TM) i7-14700HX",
+    "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36 Edg/157.0.0.0",
+    "mobileSettings": {
+      "throttlingMethod": "simulate",
+      "throttling": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "screenEmulation": {
+        "mobile": true,
+        "width": 412,
+        "height": 823,
+        "deviceScaleFactor": 1.75,
+        "disabled": false
+      }
+    }
+  },
+  "baselineAt": "2026-11-13T19:46:32.429Z",
+  "finalAt": "2026-11-15T16:09:33.871Z",
+  "pages": [
+    {
+      "name": "home",
+      "before": {
+        "mobileMedian": {
+          "performance": 97,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 2685.6836000000003,
+          "cls": 0,
+          "tbtMs": 16,
+          "fcpMs": 819.0825
+        },
+        "mobileTrials": [
+          {
+            "performance": 96,
+            "lcpMs": 2728.0299000000005,
+            "tbtMs": 40
+          },
+          {
+            "performance": 97,
+            "lcpMs": 2685.495,
+            "tbtMs": 16
+          },
+          {
+            "performance": 97,
+            "lcpMs": 2685.6836000000003,
+            "tbtMs": 15
+          }
+        ],
+        "desktop": {
+          "measuredAt": "2026-11-13T19:44:27.750Z",
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 682.547,
+          "cls": 0,
+          "tbtMs": 0,
+          "fcpMs": 220.9245
+        },
+        "medianLcpTrial": {
+          "measuredAt": "2026-11-13T19:44:13.503Z",
+          "lcpElement": {
+            "type": "node",
+            "lhId": "page-0-IMG",
+            "path": "1,HTML,1,BODY,3,RIP-ROOT,1,DIV,2,MAIN,1,RIP-HOME,0,SECTION,1,RIP-IMAGE-FRAME,0,IMG",
+            "selector": "rip-home > section.hero > rip-image-frame.hero-image > img",
+            "boundingRect": {
+              "top": 108,
+              "bottom": 748,
+              "left": 0,
+              "right": 412,
+              "width": 412,
+              "height": 640
+            },
+            "snippet": "<img _ngcontent-ng-c2416130348=\"\" decoding=\"async\" src=\"http://127.0.0.1:4300/images/material-study-1024.webp\" alt=\"Original conceptual study of charcoal and ivory fabric over stone plinths.…\" width=\"1536\" height=\"1024\" srcset=\"/images/material-study-640.webp 640w, /images/material-study-1024.webp 102…\" sizes=\"100vw\" loading=\"eager\" fetchpriority=\"high\">",
+            "nodeLabel": "Original conceptual study of charcoal and ivory fabric over stone plinths. Camp…"
+          },
+          "observedBreakdownMs": {
+            "timeToFirstByte": 64.61799996948243,
+            "resourceLoadDelay": 37.250000030517576,
+            "resourceLoadDuration": 6.164,
+            "elementRenderDelay": 88.93
+          },
+          "simulatedBreakdownMs": {
+            "ttfb": 452,
+            "loadDelay": 943,
+            "loadDuration": 78,
+            "renderDelay": 1213,
+            "lcp": 2686
+          },
+          "mainThread": [
+            {
+              "group": "other",
+              "groupLabel": "Other",
+              "duration": 253.87599999999958
+            },
+            {
+              "group": "scriptEvaluation",
+              "groupLabel": "Script Evaluation",
+              "duration": 154.98800000000298
+            },
+            {
+              "group": "styleLayout",
+              "groupLabel": "Style & Layout",
+              "duration": 129.84400000000002
+            },
+            {
+              "group": "parseHTML",
+              "groupLabel": "Parse HTML & CSS",
+              "duration": 10.299999999999999
+            },
+            {
+              "group": "paintCompositeRender",
+              "groupLabel": "Rendering",
+              "duration": 9.943999999999983
+            },
+            {
+              "group": "garbageCollection",
+              "groupLabel": "Garbage Collection",
+              "duration": 7.763999999999995
+            },
+            {
+              "group": "scriptParseCompile",
+              "groupLabel": "Script Parsing & Compilation",
+              "duration": 2.020000000000001
+            }
+          ],
+          "images": [
+            {
+              "url": "http://127.0.0.1:4300/images/material-study-1024.webp",
+              "protocol": "http/1.1",
+              "priority": "High",
+              "transferBytes": 45291,
+              "resourceBytes": 44922,
+              "linkPreload": false
+            },
+            {
+              "url": "http://127.0.0.1:5085/public/catalog/fixture-640.webp",
+              "protocol": "http/1.1",
+              "priority": "Low",
+              "transferBytes": 17072,
+              "resourceBytes": 16912,
+              "linkPreload": false
+            }
+          ],
+          "fonts": 0
+        }
+      },
+      "after": {
+        "mobileMedian": {
+          "performance": 95,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 2798.4302999999995,
+          "cls": 0,
+          "tbtMs": 117,
+          "fcpMs": 876.46305
+        },
+        "mobileTrials": [
+          {
+            "performance": 92,
+            "lcpMs": 2729.7782999999995,
+            "tbtMs": 225.9999999999999
+          },
+          {
+            "performance": 95,
+            "lcpMs": 2807.4684999999995,
+            "tbtMs": 117
+          },
+          {
+            "performance": 96,
+            "lcpMs": 2798.4302999999995,
+            "tbtMs": 31
+          }
+        ],
+        "desktop": {
+          "measuredAt": "2026-11-15T16:07:26.028Z",
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 697.1176,
+          "cls": 0,
+          "tbtMs": 0,
+          "fcpMs": 233.0196
+        },
+        "medianLcpTrial": {
+          "measuredAt": "2026-11-15T16:07:11.563Z",
+          "lcpElement": {
+            "type": "node",
+            "lhId": "page-0-IMG",
+            "path": "1,HTML,1,BODY,3,RIP-ROOT,1,DIV,2,MAIN,1,RIP-HOME,0,SECTION,1,RIP-IMAGE-FRAME,0,IMG",
+            "selector": "rip-home > section.hero > rip-image-frame.hero-image > img",
+            "boundingRect": {
+              "top": 108,
+              "bottom": 748,
+              "left": 0,
+              "right": 412,
+              "width": 412,
+              "height": 640
+            },
+            "snippet": "<img _ngcontent-ng-c2416130348=\"\" decoding=\"async\" src=\"http://127.0.0.1:4300/images/material-study-1024.webp\" alt=\"Original conceptual study of charcoal and ivory fabric over stone plinths.…\" width=\"1536\" height=\"1024\" srcset=\"/images/material-study-640.webp 640w, /images/material-study-1024.webp 102…\" sizes=\"100vw\" loading=\"eager\" fetchpriority=\"high\">",
+            "nodeLabel": "Original conceptual study of charcoal and ivory fabric over stone plinths. Camp…"
+          },
+          "observedBreakdownMs": {
+            "timeToFirstByte": 64.33699999237061,
+            "resourceLoadDelay": 16.117000007629393,
+            "resourceLoadDuration": 7.729,
+            "elementRenderDelay": 253.645
+          },
+          "simulatedBreakdownMs": {
+            "ttfb": 453,
+            "loadDelay": 210,
+            "loadDuration": 59,
+            "renderDelay": 2076,
+            "lcp": 2798
+          },
+          "mainThread": [
+            {
+              "group": "styleLayout",
+              "groupLabel": "Style & Layout",
+              "duration": 277.1000000000001
+            },
+            {
+              "group": "scriptEvaluation",
+              "groupLabel": "Script Evaluation",
+              "duration": 222.33199999999567
+            },
+            {
+              "group": "other",
+              "groupLabel": "Other",
+              "duration": 222.2639999999999
+            },
+            {
+              "group": "paintCompositeRender",
+              "groupLabel": "Rendering",
+              "duration": 17.90399999999999
+            },
+            {
+              "group": "parseHTML",
+              "groupLabel": "Parse HTML & CSS",
+              "duration": 12.484000000000002
+            },
+            {
+              "group": "scriptParseCompile",
+              "groupLabel": "Script Parsing & Compilation",
+              "duration": 2.712
+            }
+          ],
+          "images": [
+            {
+              "url": "http://127.0.0.1:4300/images/material-study-1024.webp",
+              "protocol": "http/1.1",
+              "priority": "High",
+              "transferBytes": 45291,
+              "resourceBytes": 44922,
+              "linkPreload": true
+            },
+            {
+              "url": "http://127.0.0.1:5085/public/catalog/fixture-640.webp",
+              "protocol": "http/1.1",
+              "priority": "Low",
+              "transferBytes": 17072,
+              "resourceBytes": 16912,
+              "linkPreload": false
+            }
+          ],
+          "fonts": 0
+        }
+      }
+    },
+    {
+      "name": "listing",
+      "before": {
+        "mobileMedian": {
+          "performance": 98,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 2458.8772,
+          "cls": 0,
+          "tbtMs": 0,
+          "fcpMs": 654.1462
+        },
+        "mobileTrials": [
+          {
+            "performance": 98,
+            "lcpMs": 2460.9565,
+            "tbtMs": 0
+          },
+          {
+            "performance": 98,
+            "lcpMs": 2458.8772,
+            "tbtMs": 0
+          },
+          {
+            "performance": 98,
+            "lcpMs": 2456.8219,
+            "tbtMs": 0
+          }
+        ],
+        "desktop": {
+          "measuredAt": "2026-11-13T19:45:24.355Z",
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 566.4037000000001,
+          "cls": 0,
+          "tbtMs": 0,
+          "fcpMs": 179.23395
+        },
+        "medianLcpTrial": {
+          "measuredAt": "2026-11-13T19:44:56.114Z",
+          "lcpElement": {
+            "type": "node",
+            "lhId": "page-0-IMG",
+            "path": "1,HTML,1,BODY,3,RIP-ROOT,1,DIV,2,MAIN,1,RIP-CATALOG-LISTING,1,DIV,2,DIV,1,SECTION,4,DIV,0,RIP-PRODUCT-CARD,0,ARTICLE,0,DIV,0,A,0,RIP-IMAGE-FRAME,0,IMG",
+            "selector": "div.product-image > a > rip-image-frame > img",
+            "boundingRect": {
+              "top": 512,
+              "bottom": 754,
+              "left": 18,
+              "right": 200,
+              "width": 182,
+              "height": 242
+            },
+            "snippet": "<img _ngcontent-ng-c2416130348=\"\" decoding=\"async\" src=\"http://127.0.0.1:5085/public/catalog/fixture-640.webp\" alt=\"Test image fixture\" width=\"1536\" height=\"1024\" srcset=\"http://127.0.0.1:5085/public/catalog/fixture-640.webp 640w, http://127.0.0…\" sizes=\"(max-width: 760px) 50vw, (max-width: 1100px) 33vw, 25vw\" loading=\"lazy\" fetchpriority=\"auto\">",
+            "nodeLabel": "Test image fixture"
+          },
+          "observedBreakdownMs": {
+            "timeToFirstByte": 46.26200003051758,
+            "resourceLoadDelay": 47.27599996948242,
+            "resourceLoadDuration": 1.757,
+            "elementRenderDelay": 154.934
+          },
+          "simulatedBreakdownMs": {
+            "ttfb": 452,
+            "loadDelay": 470,
+            "loadDuration": 15,
+            "renderDelay": 1522,
+            "lcp": 2459
+          },
+          "mainThread": [
+            {
+              "group": "scriptEvaluation",
+              "groupLabel": "Script Evaluation",
+              "duration": 173.02800000000397
+            },
+            {
+              "group": "other",
+              "groupLabel": "Other",
+              "duration": 134.8720000000001
+            },
+            {
+              "group": "styleLayout",
+              "groupLabel": "Style & Layout",
+              "duration": 102.716
+            },
+            {
+              "group": "paintCompositeRender",
+              "groupLabel": "Rendering",
+              "duration": 10.27199999999998
+            },
+            {
+              "group": "parseHTML",
+              "groupLabel": "Parse HTML & CSS",
+              "duration": 10.183999999999997
+            },
+            {
+              "group": "garbageCollection",
+              "groupLabel": "Garbage Collection",
+              "duration": 8.479999999999993
+            },
+            {
+              "group": "scriptParseCompile",
+              "groupLabel": "Script Parsing & Compilation",
+              "duration": 2.2800000000000007
+            }
+          ],
+          "images": [
+            {
+              "url": "http://127.0.0.1:5085/public/catalog/fixture-640.webp",
+              "protocol": "http/1.1",
+              "priority": "Low",
+              "transferBytes": 17072,
+              "resourceBytes": 16912,
+              "linkPreload": false
+            }
+          ],
+          "fonts": 0
+        }
+      },
+      "after": {
+        "mobileMedian": {
+          "performance": 97,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 2369.1106000000004,
+          "cls": 0,
+          "tbtMs": 116,
+          "fcpMs": 703.6851
+        },
+        "mobileTrials": [
+          {
+            "performance": 97,
+            "lcpMs": 2497.3179,
+            "tbtMs": 87
+          },
+          {
+            "performance": 97,
+            "lcpMs": 2340.9739999999997,
+            "tbtMs": 116
+          },
+          {
+            "performance": 95,
+            "lcpMs": 2369.1106000000004,
+            "tbtMs": 193.5
+          }
+        ],
+        "desktop": {
+          "measuredAt": "2026-11-15T16:08:24.275Z",
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 596.7483999999998,
+          "cls": 0,
+          "tbtMs": 0,
+          "fcpMs": 186.7914
+        },
+        "medianLcpTrial": {
+          "measuredAt": "2026-11-15T16:08:09.618Z",
+          "lcpElement": {
+            "type": "node",
+            "lhId": "page-0-IMG",
+            "path": "1,HTML,1,BODY,3,RIP-ROOT,1,DIV,2,MAIN,1,RIP-CATALOG-LISTING,1,DIV,2,DIV,1,SECTION,4,DIV,0,RIP-PRODUCT-CARD,0,ARTICLE,0,DIV,0,A,0,RIP-IMAGE-FRAME,0,IMG",
+            "selector": "div.product-image > a > rip-image-frame > img",
+            "boundingRect": {
+              "top": 512,
+              "bottom": 754,
+              "left": 18,
+              "right": 200,
+              "width": 182,
+              "height": 242
+            },
+            "snippet": "<img _ngcontent-ng-c2416130348=\"\" decoding=\"async\" src=\"http://127.0.0.1:5085/public/catalog/fixture-640.webp\" alt=\"Test image fixture\" width=\"1536\" height=\"1024\" srcset=\"http://127.0.0.1:5085/public/catalog/fixture-640.webp 640w, http://127.0.0…\" sizes=\"(max-width: 760px) 50vw, (max-width: 1100px) 33vw, 25vw\" loading=\"eager\" fetchpriority=\"high\">",
+            "nodeLabel": "Test image fixture"
+          },
+          "observedBreakdownMs": {
+            "timeToFirstByte": 59.653,
+            "resourceLoadDelay": 63.076,
+            "resourceLoadDuration": 5.658,
+            "elementRenderDelay": 295.327
+          },
+          "simulatedBreakdownMs": {
+            "ttfb": 453,
+            "loadDelay": 236,
+            "loadDuration": 29,
+            "renderDelay": 1651,
+            "lcp": 2369
+          },
+          "mainThread": [
+            {
+              "group": "other",
+              "groupLabel": "Other",
+              "duration": 396.5000000000013
+            },
+            {
+              "group": "scriptEvaluation",
+              "groupLabel": "Script Evaluation",
+              "duration": 341.35200000000503
+            },
+            {
+              "group": "styleLayout",
+              "groupLabel": "Style & Layout",
+              "duration": 199.06400000000002
+            },
+            {
+              "group": "paintCompositeRender",
+              "groupLabel": "Rendering",
+              "duration": 16.412000000000003
+            },
+            {
+              "group": "parseHTML",
+              "groupLabel": "Parse HTML & CSS",
+              "duration": 14.579999999999998
+            },
+            {
+              "group": "garbageCollection",
+              "groupLabel": "Garbage Collection",
+              "duration": 12.563999999999991
+            },
+            {
+              "group": "scriptParseCompile",
+              "groupLabel": "Script Parsing & Compilation",
+              "duration": 2.6480000000000006
+            }
+          ],
+          "images": [
+            {
+              "url": "http://127.0.0.1:5085/public/catalog/fixture-640.webp",
+              "protocol": "http/1.1",
+              "priority": "High",
+              "transferBytes": 17072,
+              "resourceBytes": 16912,
+              "linkPreload": false
+            }
+          ],
+          "fonts": 0
+        }
+      }
+    },
+    {
+      "name": "product",
+      "before": {
+        "mobileMedian": {
+          "performance": 99,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 2231.0353999999998,
+          "cls": 0,
+          "tbtMs": 1,
+          "fcpMs": 653.1233
+        },
+        "mobileTrials": [
+          {
+            "performance": 99,
+            "lcpMs": 2231.0353999999998,
+            "tbtMs": 1
+          },
+          {
+            "performance": 99,
+            "lcpMs": 2229.9193,
+            "tbtMs": 0
+          },
+          {
+            "performance": 99,
+            "lcpMs": 2231.3699,
+            "tbtMs": 1
+          }
+        ],
+        "desktop": {
+          "measuredAt": "2026-11-13T19:46:20.693Z",
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 623.4837,
+          "cls": 0,
+          "tbtMs": 0,
+          "fcpMs": 175.91395
+        },
+        "medianLcpTrial": {
+          "measuredAt": "2026-11-13T19:45:38.521Z",
+          "lcpElement": {
+            "type": "node",
+            "lhId": "page-0-IMG",
+            "path": "1,HTML,1,BODY,3,RIP-ROOT,1,DIV,2,MAIN,1,RIP-PRODUCT-DETAIL,0,DIV,3,DIV,0,SECTION,0,BUTTON,0,RIP-IMAGE-FRAME,0,IMG",
+            "selector": "section.gallery > button.main-image > rip-image-frame > img",
+            "boundingRect": {
+              "top": 184,
+              "bottom": 685,
+              "left": 18,
+              "right": 394,
+              "width": 376,
+              "height": 501
+            },
+            "snippet": "<img _ngcontent-ng-c2416130348=\"\" decoding=\"async\" src=\"http://127.0.0.1:5085/public/catalog/fixture-1024.webp\" alt=\"Test image fixture\" width=\"1536\" height=\"1024\" srcset=\"http://127.0.0.1:5085/public/catalog/fixture-640.webp 640w, http://127.0.0…\" sizes=\"(max-width: 760px) 100vw, 55vw\" loading=\"eager\" fetchpriority=\"high\">",
+            "nodeLabel": "Test image fixture"
+          },
+          "observedBreakdownMs": {
+            "timeToFirstByte": 63.121,
+            "resourceLoadDelay": 22.206,
+            "resourceLoadDuration": 5.699,
+            "elementRenderDelay": 43.329
+          },
+          "simulatedBreakdownMs": {
+            "ttfb": 452,
+            "loadDelay": 973,
+            "loadDuration": 87,
+            "renderDelay": 719,
+            "lcp": 2231
+          },
+          "mainThread": [
+            {
+              "group": "other",
+              "groupLabel": "Other",
+              "duration": 190.28800000000012
+            },
+            {
+              "group": "scriptEvaluation",
+              "groupLabel": "Script Evaluation",
+              "duration": 170.4440000000021
+            },
+            {
+              "group": "styleLayout",
+              "groupLabel": "Style & Layout",
+              "duration": 102.67600000000002
+            },
+            {
+              "group": "paintCompositeRender",
+              "groupLabel": "Rendering",
+              "duration": 11.36799999999999
+            },
+            {
+              "group": "parseHTML",
+              "groupLabel": "Parse HTML & CSS",
+              "duration": 11.091999999999999
+            },
+            {
+              "group": "scriptParseCompile",
+              "groupLabel": "Script Parsing & Compilation",
+              "duration": 2.2880000000000007
+            }
+          ],
+          "images": [
+            {
+              "url": "http://127.0.0.1:5085/public/catalog/fixture-1024.webp",
+              "protocol": "http/1.1",
+              "priority": "High",
+              "transferBytes": 45082,
+              "resourceBytes": 44922,
+              "linkPreload": false
+            },
+            {
+              "url": "http://127.0.0.1:5085/public/catalog/fixture-640.webp",
+              "protocol": "http/1.1",
+              "priority": "Low",
+              "transferBytes": 17072,
+              "resourceBytes": 16912,
+              "linkPreload": false
+            },
+            {
+              "url": "http://127.0.0.1:5085/public/catalog/second-1024.webp",
+              "protocol": "http/1.1",
+              "priority": "Low",
+              "transferBytes": 45082,
+              "resourceBytes": 44922,
+              "linkPreload": false
+            }
+          ],
+          "fonts": 0
+        }
+      },
+      "after": {
+        "mobileMedian": {
+          "performance": 98,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 2208.7763,
+          "cls": 0,
+          "tbtMs": 74.99999999999989,
+          "fcpMs": 699.91545
+        },
+        "mobileTrials": [
+          {
+            "performance": 98,
+            "lcpMs": 2284.74635,
+            "tbtMs": 39
+          },
+          {
+            "performance": 98,
+            "lcpMs": 2202.6187,
+            "tbtMs": 74.99999999999989
+          },
+          {
+            "performance": 98,
+            "lcpMs": 2208.7763,
+            "tbtMs": 82.49999999999989
+          }
+        ],
+        "desktop": {
+          "measuredAt": "2026-11-15T16:09:21.832Z",
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 617.0004999999999,
+          "cls": 0,
+          "tbtMs": 0,
+          "fcpMs": 538.667
+        },
+        "medianLcpTrial": {
+          "measuredAt": "2026-11-15T16:09:07.465Z",
+          "lcpElement": {
+            "type": "node",
+            "lhId": "page-0-IMG",
+            "path": "1,HTML,1,BODY,3,RIP-ROOT,1,DIV,2,MAIN,1,RIP-PRODUCT-DETAIL,0,DIV,3,DIV,0,SECTION,0,BUTTON,0,RIP-IMAGE-FRAME,0,IMG",
+            "selector": "section.gallery > button.main-image > rip-image-frame > img",
+            "boundingRect": {
+              "top": 184,
+              "bottom": 685,
+              "left": 18,
+              "right": 394,
+              "width": 376,
+              "height": 501
+            },
+            "snippet": "<img _ngcontent-ng-c2416130348=\"\" decoding=\"async\" src=\"http://127.0.0.1:5085/public/catalog/fixture-1024.webp\" alt=\"Test image fixture\" width=\"1536\" height=\"1024\" srcset=\"http://127.0.0.1:5085/public/catalog/fixture-640.webp 640w, http://127.0.0…\" sizes=\"(max-width: 760px) 100vw, 55vw\" loading=\"eager\" fetchpriority=\"high\">",
+            "nodeLabel": "Test image fixture"
+          },
+          "observedBreakdownMs": {
+            "timeToFirstByte": 41.1000000076294,
+            "resourceLoadDelay": 43.361999992370606,
+            "resourceLoadDuration": 6.33,
+            "elementRenderDelay": 89.12
+          },
+          "simulatedBreakdownMs": {
+            "ttfb": 453,
+            "loadDelay": 590,
+            "loadDuration": 72,
+            "renderDelay": 1094,
+            "lcp": 2209
+          },
+          "mainThread": [
+            {
+              "group": "scriptEvaluation",
+              "groupLabel": "Script Evaluation",
+              "duration": 324.73200000000116
+            },
+            {
+              "group": "other",
+              "groupLabel": "Other",
+              "duration": 295.5280000000009
+            },
+            {
+              "group": "styleLayout",
+              "groupLabel": "Style & Layout",
+              "duration": 187.39200000000002
+            },
+            {
+              "group": "paintCompositeRender",
+              "groupLabel": "Rendering",
+              "duration": 22.163999999999998
+            },
+            {
+              "group": "parseHTML",
+              "groupLabel": "Parse HTML & CSS",
+              "duration": 18.124
+            },
+            {
+              "group": "scriptParseCompile",
+              "groupLabel": "Script Parsing & Compilation",
+              "duration": 3.3520000000000008
+            }
+          ],
+          "images": [
+            {
+              "url": "http://127.0.0.1:5085/public/catalog/fixture-1024.webp",
+              "protocol": "http/1.1",
+              "priority": "High",
+              "transferBytes": 45082,
+              "resourceBytes": 44922,
+              "linkPreload": false
+            },
+            {
+              "url": "http://127.0.0.1:5085/public/catalog/fixture-640.webp",
+              "protocol": "http/1.1",
+              "priority": "Low",
+              "transferBytes": 17072,
+              "resourceBytes": 16912,
+              "linkPreload": false
+            },
+            {
+              "url": "http://127.0.0.1:5085/public/catalog/second-1024.webp",
+              "protocol": "http/1.1",
+              "priority": "Low",
+              "transferBytes": 45082,
+              "resourceBytes": 44922,
+              "linkPreload": false
+            }
+          ],
+          "fonts": 0
+        }
+      }
+    }
+  ]
+}

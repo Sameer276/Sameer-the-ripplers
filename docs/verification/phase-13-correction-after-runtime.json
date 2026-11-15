@@ -1,0 +1,2098 @@
+{
+  "measuredAt": "2026-11-15T16:06:30.077Z",
+  "methodology": "Fresh context per page, 412x823 CSS pixels / DPR 1.75, unthrottled browser timing. Hydration observations are SSR ngh-attribute removal proxies, not Angular internal duration. Warm reload in the same context measures HTTP cache reuse. Lighthouse simulated metrics are reported separately.",
+  "limitations": [
+    "SSR ngh removal is an observational hydration proxy, not Angular completion instrumentation.",
+    "First runtime navigation can include server compilation warmup; use warmed Lighthouse TTFB for comparisons.",
+    "Cross-origin image ResourceTiming sizes may be zero without Timing-Allow-Origin; use Lighthouse CDP image sizes."
+  ],
+  "publicApiReads": [
+    {
+      "path": "/api/v1/catalog/home",
+      "durationsMs": [
+        50.63960000000043,
+        34.45019999999931,
+        35.14059999999972,
+        30.4358000000002,
+        34.347499999999854
+      ],
+      "medianMs": 34.45019999999931
+    },
+    {
+      "path": "/api/v1/catalog/products?sort=price-asc",
+      "durationsMs": [
+        19.0562000000009,
+        18.053900000000795,
+        20.83759999999984,
+        17.935199999999895,
+        18.42409999999927
+      ],
+      "medianMs": 18.42409999999927
+    },
+    {
+      "path": "/api/v1/catalog/products/test-cotton-study",
+      "durationsMs": [
+        23.266200000000026,
+        20.922999999999774,
+        20.306500000000597,
+        22.674700000000485,
+        19.32340000000022
+      ],
+      "medianMs": 20.922999999999774
+    }
+  ],
+  "pages": [
+    {
+      "name": "home",
+      "ttfbMs": 95.5,
+      "domContentLoadedMs": 173.5,
+      "hydration": {
+        "RIP-ROOT": 170.20000000298023,
+        "RIP-HOME": 195.70000000298023
+      },
+      "lcp": [
+        {
+          "startTime": 272,
+          "renderTime": 272,
+          "loadTime": 120.70000000298023,
+          "size": 263680,
+          "url": "http://127.0.0.1:4300/images/material-study-1024.webp",
+          "element": "<img _ngcontent-ng-c2416130348=\"\" decoding=\"async\" src=\"/images/material-study-1536.webp\" alt=\"Original conceptual study of charcoal and ivory fabric over stone plinths. Campaign image placeholder, not product photography.\" width=\"1536\" height=\"1024\" srcset=\"/images/material-study-640.webp 640w, /images/material-study-1024.webp 1024w, /images/material-study-1536.webp 1536w\" sizes=\"100vw\" loading=\"eager\" fetchpriority=\"high\">"
+        }
+      ],
+      "longTasks": [],
+      "fonts": {
+        "status": "loaded",
+        "count": 0
+      },
+      "styles": {
+        "inlineBytes": 33349,
+        "external": [
+          "http://127.0.0.1:4300/styles-VD77VKUH.css"
+        ]
+      },
+      "images": [
+        {
+          "src": "http://127.0.0.1:4300/images/material-study-1024.webp",
+          "width": 412,
+          "height": 274,
+          "loading": "eager",
+          "priority": "high",
+          "sizes": "100vw",
+          "rect": {
+            "x": 0,
+            "y": 108,
+            "width": 412,
+            "height": 640,
+            "top": 108,
+            "right": 412,
+            "bottom": 748,
+            "left": 0
+          }
+        },
+        {
+          "src": "",
+          "width": 0,
+          "height": 0,
+          "loading": "lazy",
+          "priority": "auto",
+          "sizes": "(max-width: 760px) 50vw, (max-width: 1100px) 33vw, 25vw",
+          "rect": {
+            "x": 18,
+            "y": 2380,
+            "width": 180,
+            "height": 240,
+            "top": 2380,
+            "right": 198,
+            "bottom": 2620,
+            "left": 18
+          }
+        },
+        {
+          "src": "http://127.0.0.1:4300/images/material-study-1024.webp",
+          "width": 412,
+          "height": 274,
+          "loading": "lazy",
+          "priority": "auto",
+          "sizes": "(max-width: 760px) 100vw, 50vw",
+          "rect": {
+            "x": 18,
+            "y": 2852.640625,
+            "width": 376,
+            "height": 282,
+            "top": 2852.640625,
+            "right": 394,
+            "bottom": 3134.640625,
+            "left": 18
+          }
+        }
+      ],
+      "coldJavaScriptTransferBytes": 131101,
+      "warmJavaScriptTransferBytes": 0,
+      "headers": [
+        {
+          "url": "http://127.0.0.1:4300/",
+          "type": "document",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-type": "text/html;charset=UTF-8",
+            "content-encoding": "br"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/images/material-study-1024.webp",
+          "type": "image",
+          "status": 200,
+          "headers": {
+            "cache-control": "public, max-age=86400",
+            "content-type": "image/webp",
+            "content-length": "44922",
+            "etag": "W/\"af7a-1a1bc7daa4b\"",
+            "last-modified": "Sun, 08 Nov 2026 18:48:34 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/styles-VD77VKUH.css",
+          "type": "stylesheet",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/css; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"ed4-1a1dff4ada3\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-MVLWOVKD.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "237",
+            "etag": "W/\"ed-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-5VCKA3TY.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "330",
+            "etag": "W/\"14a-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-SJ4HT76D.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"568-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-MZXJ33NA.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"445-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-7CGTOI24.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "618",
+            "etag": "W/\"26a-1a1dff4ad76\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-PXLIBZ26.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"5b0-1a1dff4ad76\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/main-S3NTPNUR.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"2f37-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-Z2P6VTDY.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"177a0-1a1dff4ad76\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-7G5S6YSK.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"358e1-1a1dff4ad76\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-Y4MEME6K.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"5b09-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-JXROUFZZ.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "736",
+            "etag": "W/\"2e0-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-NE63O65Y.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "211",
+            "etag": "W/\"d3-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-2SKSGAEO.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "702",
+            "etag": "W/\"2be-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-GHHPMWWG.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"7d7-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-I5JRHUR4.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"8a0-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-U6QEMKCB.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"75a-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-GIDCFMSL.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "415",
+            "etag": "W/\"19f-1a1dff4ad76\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-IE6EU3H7.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"cb5-1a1dff4ad76\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-SRNXBXQ2.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"85b-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-PDRQP7XE.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "357",
+            "etag": "W/\"165-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/",
+          "type": "document",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-type": "text/html;charset=UTF-8",
+            "content-encoding": "br"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/images/material-study-1024.webp",
+          "type": "image",
+          "status": 200,
+          "headers": {
+            "cache-control": "public, max-age=86400",
+            "content-type": "image/webp",
+            "content-length": "44922",
+            "etag": "W/\"af7a-1a1bc7daa4b\"",
+            "last-modified": "Sun, 08 Nov 2026 18:48:34 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-SJ4HT76D.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"568-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-MVLWOVKD.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "237",
+            "etag": "W/\"ed-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-MZXJ33NA.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"445-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-5VCKA3TY.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "330",
+            "etag": "W/\"14a-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-PXLIBZ26.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"5b0-1a1dff4ad76\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-Z2P6VTDY.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"177a0-1a1dff4ad76\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-7G5S6YSK.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"358e1-1a1dff4ad76\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-7CGTOI24.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "618",
+            "etag": "W/\"26a-1a1dff4ad76\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/main-S3NTPNUR.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"2f37-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/styles-VD77VKUH.css",
+          "type": "stylesheet",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/css; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"ed4-1a1dff4ada3\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-Y4MEME6K.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"5b09-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-GHHPMWWG.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"7d7-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-I5JRHUR4.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"8a0-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-JXROUFZZ.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "736",
+            "etag": "W/\"2e0-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-U6QEMKCB.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"75a-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-NE63O65Y.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "211",
+            "etag": "W/\"d3-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-2SKSGAEO.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "702",
+            "etag": "W/\"2be-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-IE6EU3H7.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"cb5-1a1dff4ad76\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-GIDCFMSL.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "415",
+            "etag": "W/\"19f-1a1dff4ad76\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-SRNXBXQ2.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"85b-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-PDRQP7XE.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "357",
+            "etag": "W/\"165-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        }
+      ]
+    },
+    {
+      "name": "listing",
+      "ttfbMs": 71.10000000149012,
+      "domContentLoadedMs": 132.79999999701977,
+      "hydration": {
+        "RIP-ROOT": 129.69999999552965,
+        "RIP-CATALOG-LISTING": 158.89999999850988
+      },
+      "lcp": [
+        {
+          "startTime": 120,
+          "renderTime": 120,
+          "loadTime": 0,
+          "size": 8096,
+          "url": "",
+          "element": "<h1 _ngcontent-ng-c3273591802=\"\">All products</h1>"
+        },
+        {
+          "startTime": 176,
+          "renderTime": 176,
+          "loadTime": 109.29999999701977,
+          "size": 43920,
+          "url": "http://127.0.0.1:5085/public/catalog/fixture-640.webp",
+          "element": "<img _ngcontent-ng-c2416130348=\"\" decoding=\"async\" src=\"http://127.0.0.1:5085/public/catalog/fixture-1536.webp\" alt=\"Test image fixture\" width=\"1536\" height=\"1024\" srcset=\"http://127.0.0.1:5085/public/catalog/fixture-640.webp 640w, http://127.0.0.1:5085/public/catalog/fixture-1024.webp 1024w, http://127.0.0.1:5085/public/catalog/fixture-1536.webp 1536w\" sizes=\"(max-width: 760px) 50vw, (max-width: 1100px) 33vw, 25vw\" loading=\"eager\" fetchpriority=\"high\">"
+        }
+      ],
+      "longTasks": [],
+      "fonts": {
+        "status": "loaded",
+        "count": 0
+      },
+      "styles": {
+        "inlineBytes": 27867,
+        "external": [
+          "http://127.0.0.1:4300/styles-VD77VKUH.css"
+        ]
+      },
+      "images": [
+        {
+          "src": "http://127.0.0.1:5085/public/catalog/fixture-640.webp",
+          "width": 206,
+          "height": 137,
+          "loading": "eager",
+          "priority": "high",
+          "sizes": "(max-width: 760px) 50vw, (max-width: 1100px) 33vw, 25vw",
+          "rect": {
+            "x": 18,
+            "y": 512.140625,
+            "width": 181.59375,
+            "height": 242.125,
+            "top": 512.140625,
+            "right": 199.59375,
+            "bottom": 754.265625,
+            "left": 18
+          }
+        }
+      ],
+      "coldJavaScriptTransferBytes": 135655,
+      "warmJavaScriptTransferBytes": 0,
+      "headers": [
+        {
+          "url": "http://127.0.0.1:4300/products?sort=price-asc",
+          "type": "document",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-type": "text/html;charset=UTF-8",
+            "content-encoding": "br"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5085/public/catalog/fixture-640.webp",
+          "type": "image",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=86400",
+            "content-type": "image/webp"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/styles-VD77VKUH.css",
+          "type": "stylesheet",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/css; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"ed4-1a1dff4ada3\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-MVLWOVKD.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "237",
+            "etag": "W/\"ed-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-SJ4HT76D.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"568-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-MZXJ33NA.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"445-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-5VCKA3TY.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "330",
+            "etag": "W/\"14a-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-PXLIBZ26.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"5b0-1a1dff4ad76\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-7CGTOI24.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "618",
+            "etag": "W/\"26a-1a1dff4ad76\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/main-S3NTPNUR.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"2f37-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-Z2P6VTDY.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"177a0-1a1dff4ad76\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-7G5S6YSK.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"358e1-1a1dff4ad76\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-VR4K5YYK.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"4d40-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-NE63O65Y.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "211",
+            "etag": "W/\"d3-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-JXROUFZZ.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "736",
+            "etag": "W/\"2e0-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-I5JRHUR4.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"8a0-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-GHHPMWWG.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"7d7-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-U6QEMKCB.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"75a-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-XYUCO4LO.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"27ab-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-GIDCFMSL.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "415",
+            "etag": "W/\"19f-1a1dff4ad76\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-2SKSGAEO.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "702",
+            "etag": "W/\"2be-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-IE6EU3H7.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"cb5-1a1dff4ad76\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-ZATMI4YE.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"929-1a1dff4ad76\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-SRNXBXQ2.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"85b-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-PDRQP7XE.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "357",
+            "etag": "W/\"165-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/products?sort=price-asc",
+          "type": "document",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-type": "text/html;charset=UTF-8",
+            "content-encoding": "br"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5085/public/catalog/fixture-640.webp",
+          "type": "image",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=86400",
+            "content-type": "image/webp"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-SJ4HT76D.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"568-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-MVLWOVKD.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "237",
+            "etag": "W/\"ed-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-MZXJ33NA.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"445-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-5VCKA3TY.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "330",
+            "etag": "W/\"14a-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-PXLIBZ26.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"5b0-1a1dff4ad76\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-Z2P6VTDY.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"177a0-1a1dff4ad76\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-7G5S6YSK.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"358e1-1a1dff4ad76\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-7CGTOI24.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "618",
+            "etag": "W/\"26a-1a1dff4ad76\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/main-S3NTPNUR.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"2f37-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/styles-VD77VKUH.css",
+          "type": "stylesheet",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/css; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"ed4-1a1dff4ada3\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-VR4K5YYK.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"4d40-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-GHHPMWWG.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"7d7-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-I5JRHUR4.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"8a0-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-JXROUFZZ.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "736",
+            "etag": "W/\"2e0-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-U6QEMKCB.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"75a-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-NE63O65Y.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "211",
+            "etag": "W/\"d3-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-XYUCO4LO.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"27ab-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-2SKSGAEO.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "702",
+            "etag": "W/\"2be-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-IE6EU3H7.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"cb5-1a1dff4ad76\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-ZATMI4YE.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"929-1a1dff4ad76\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-GIDCFMSL.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "415",
+            "etag": "W/\"19f-1a1dff4ad76\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-SRNXBXQ2.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"85b-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-PDRQP7XE.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "357",
+            "etag": "W/\"165-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        }
+      ]
+    },
+    {
+      "name": "product",
+      "ttfbMs": 271.1000000014901,
+      "domContentLoadedMs": 336.70000000298023,
+      "hydration": {
+        "RIP-ROOT": 332.40000000596046
+      },
+      "lcp": [
+        {
+          "startTime": 324,
+          "renderTime": 324,
+          "loadTime": 0,
+          "size": 5643,
+          "url": "",
+          "element": "<a _ngcontent-ng-c3198947388=\"\" routerlink=\"/\" class=\"wordmark\" href=\"/\" jsaction=\"click:;\"><!---->THE RIPPLERS<small _ngcontent-ng-c3198947388=\"\">TEXT IDENTITY / LOGO PLACEHOLDER</small><!----></a>"
+        },
+        {
+          "startTime": 336,
+          "renderTime": 336,
+          "loadTime": 314.1000000014901,
+          "size": 188376,
+          "url": "http://127.0.0.1:5085/public/catalog/fixture-1024.webp",
+          "element": "<img _ngcontent-ng-c2416130348=\"\" decoding=\"async\" src=\"http://127.0.0.1:5085/public/catalog/fixture-1536.webp\" alt=\"Test image fixture\" width=\"1536\" height=\"1024\" srcset=\"http://127.0.0.1:5085/public/catalog/fixture-640.webp 640w, http://127.0.0.1:5085/public/catalog/fixture-1024.webp 1024w, http://127.0.0.1:5085/public/catalog/fixture-1536.webp 1536w\" sizes=\"(max-width: 760px) 100vw, 55vw\" loading=\"eager\" fetchpriority=\"high\">"
+        }
+      ],
+      "longTasks": [],
+      "fonts": {
+        "status": "loaded",
+        "count": 0
+      },
+      "styles": {
+        "inlineBytes": 29923,
+        "external": [
+          "http://127.0.0.1:4300/styles-VD77VKUH.css"
+        ]
+      },
+      "images": [
+        {
+          "src": "http://127.0.0.1:5085/public/catalog/fixture-1024.webp",
+          "width": 412,
+          "height": 274,
+          "loading": "eager",
+          "priority": "high",
+          "sizes": "(max-width: 760px) 100vw, 55vw",
+          "rect": {
+            "x": 18,
+            "y": 184,
+            "width": 376,
+            "height": 501.328125,
+            "top": 184,
+            "right": 394,
+            "bottom": 685.328125,
+            "left": 18
+          }
+        },
+        {
+          "src": "http://127.0.0.1:5085/public/catalog/fixture-1024.webp",
+          "width": 90,
+          "height": 60,
+          "loading": "lazy",
+          "priority": "auto",
+          "sizes": "90px",
+          "rect": {
+            "x": 20,
+            "y": 755.3125,
+            "width": 60,
+            "height": 80,
+            "top": 755.3125,
+            "right": 80,
+            "bottom": 835.3125,
+            "left": 20
+          }
+        },
+        {
+          "src": "http://127.0.0.1:5085/public/catalog/second-1024.webp",
+          "width": 90,
+          "height": 60,
+          "loading": "lazy",
+          "priority": "auto",
+          "sizes": "90px",
+          "rect": {
+            "x": 95.1875,
+            "y": 755.3125,
+            "width": 60,
+            "height": 80,
+            "top": 755.3125,
+            "right": 155.1875,
+            "bottom": 835.3125,
+            "left": 95.1875
+          }
+        }
+      ],
+      "coldJavaScriptTransferBytes": 140389,
+      "warmJavaScriptTransferBytes": 0,
+      "headers": [
+        {
+          "url": "http://127.0.0.1:4300/products/test-cotton-study",
+          "type": "document",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-type": "text/html;charset=UTF-8",
+            "content-encoding": "br"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5085/public/catalog/fixture-1024.webp",
+          "type": "image",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=86400",
+            "content-type": "image/webp"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/styles-VD77VKUH.css",
+          "type": "stylesheet",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/css; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"ed4-1a1dff4ada3\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-MVLWOVKD.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "237",
+            "etag": "W/\"ed-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-SJ4HT76D.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"568-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-MZXJ33NA.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"445-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-5VCKA3TY.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "330",
+            "etag": "W/\"14a-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-PXLIBZ26.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"5b0-1a1dff4ad76\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-7CGTOI24.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "618",
+            "etag": "W/\"26a-1a1dff4ad76\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/main-S3NTPNUR.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"2f37-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-Z2P6VTDY.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"177a0-1a1dff4ad76\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-7G5S6YSK.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"358e1-1a1dff4ad76\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5085/public/catalog/fixture-640.webp",
+          "type": "image",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=86400",
+            "content-type": "image/webp"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5085/public/catalog/second-1024.webp",
+          "type": "image",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=86400",
+            "content-type": "image/webp"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-CEO3HWRP.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"4091-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-JXROUFZZ.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "736",
+            "etag": "W/\"2e0-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-GHHPMWWG.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"7d7-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-I5JRHUR4.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"8a0-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-DVC6JGWC.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"259d-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-L4SXTRL4.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"d92-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-NE63O65Y.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "211",
+            "etag": "W/\"d3-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-U6QEMKCB.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"75a-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-2SKSGAEO.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "702",
+            "etag": "W/\"2be-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-IE6EU3H7.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"cb5-1a1dff4ad76\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-XYUCO4LO.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"27ab-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-GIDCFMSL.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "415",
+            "etag": "W/\"19f-1a1dff4ad76\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-ZATMI4YE.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"929-1a1dff4ad76\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-SRNXBXQ2.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"85b-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-PDRQP7XE.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "357",
+            "etag": "W/\"165-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/products/test-cotton-study",
+          "type": "document",
+          "status": 200,
+          "headers": {
+            "cache-control": "no-store",
+            "content-type": "text/html;charset=UTF-8",
+            "content-encoding": "br"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5085/public/catalog/fixture-1024.webp",
+          "type": "image",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=86400",
+            "content-type": "image/webp"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-SJ4HT76D.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"568-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-MVLWOVKD.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "237",
+            "etag": "W/\"ed-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-MZXJ33NA.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"445-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-5VCKA3TY.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "330",
+            "etag": "W/\"14a-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-PXLIBZ26.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"5b0-1a1dff4ad76\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-Z2P6VTDY.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"177a0-1a1dff4ad76\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-7G5S6YSK.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"358e1-1a1dff4ad76\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-7CGTOI24.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "618",
+            "etag": "W/\"26a-1a1dff4ad76\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/main-S3NTPNUR.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"2f37-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/styles-VD77VKUH.css",
+          "type": "stylesheet",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/css; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"ed4-1a1dff4ada3\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5085/public/catalog/second-1024.webp",
+          "type": "image",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=86400",
+            "content-type": "image/webp"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-CEO3HWRP.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"4091-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-GHHPMWWG.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"7d7-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-I5JRHUR4.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"8a0-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-DVC6JGWC.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"259d-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-JXROUFZZ.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "736",
+            "etag": "W/\"2e0-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-L4SXTRL4.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"d92-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-U6QEMKCB.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"75a-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-NE63O65Y.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "211",
+            "etag": "W/\"d3-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-XYUCO4LO.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"27ab-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-2SKSGAEO.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "702",
+            "etag": "W/\"2be-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-IE6EU3H7.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"cb5-1a1dff4ad76\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-ZATMI4YE.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"929-1a1dff4ad76\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-GIDCFMSL.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "415",
+            "etag": "W/\"19f-1a1dff4ad76\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-SRNXBXQ2.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-encoding": "br",
+            "etag": "W/\"85b-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4300/chunk-PDRQP7XE.js",
+          "type": "script",
+          "status": 200,
+          "headers": {
+            "cache-control": "public,max-age=31536000,immutable",
+            "content-type": "text/javascript; charset=utf-8",
+            "content-length": "357",
+            "etag": "W/\"165-1a1dff4ad75\"",
+            "last-modified": "Sun, 15 Nov 2026 16:05:16 GMT"
+          }
+        }
+      ]
+    }
+  ]
+}

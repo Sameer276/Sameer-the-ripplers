@@ -1,0 +1,645 @@
+{
+  "stage": "after",
+  "project": "desktop",
+  "checks": [
+    {
+      "name": "admin-product-edit",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "← Products",
+          "width": 63,
+          "height": 14
+        },
+        {
+          "text": "Italic",
+          "width": 24,
+          "height": 34
+        },
+        {
+          "text": "Download original (private)",
+          "width": 143,
+          "height": 19
+        },
+        {
+          "text": "Move image earlier",
+          "width": 14,
+          "height": 36
+        },
+        {
+          "text": "Move image later",
+          "width": 14,
+          "height": 36
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "Manage categories",
+          "width": 285,
+          "height": 19
+        },
+        {
+          "text": "Manage collections",
+          "width": 285,
+          "height": 19
+        }
+      ],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "admin-dashboard",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "Manage orders",
+          "width": 718,
+          "height": 22
+        },
+        {
+          "text": "API connection",
+          "width": 94,
+          "height": 22
+        }
+      ],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "admin-product-editor",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "← Products",
+          "width": 63,
+          "height": 14
+        },
+        {
+          "text": "Italic",
+          "width": 24,
+          "height": 34
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "Manage categories",
+          "width": 285,
+          "height": 19
+        },
+        {
+          "text": "Manage collections",
+          "width": 285,
+          "height": 19
+        }
+      ],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "admin-products",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "Edit",
+          "width": 21,
+          "height": 19
+        }
+      ],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "admin-inventory",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "admin-orders-empty",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "admin-shipping",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        }
+      ],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "th-has-data-cells",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "name": "admin-cod",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "admin-customers",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "admin-discounts",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "admin-cms",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "admin-banners",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "admin-navigation",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "admin-business",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "Review navigation and footer",
+          "width": 1074,
+          "height": 22
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        }
+      ],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "admin-newsletter",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "admin-notifications",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "home",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "TEST ONLY Checkout T-Shirt",
+          "width": 179,
+          "height": 15
+        }
+      ],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 11
+        }
+      ]
+    },
+    {
+      "name": "search",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "Home",
+          "width": 29,
+          "height": 17
+        },
+        {
+          "text": "Shop",
+          "width": 25,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 16,
+          "height": 16
+        },
+        {
+          "text": "",
+          "width": 16,
+          "height": 16
+        },
+        {
+          "text": "",
+          "width": 16,
+          "height": 16
+        },
+        {
+          "text": "TEST ONLY Checkout T-Shirt",
+          "width": 179,
+          "height": 15
+        }
+      ],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "name": "product-listing",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "Home",
+          "width": 29,
+          "height": 17
+        },
+        {
+          "text": "Shop",
+          "width": 25,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 16,
+          "height": 16
+        },
+        {
+          "text": "",
+          "width": 16,
+          "height": 16
+        },
+        {
+          "text": "",
+          "width": 16,
+          "height": 16
+        },
+        {
+          "text": "TEST ONLY Checkout T-Shirt",
+          "width": 179,
+          "height": 15
+        }
+      ],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "name": "product-details",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "Home",
+          "width": 29,
+          "height": 17
+        },
+        {
+          "text": "Shop",
+          "width": 25,
+          "height": 17
+        },
+        {
+          "text": "TEST ONLY Clothing",
+          "width": 117,
+          "height": 20
+        }
+      ],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "name": "cart-drawer",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "Home",
+          "width": 29,
+          "height": 17
+        },
+        {
+          "text": "Shop",
+          "width": 25,
+          "height": 17
+        },
+        {
+          "text": "TEST ONLY Clothing",
+          "width": 117,
+          "height": 20
+        },
+        {
+          "text": "TEST ONLY Checkout T-Shirt",
+          "width": 200,
+          "height": 17
+        }
+      ],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "cart",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "TEST ONLY Checkout T-Shirt",
+          "width": 200,
+          "height": 17
+        }
+      ],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "checkout",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "checkout-validation",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "checkout-review",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "order-confirmation",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "admin-orders",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "RP-000000000001",
+          "width": 101,
+          "height": 14
+        }
+      ],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "account-login",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "account-register",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "account-forgot",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "track",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "newsletter",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "categories",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "Home",
+          "width": 30,
+          "height": 12
+        }
+      ],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "collections",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "Home",
+          "width": 30,
+          "height": 12
+        }
+      ],
+      "violations": [],
+      "incomplete": []
+    }
+  ],
+  "errors": []
+}

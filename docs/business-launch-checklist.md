@@ -1,5 +1,12 @@
 # The Ripplers — business launch configuration checklist
 
+> **Priority review — 15 November 2026:** use the
+> [prioritized launch checklist](launch-priorities.md) for the current next decisions
+> and the homepage performance disposition. The public snapshot below was recorded
+> on 11 November; its empty geography and visible TEST-product observations are
+> historical, not a fresh statement of today's application state. Later shipping,
+> CMS and catalog work supersedes them. No settings are changed by this review.
+
 Reviewed **11 November 2026, Asia/Karachi**. This is a business decision and
 configuration checklist, not a new development phase or deployment instruction.
 **Live checkout must remain disabled.** No application records, credentials,

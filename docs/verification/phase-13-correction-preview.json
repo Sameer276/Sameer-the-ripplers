@@ -1,0 +1,11 @@
+{
+  "measuredAt": "2026-11-15T16:18:38.435Z",
+  "origin": "https://localhost:7080",
+  "homepageStatus": 200,
+  "tlsVerified": true,
+  "readyStatus": 200,
+  "checkoutOptionsStatus": 200,
+  "liveCheckoutEnabled": false,
+  "currency": "PKR",
+  "anonymousOperationsStatus": 401
+}

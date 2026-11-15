@@ -1,0 +1,195 @@
+{
+  "measuredAt": "2026-11-15T18:27:21.975Z",
+  "tool": "Lighthouse 13.6.0",
+  "platform": "win32",
+  "cpu": "Intel(R) Core(TM) i7-14700HX",
+  "node": "v24.22.2",
+  "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36 Edg/157.0.0.0",
+  "methodology": "Three fresh-browser cold-cache mobile trials per page, warm SSR/API processes, default simulated mobile network/CPU. Desktop preset once per page. Populated pages use explicitly isolated test records and conceptual image fixtures, not real inventory. No field INP claim.",
+  "mobileSettings": {
+    "throttlingMethod": "simulate",
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "screenEmulation": {
+      "mobile": true,
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75,
+      "disabled": false
+    }
+  },
+  "pages": [
+    {
+      "name": "home",
+      "url": "http://127.0.0.1:4300/",
+      "mobile": [
+        {
+          "measuredAt": "2026-11-15T18:22:11.981Z",
+          "performance": 96,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 2735.4219000000003,
+          "cls": 0,
+          "tbtMs": 40,
+          "fcpMs": 816.40365
+        },
+        {
+          "measuredAt": "2026-11-15T18:22:22.931Z",
+          "performance": 96,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 2728.1361,
+          "cls": 0,
+          "tbtMs": 40,
+          "fcpMs": 815.18935
+        },
+        {
+          "measuredAt": "2026-11-15T18:22:36.993Z",
+          "performance": 96,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 2726.8725000000004,
+          "cls": 0,
+          "tbtMs": 40,
+          "fcpMs": 815.97875
+        }
+      ],
+      "mobileMedian": {
+        "performance": 96,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "lcpMs": 2728.1361,
+        "cls": 0,
+        "tbtMs": 40,
+        "fcpMs": 815.97875
+      },
+      "desktop": {
+        "measuredAt": "2026-11-15T18:22:51.148Z",
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "lcpMs": 590.4786,
+        "cls": 0,
+        "tbtMs": 0,
+        "fcpMs": 219.86965
+      }
+    },
+    {
+      "name": "listing",
+      "url": "http://127.0.0.1:4300/products?sort=price-asc",
+      "mobile": [
+        {
+          "measuredAt": "2026-11-15T18:25:31.273Z",
+          "performance": 98,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 2459.5570000000002,
+          "cls": 0,
+          "tbtMs": 1,
+          "fcpMs": 652.7595
+        },
+        {
+          "measuredAt": "2026-11-15T18:25:45.419Z",
+          "performance": 98,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 2462.1186,
+          "cls": 0,
+          "tbtMs": 3,
+          "fcpMs": 653.8531
+        },
+        {
+          "measuredAt": "2026-11-15T18:25:59.619Z",
+          "performance": 98,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 2462.0510999999997,
+          "cls": 0,
+          "tbtMs": 3,
+          "fcpMs": 655.34185
+        }
+      ],
+      "mobileMedian": {
+        "performance": 98,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "lcpMs": 2462.0510999999997,
+        "cls": 0,
+        "tbtMs": 3,
+        "fcpMs": 653.8531
+      },
+      "desktop": {
+        "measuredAt": "2026-11-15T18:26:13.861Z",
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "lcpMs": 583.7999,
+        "cls": 0,
+        "tbtMs": 0,
+        "fcpMs": 178.96665
+      }
+    },
+    {
+      "name": "product",
+      "url": "http://127.0.0.1:4300/products/test-cotton-study",
+      "mobile": [
+        {
+          "measuredAt": "2026-11-15T18:26:28.080Z",
+          "performance": 97,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 2609.2571,
+          "cls": 0,
+          "tbtMs": 0,
+          "fcpMs": 602.04285
+        },
+        {
+          "measuredAt": "2026-11-15T18:26:42.100Z",
+          "performance": 99,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 2154.4578,
+          "cls": 0,
+          "tbtMs": 1,
+          "fcpMs": 653.1526
+        },
+        {
+          "measuredAt": "2026-11-15T18:26:56.206Z",
+          "performance": 99,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "lcpMs": 2228.6405,
+          "cls": 0,
+          "tbtMs": 0,
+          "fcpMs": 653.2135
+        }
+      ],
+      "mobileMedian": {
+        "performance": 99,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "lcpMs": 2228.6405,
+        "cls": 0,
+        "tbtMs": 0,
+        "fcpMs": 653.1526
+      },
+      "desktop": {
+        "measuredAt": "2026-11-15T18:27:10.302Z",
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "lcpMs": 621.1198999999999,
+        "cls": 0,
+        "tbtMs": 0,
+        "fcpMs": 174.68665
+      }
+    }
+  ],
+  "rawReports": ".local/phase13-first-product-preview"
+}

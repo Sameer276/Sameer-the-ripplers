@@ -37,7 +37,6 @@
           },
           "configurations": {
             "production": {
-              "namedChunks": true,
               "budgets": [
                 {
                   "type": "initial",

@@ -1,0 +1,103 @@
+{
+  "reviewedOn": "2026-11-15",
+  "timezone": "Asia/Karachi",
+  "reviewType": "Existing evidence and source review; no new benchmark, build or application change",
+  "latestMetrics": "phase-13-correction-after-metrics.json",
+  "limitations": [
+    "No saved DevTools CPU trace or function call stacks accompany these audit summaries.",
+    "Main-thread audit totals cover the recording and do not prove all listed work occurred before LCP.",
+    "Observed unthrottled paint timings and simulated mobile Lighthouse LCP are different metrics.",
+    "Baseline/final measurements used matching settings on different dates; background scheduling was not fully controlled."
+  ],
+  "decision": "Preserve existing code; no additional safe function-specific optimization is established. Prioritize business/operational launch blockers and later profile representative assets on the intended host.",
+  "trials": [
+    {
+      "trial": 1,
+      "source": ".local/phase13-correction-after-preview/lighthouse-home-mobile-1.json",
+      "measuredAt": "2026-11-15T16:06:42.282Z",
+      "lcpElement": "rip-home > section.hero > rip-image-frame.hero-image > img",
+      "simulatedLcpMs": 2729.7782999999995,
+      "simulatedTbtMs": 225.9999999999999,
+      "reportedMainThreadMs": {
+        "other": 442.528,
+        "scriptEvaluation": 260.07600000000116,
+        "styleLayout": 249.12799999999996,
+        "paintCompositeRender": 20.243999999999993,
+        "parseHTML": 17.312,
+        "scriptParseCompile": 3.432000000000001,
+        "garbageCollection": 1.7759999999999998
+      },
+      "sharedCoreChunk": {
+        "url": "http://127.0.0.1:4300/chunk-7G5S6YSK.js",
+        "total": 249.74400000000128,
+        "scripting": 239.1800000000013,
+        "scriptParseCompile": 0.276
+      },
+      "observedLcpBreakdownMs": {
+        "timeToFirstByte": 80.225,
+        "resourceLoadDelay": 79.411,
+        "resourceLoadDuration": 7.291,
+        "elementRenderDelay": 281.468
+      },
+      "externalFontRequests": 0
+    },
+    {
+      "trial": 2,
+      "source": ".local/phase13-correction-after-preview/lighthouse-home-mobile-2.json",
+      "measuredAt": "2026-11-15T16:06:56.982Z",
+      "lcpElement": "rip-home > section.hero > rip-image-frame.hero-image > img",
+      "simulatedLcpMs": 2807.4684999999995,
+      "simulatedTbtMs": 117,
+      "reportedMainThreadMs": {
+        "other": 331.0160000000009,
+        "scriptEvaluation": 254.12799999999962,
+        "styleLayout": 235.98400000000004,
+        "paintCompositeRender": 17.363999999999997,
+        "parseHTML": 11.155999999999999,
+        "scriptParseCompile": 2.6160000000000005
+      },
+      "sharedCoreChunk": {
+        "url": "http://127.0.0.1:4300/chunk-7G5S6YSK.js",
+        "total": 243.31199999999998,
+        "scripting": 231.148,
+        "scriptParseCompile": 0.284
+      },
+      "observedLcpBreakdownMs": {
+        "timeToFirstByte": 70.88600000762939,
+        "resourceLoadDelay": 52.78799999237061,
+        "resourceLoadDuration": 5.419,
+        "elementRenderDelay": 142.997
+      },
+      "externalFontRequests": 0
+    },
+    {
+      "trial": 3,
+      "source": ".local/phase13-correction-after-preview/lighthouse-home-mobile-3.json",
+      "measuredAt": "2026-11-15T16:07:11.563Z",
+      "lcpElement": "rip-home > section.hero > rip-image-frame.hero-image > img",
+      "simulatedLcpMs": 2798.4302999999995,
+      "simulatedTbtMs": 31,
+      "reportedMainThreadMs": {
+        "styleLayout": 277.1000000000001,
+        "scriptEvaluation": 222.33199999999567,
+        "other": 222.2639999999999,
+        "paintCompositeRender": 17.90399999999999,
+        "parseHTML": 12.484000000000002,
+        "scriptParseCompile": 2.712
+      },
+      "sharedCoreChunk": {
+        "url": "http://127.0.0.1:4300/chunk-7G5S6YSK.js",
+        "total": 214.47999999999553,
+        "scripting": 198.51199999999554,
+        "scriptParseCompile": 0.288
+      },
+      "observedLcpBreakdownMs": {
+        "timeToFirstByte": 64.33699999237061,
+        "resourceLoadDelay": 16.117000007629393,
+        "resourceLoadDuration": 7.729,
+        "elementRenderDelay": 253.645
+      },
+      "externalFontRequests": 0
+    }
+  ]
+}

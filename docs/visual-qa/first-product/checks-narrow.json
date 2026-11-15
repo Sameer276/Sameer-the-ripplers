@@ -1,0 +1,739 @@
+{
+  "stage": "after",
+  "project": "narrow",
+  "checks": [
+    {
+      "name": "admin-product-edit",
+      "width": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "← Products",
+          "width": 63,
+          "height": 14
+        },
+        {
+          "text": "Italic",
+          "width": 24,
+          "height": 34
+        },
+        {
+          "text": "Move image earlier",
+          "width": 14,
+          "height": 36
+        },
+        {
+          "text": "Move image later",
+          "width": 14,
+          "height": 36
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "Manage categories",
+          "width": 242,
+          "height": 19
+        },
+        {
+          "text": "Manage collections",
+          "width": 242,
+          "height": 19
+        }
+      ],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "name": "admin-dashboard",
+      "width": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "Manage orders",
+          "width": 246,
+          "height": 22
+        },
+        {
+          "text": "API connection",
+          "width": 94,
+          "height": 22
+        }
+      ],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "name": "admin-product-editor",
+      "width": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "← Products",
+          "width": 63,
+          "height": 14
+        },
+        {
+          "text": "Italic",
+          "width": 24,
+          "height": 34
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        },
+        {
+          "text": "Manage categories",
+          "width": 242,
+          "height": 19
+        },
+        {
+          "text": "Manage collections",
+          "width": 242,
+          "height": 19
+        }
+      ],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "name": "admin-products",
+      "width": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "Edit",
+          "width": 21,
+          "height": 19
+        }
+      ],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 8
+        }
+      ]
+    },
+    {
+      "name": "admin-inventory",
+      "width": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 8
+        }
+      ]
+    },
+    {
+      "name": "admin-orders-empty",
+      "width": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 9
+        }
+      ]
+    },
+    {
+      "name": "admin-shipping",
+      "width": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "",
+          "width": 14,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 17,
+          "height": 17
+        }
+      ],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 1
+        },
+        {
+          "id": "th-has-data-cells",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "name": "admin-cod",
+      "width": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 9
+        }
+      ]
+    },
+    {
+      "name": "admin-customers",
+      "width": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "name": "admin-discounts",
+      "width": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "name": "admin-cms",
+      "width": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "name": "admin-banners",
+      "width": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "name": "admin-navigation",
+      "width": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "name": "admin-business",
+      "width": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "Review navigation and footer",
+          "width": 246,
+          "height": 22
+        },
+        {
+          "text": "",
+          "width": 13,
+          "height": 17
+        }
+      ],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "name": "admin-newsletter",
+      "width": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "name": "admin-notifications",
+      "width": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "name": "admin-navigation-open",
+      "width": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "home",
+      "width": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 12
+        }
+      ]
+    },
+    {
+      "name": "search",
+      "width": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "Home",
+          "width": 29,
+          "height": 17
+        },
+        {
+          "text": "Shop",
+          "width": 25,
+          "height": 17
+        }
+      ],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ]
+    },
+    {
+      "name": "product-listing",
+      "width": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "Home",
+          "width": 29,
+          "height": 17
+        },
+        {
+          "text": "Shop",
+          "width": 25,
+          "height": 17
+        }
+      ],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ]
+    },
+    {
+      "name": "filters-open",
+      "width": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "Home",
+          "width": 29,
+          "height": 17
+        },
+        {
+          "text": "Shop",
+          "width": 25,
+          "height": 17
+        },
+        {
+          "text": "",
+          "width": 16,
+          "height": 16
+        },
+        {
+          "text": "",
+          "width": 16,
+          "height": 16
+        },
+        {
+          "text": "",
+          "width": 16,
+          "height": 16
+        }
+      ],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ]
+    },
+    {
+      "name": "product-details",
+      "width": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "Home",
+          "width": 26,
+          "height": 16
+        },
+        {
+          "text": "Shop",
+          "width": 23,
+          "height": 16
+        },
+        {
+          "text": "TEST ONLY Clothing",
+          "width": 117,
+          "height": 20
+        }
+      ],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "name": "cart-drawer",
+      "width": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "Home",
+          "width": 26,
+          "height": 16
+        },
+        {
+          "text": "Shop",
+          "width": 23,
+          "height": 16
+        },
+        {
+          "text": "TEST ONLY Clothing",
+          "width": 117,
+          "height": 20
+        }
+      ],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "name": "cart",
+      "width": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "checkout",
+      "width": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "checkout-validation",
+      "width": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "checkout-review",
+      "width": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "order-confirmation",
+      "width": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "admin-orders",
+      "width": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 12
+        }
+      ]
+    },
+    {
+      "name": "account-login",
+      "width": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "account-register",
+      "width": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "account-forgot",
+      "width": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "track",
+      "width": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "newsletter",
+      "width": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "categories",
+      "width": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "Home",
+          "width": 30,
+          "height": 12
+        }
+      ],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "collections",
+      "width": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "smallControls": [
+        {
+          "text": "Home",
+          "width": 30,
+          "height": 12
+        }
+      ],
+      "violations": [],
+      "incomplete": []
+    }
+  ],
+  "errors": []
+}

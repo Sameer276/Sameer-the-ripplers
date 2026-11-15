@@ -10,12 +10,12 @@ try {
  for(const [name,path]of [['home','/'],['listing','/products?sort=price-asc'],['product','/products/test-cotton-study']]) {
   const context=await browser.newContext({viewport:{width:412,height:823},deviceScaleFactor:1.75,isMobile:true,hasTouch:true});
   const page=await context.newPage();const responses=[];
-  page.on('response',async response=>{const request=response.request();if(['document','script','stylesheet','image','font','fetch','xhr'].includes(request.resourceType()))responses.push({url:response.url(),type:request.resourceType(),status:response.status(),headers:await response.allHeaders()});});
+  page.on('response',async response=>{const request=response.request();if(['document','script','stylesheet','image','font','fetch','xhr'].includes(request.resourceType())){const headers=await response.allHeaders();responses.push({url:response.url(),type:request.resourceType(),status:response.status(),headers:Object.fromEntries(['cache-control','content-type','content-length','content-encoding','etag','last-modified','timing-allow-origin'].filter(name=>headers[name]).map(name=>[name,headers[name]]))});}});
   await page.addInitScript(()=>{
    const samples={lcp:[],longTasks:[],hydration:{}};window.__ripplersPerformance=samples;
    new PerformanceObserver(list=>{for(const e of list.getEntries())samples.lcp.push({startTime:e.startTime,renderTime:e.renderTime,loadTime:e.loadTime,size:e.size,url:e.url,element:e.element?.outerHTML.slice(0,1000)});}).observe({type:'largest-contentful-paint',buffered:true});
    new PerformanceObserver(list=>{for(const e of list.getEntries())samples.longTasks.push({startTime:e.startTime,duration:e.duration});}).observe({type:'longtask',buffered:true});
-   const observer=new MutationObserver(records=>{for(const record of records)if(record.type==='attributes'&&record.attributeName==='ngh'&&record.oldValue!==null){const el=record.target;if(['RIP-ROOT','RIP-HOME','RIP-CATALOG-LISTING','RIP-CATALOG-PRODUCT'].includes(el.tagName))samples.hydration[el.tagName]=performance.now();}});
+   const observer=new MutationObserver(records=>{for(const record of records)if(record.type==='attributes'&&record.attributeName==='ngh'&&record.oldValue!==null){const el=record.target;if(['RIP-ROOT','RIP-HOME','RIP-CATALOG-LISTING','RIP-PRODUCT-DETAIL'].includes(el.tagName))samples.hydration[el.tagName]=performance.now();}});
    observer.observe(document,{subtree:true,attributes:true,attributeOldValue:true,attributeFilter:['ngh']});
   });
   const htmlResponse=await page.goto(origin+path,{waitUntil:'networkidle'});

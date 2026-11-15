@@ -2,25 +2,11 @@ import { AngularNodeAppEngine, createNodeRequestHandler, isMainModule, writeResp
 import express from 'express';
 import compression from 'compression';
 import {randomBytes,timingSafeEqual} from 'node:crypto';
-import {readFileSync,readdirSync,existsSync} from 'node:fs';
+import {readFileSync} from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const browserDistFolder = resolve(dirname(fileURLToPath(import.meta.url)), '../browser');
-// Resolve only this build's named public page entries. modulepreload lets the
-// browser fetch their static imports before bootstrap discovers the lazy route.
-// No hashes, bundler internals, private routes or unrelated pages are preloaded.
-// Angular's build-time route extractor imports the server before disk assets exist.
-const browserFiles=existsSync(browserDistFolder)?readdirSync(browserDistFolder):[];
-const publicPageEntries=new Map(['home','listing','product'].map(name=>{
-  const matches=browserFiles.filter(file=>new RegExp(`^${name}-[A-Z0-9]{8}\\.js$`).test(file));
-  return [name,matches.length===1?matches[0]:null] as const;
-}));
-function pageModuleHint(path:string):string {
-  const name=path==='/'?'home':/^\/(?:products|search)\/?$/.test(path)||/^\/(?:categories|collections)\/[^/]+\/?$/.test(path)?'listing':/^\/products\/[^/]+\/?$/.test(path)?'product':null;
-  const entry=name?publicPageEntries.get(name):null;
-  return entry?`<link rel="modulepreload" href="/${entry}" data-ripplers-page-preload>`:'';
-}
 if(process.env['SHOPPING_PROXY_KEY_FILE'])process.env['SHOPPING_PROXY_KEY']=readFileSync(process.env['SHOPPING_PROXY_KEY_FILE'],'utf8').trimEnd();
 const app = express();
 app.disable('x-powered-by');
@@ -88,7 +74,7 @@ app.use((req, res, next) => {
     if(!response){next();return;}
     if(!(response.headers.get('content-type')??'').includes('text/html')){await writeResponseToNodeResponse(response,res);return;}
     const nonce=randomBytes(24).toString('base64');
-    const html=(await response.text()).replace('</head>',pageModuleHint(req.path)+'</head>').replaceAll('__RIPPLERS_CSP_NONCE__',nonce)
+    const html=(await response.text()).replaceAll('__RIPPLERS_CSP_NONCE__',nonce)
       .replace(/<(script|style)\b(?![^>]*\bnonce=)/gi,`<$1 nonce="${nonce}"`);
     const headers=new Headers(response.headers);headers.delete('content-length');headers.set('Cache-Control','no-store');
     headers.set('Content-Security-Policy',`default-src 'self'; script-src 'self' 'nonce-${nonce}'; style-src 'self' 'nonce-${nonce}'; style-src-attr 'unsafe-inline'; img-src 'self' data: blob: ${imageOrigins.join(' ')}; connect-src 'self'; font-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'`);

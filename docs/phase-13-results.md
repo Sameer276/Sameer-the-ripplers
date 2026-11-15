@@ -1,5 +1,10 @@
 # Phase 13 — catalog, merchandising and storefront polish
 
+Performance follow-up, **15 November 2026**:
+[correction report](phase-13-performance-correction.md). Final verification passed,
+but the homepage mobile LCP target remains unmet. The measurements below are the
+historical Phase 13 results, not the follow-up's results.
+
 Verified **13 November 2026 (Asia/Karachi)**. Phase 13 is complete for review.
 Nothing was deployed. Live checkout remains disabled, all development shipping
 rates remain disabled/unapproved, and no real product, inventory, customer, order

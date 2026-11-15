@@ -1,5 +1,10 @@
 # Phase 13 browser evidence
 
+For the **15 November performance follow-up**, see
+[updated evidence](../performance-correction/README.md) and
+[results](../../phase-13-performance-correction.md). These Phase 13 captures are
+preserved as historical evidence.
+
 Captured 13 November 2026 (Asia/Karachi) by the existing Edge/Playwright admin
 fixture, in separate desktop/mobile projects. These are real browser screenshots,
 not design mockups. TEST ONLY product facts, synthetic stock and conceptual image

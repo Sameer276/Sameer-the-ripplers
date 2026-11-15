@@ -77,9 +77,18 @@ test('newsletter and policy controls are explicit about missing business content
   await expect(page.getByRole('link',{name:'Open secure newsletter preferences',exact:true})).toHaveAttribute('href',/^https:/);
   expect(await page.locator('input[type=email]').count()).toBe(0);
   await page.goto(storefrontOrigin,{waitUntil:'networkidle'});
-  await page.getByRole('button',{name:'Returns & exchanges',exact:true}).click();
+  await page.getByRole('link',{name:'Returns & exchanges',exact:true}).click();
   await expect(page.getByRole('heading',{name:'Content awaiting publication',exact:true})).toBeVisible();
   await expect(page.getByText('No policy is being presented as final.',{exact:false})).toBeVisible();
+});
+
+test('policy navigation works without JavaScript before footer hydration',async({browser,isMobile})=>{
+ const page=await browser.newPage({javaScriptEnabled:false,viewport:isMobile?{width:390,height:844}:{width:1280,height:900},isMobile,hasTouch:isMobile});
+ try{
+  for(const [label,slug]of [['Returns & exchanges','returns-exchanges'],['Privacy','privacy-policy'],['Terms & conditions','terms-and-conditions']]){
+   await page.goto(storefrontOrigin);const link=page.getByRole('link',{name:label,exact:true});await expect(link).toHaveAttribute('href','/pages/'+slug);await link.click();await expect(page).toHaveURL(new RegExp('/pages/'+slug+'$'));await expect(page.getByRole('heading',{name:'Content awaiting publication',exact:true})).toBeVisible();await expect(page.getByText('No policy is being presented as final.',{exact:false})).toBeVisible();
+  }
+ }finally{await page.close();}
 });
 
 test('an unpublished product returns a useful SSR 404 and hydrates without errors', async ({ page }) => {
