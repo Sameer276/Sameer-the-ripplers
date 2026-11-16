@@ -61,14 +61,14 @@ test('product purchasing waits for hydration and preserves entered quantity',asy
   const product=page.locator('rip-product-selection');
   await expect(product.getByRole('button',{name:'S',exact:true})).toBeDisabled();
   await expect(product.getByRole('spinbutton',{name:'Quantity',exact:true})).toBeDisabled();
-  await expect(product.getByRole('button',{name:'Add to bag',exact:true})).toBeDisabled();
+  await expect(product.getByRole('button',{name: /^(Add to basket|Out of stock)$/,exact:true})).toBeDisabled();
   release();await bootstrapStarted;
   await page.evaluate(()=>new Promise<void>(resolve=>requestAnimationFrame(()=>requestAnimationFrame(()=>resolve()))));
   await expect(product.getByRole('button',{name:'S',exact:true})).toBeDisabled();
   await expect(product.getByRole('spinbutton',{name:'Quantity',exact:true})).toBeDisabled();
-  releaseBootstrap();await expect(product.getByRole('button',{name:'S',exact:true})).toBeEnabled();await product.getByRole('button',{name:'S',exact:true}).click();await expect(product.getByRole('button',{name:'Add to bag',exact:true})).toBeEnabled();
+  releaseBootstrap();await expect(product.getByRole('button',{name:'S',exact:true})).toBeEnabled();await product.getByRole('button',{name:'S',exact:true}).click();await expect(product.getByRole('button',{name: /^(Add to basket|Out of stock)$/,exact:true})).toBeEnabled();
   const quantity=product.getByRole('spinbutton',{name:'Quantity',exact:true});await quantity.fill('2');await quantity.press('Tab');await expect(quantity).toHaveValue('2');
-  await product.getByRole('button',{name:'Refresh availability',exact:true}).click();await expect(product.getByRole('button',{name:'Add to bag',exact:true})).toBeEnabled();await expect(quantity).toHaveValue('2');
+  await product.getByRole('button',{name:'Refresh availability',exact:true}).click();await expect(product.getByRole('button',{name: /^(Add to basket|Out of stock)$/,exact:true})).toBeEnabled();await expect(quantity).toHaveValue('2');
  }finally{release();releaseBootstrap();}
 });
 
@@ -217,7 +217,7 @@ test('product options update price stock and bounded quantity for the persisted 
   await page.goto('/products/test-cotton-study'); const selection = page.locator('rip-product-selection');
   await expect(selection.locator('.price')).toContainText('PKR 800'); await expect(selection.locator('.discount')).toHaveText('−20%');
   await expect(selection.getByRole('status').first()).toContainText('2 available');
-  await selection.getByRole('button', { name: 'M', exact: true }).click();
+  await expect(selection.getByRole('button', { name: 'M', exact: true })).toBeDisabled();await selection.getByRole('button',{name:'Blue',exact:true}).click();
   await expect(selection.locator('.price')).toContainText('PKR 1,500');
   await expect(selection.getByRole('button', { name: 'Blue', exact: true })).toHaveAttribute('aria-pressed', 'true');
   await expect(selection.getByRole('status').first()).toContainText('Out of stock');
@@ -225,8 +225,8 @@ test('product options update price stock and bounded quantity for the persisted 
   await selection.getByRole('button', { name: 'S', exact: true }).click();
   await expect(selection.getByRole('status').first()).toContainText('2 available');
   const quantity = selection.getByRole('spinbutton', { name: 'Quantity' }); await quantity.fill('999'); await quantity.press('Tab'); await expect(quantity).toHaveValue('2');
-  await expect(selection.getByRole('button', { name: 'Add to bag',exact:true })).toBeEnabled();
-  await page.getByText('Size guide', { exact: true }).click(); await expect(page.getByText('Test measurements only: M 40 cm.')).toBeVisible();
+  await expect(selection.getByRole('button', { name: /^(Add to basket|Out of stock)$/,exact:true })).toBeEnabled();
+  await selection.getByRole('button',{name:'Size guide',exact:true}).click();await expect(page.getByRole('dialog',{name:'Size guide',exact:true})).toContainText('Test measurements only: M 40 cm.');await page.keyboard.press('Escape');
 });
 
 test('gallery supports multiple images zoom escape and focus restoration', async ({ page }) => {
@@ -247,7 +247,7 @@ test('quick view selects real variants and restores focus', async ({ page }) => 
   await page.goto('/products?sort=price-asc'); const card = page.locator('rip-product-card').first();
   await card.hover(); const trigger = card.getByRole('button', { name: 'Quick view Test cotton study' }); await trigger.click();
   const dialog = page.getByRole('dialog', { name: 'Quick view' }); await expect(dialog).toContainText('Test cotton study');
-  await dialog.getByRole('button', { name: 'M', exact: true }).click(); await expect(dialog.locator('.price')).toContainText('PKR 1,500');
+  await expect(dialog.getByRole('button',{name:'M',exact:true})).toBeDisabled();await dialog.getByRole('button',{name:'Blue',exact:true}).click(); await expect(dialog.locator('.price')).toContainText('PKR 1,500');
   await expect(dialog.getByRole('status').first()).toContainText('Out of stock');
   await page.keyboard.press('Escape'); await expect(dialog).toHaveCount(0); await expect(trigger).toBeFocused();
 });

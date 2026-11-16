@@ -13,7 +13,7 @@ import {ColorSwatches} from './color-swatches';
 
 @Component({ selector: 'rip-product-card', imports: [ImageFrame, Icon, StoreBadge, RouterLink, QuickView,CardQuickAdd,ColorSwatches], host:{'[class.catalog-card]':'catalog()'}, changeDetection: ChangeDetectionStrategy.OnPush,
   template: `@if (product(); as item) {<article>
-    <div class="product-image"><a [routerLink]="['/products', item.slug]"><rip-image-frame [src]="item.image?.url ?? null" [srcset]="sources(item.image)" [priority]="priority()" [deprioritize]="catalog() && !priority()" [sizes]="sizes()" [alt]="item.image ? (item.image.alt || item.title) : item.title + '. Image unavailable.'" [width]="item.image?.width ?? 600" [height]="item.image?.height ?? 800"/></a>
+    <div class="product-image"><a [routerLink]="['/products', item.slug]"><rip-image-frame [src]="item.image?.url ?? null" [fit]="imageFit()" [srcset]="sources(item.image)" [priority]="priority()" [deprioritize]="catalog() && !priority()" [sizes]="sizes()" [alt]="item.image ? (item.image.alt || item.title) : item.title + '. Image unavailable.'" [width]="item.image?.width ?? 600" [height]="item.image?.height ?? 800"/></a>
       <div class="badges">@if (!item.available) {<rip-store-badge>Out of stock</rip-store-badge>} @if (discount() > 0) {<rip-store-badge>−{{ discount() }}%</rip-store-badge>}</div>
       <button type="button" class="wish" [attr.aria-label]="(wishlist.slugs().includes(item.slug) ? 'Remove ' : 'Save ') + item.title + (wishlist.slugs().includes(item.slug) ? ' from wishlist' : ' to wishlist')" [attr.aria-pressed]="wishlist.slugs().includes(item.slug)" (click)="wishlist.toggle(item.slug)"><rip-icon name="heart"/></button>
       @if(catalog()){<div class="catalog-actions"><rip-card-quick-add [product]="item"/><button type="button" class="catalog-quick" [attr.aria-label]="'Quick view '+item.title" aria-haspopup="dialog" (click)="quick.set(true)"><rip-icon name="search"/></button></div>}@else{<button type="button" class="quick" [attr.aria-label]="'Quick view ' + item.title" aria-haspopup="dialog" (click)="quick.set(true)">Quick view <rip-icon name="plus"/></button>}
@@ -27,7 +27,7 @@ import {ColorSwatches} from './color-swatches';
 export class ProductCard {
   readonly catalog=input(false);
   readonly product = input<CatalogCard | null>(null); readonly index = input(1); readonly priority = input(false); readonly quick = signal(false); readonly wishlist = inject(WishlistStore);
-  readonly sizes = input('(max-width: 760px) 50vw, (max-width: 1100px) 33vw, 25vw');
+  readonly imageFit=input<'cover'|'contain'>('cover'); readonly sizes = input('(max-width: 760px) 50vw, (max-width: 1100px) 33vw, 25vw');
   readonly sources = imageSources; readonly money = pkr;
   readonly discount = computed(() => { const item = this.product(); return item ? discountPercent(item.price, item.compareAtPrice) : 0; });
 }

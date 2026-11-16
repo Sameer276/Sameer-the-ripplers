@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Vogue Baseball Cap",
+    "frameHeight": 378.65625,
+    "frameWidth": 284,
+    "naturalWidth": 384,
+    "naturalHeight": 384,
+    "fit": "cover"
+  },
+  {
+    "title": "Premium White T-Shirt with Logo",
+    "frameHeight": 378.65625,
+    "frameWidth": 284,
+    "naturalWidth": 288,
+    "naturalHeight": 392,
+    "fit": "cover"
+  },
+  {
+    "title": "Sky Bump Cap",
+    "frameHeight": 378.65625,
+    "frameWidth": 284,
+    "naturalWidth": 384,
+    "naturalHeight": 384,
+    "fit": "cover"
+  },
+  {
+    "title": "USA Eagle Cap",
+    "frameHeight": 378.65625,
+    "frameWidth": 284,
+    "naturalWidth": 384,
+    "naturalHeight": 384,
+    "fit": "cover"
+  },
+  {
+    "title": "No Fun Baseball Cap",
+    "frameHeight": 378.65625,
+    "frameWidth": 284,
+    "naturalWidth": 384,
+    "naturalHeight": 384,
+    "fit": "cover"
+  }
+]

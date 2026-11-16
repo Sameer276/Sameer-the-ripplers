@@ -1,0 +1,42 @@
+{
+  "dimensions": {
+    "viewport": 390,
+    "grid": {
+      "x": 0,
+      "width": 390,
+      "columns": "193px 193px",
+      "gap": "4px"
+    },
+    "image": {
+      "width": 193,
+      "height": 257.328125
+    },
+    "cards": 5,
+    "titleFont": "13.6px",
+    "overflow": false,
+    "images": [
+      {
+        "alt": "Vogue Baseball Cap",
+        "loaded": true
+      },
+      {
+        "alt": "PREMIUM WHITE POLO",
+        "loaded": true
+      },
+      {
+        "alt": "Sky Bump Cap",
+        "loaded": true
+      },
+      {
+        "alt": "USA Eagle Cap",
+        "loaded": true
+      },
+      {
+        "alt": "No Fun Baseball Cap",
+        "loaded": true
+      }
+    ]
+  },
+  "violations": [],
+  "errors": []
+}

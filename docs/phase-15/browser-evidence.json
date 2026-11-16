@@ -1,0 +1,198 @@
+{
+  "browser": "Edge 157 / Playwright 1.65",
+  "height": 1000,
+  "results": [
+    {
+      "dimensions": {
+        "viewport": 1440,
+        "grid": {
+          "x": 0,
+          "width": 1440,
+          "columns": "284px 284px 284px 284px 284px",
+          "gap": "5px"
+        },
+        "image": {
+          "width": 284,
+          "height": 378.65625
+        },
+        "cards": 5,
+        "titleFont": "14.4px",
+        "overflow": false,
+        "images": [
+          {
+            "alt": "Premium White T-Shirt with Logo",
+            "loaded": true
+          },
+          {
+            "alt": "Premium White T-Shirt with Logo",
+            "loaded": true
+          },
+          {
+            "alt": "Premium White T-Shirt with Logo",
+            "loaded": true
+          },
+          {
+            "alt": "Vogue Baseball Cap",
+            "loaded": true
+          },
+          {
+            "alt": "PREMIUM WHITE POLO",
+            "loaded": true
+          },
+          {
+            "alt": "Sky Bump Cap",
+            "loaded": true
+          },
+          {
+            "alt": "USA Eagle Cap",
+            "loaded": true
+          },
+          {
+            "alt": "No Fun Baseball Cap",
+            "loaded": true
+          }
+        ]
+      },
+      "violations": [],
+      "errors": []
+    },
+    {
+      "dimensions": {
+        "viewport": 390,
+        "grid": {
+          "x": 0,
+          "width": 390,
+          "columns": "193px 193px",
+          "gap": "4px"
+        },
+        "image": {
+          "width": 193,
+          "height": 257.328125
+        },
+        "cards": 5,
+        "titleFont": "13.6px",
+        "overflow": false,
+        "images": [
+          {
+            "alt": "Vogue Baseball Cap",
+            "loaded": true
+          },
+          {
+            "alt": "PREMIUM WHITE POLO",
+            "loaded": true
+          },
+          {
+            "alt": "Sky Bump Cap",
+            "loaded": true
+          },
+          {
+            "alt": "USA Eagle Cap",
+            "loaded": true
+          },
+          {
+            "alt": "No Fun Baseball Cap",
+            "loaded": true
+          }
+        ]
+      },
+      "violations": [],
+      "errors": []
+    },
+    {
+      "dimensions": {
+        "viewport": 1024,
+        "grid": {
+          "x": 0,
+          "width": 1024,
+          "columns": "252.25px 252.25px 252.25px 252.25px",
+          "gap": "5px"
+        },
+        "image": {
+          "width": 252.25,
+          "height": 336.328125
+        },
+        "cards": 5,
+        "titleFont": "14.4px",
+        "overflow": false,
+        "images": [
+          {
+            "alt": "Vogue Baseball Cap",
+            "loaded": true
+          },
+          {
+            "alt": "PREMIUM WHITE POLO",
+            "loaded": true
+          },
+          {
+            "alt": "Sky Bump Cap",
+            "loaded": true
+          },
+          {
+            "alt": "USA Eagle Cap",
+            "loaded": true
+          },
+          {
+            "alt": "No Fun Baseball Cap",
+            "loaded": true
+          }
+        ]
+      },
+      "violations": [],
+      "errors": []
+    },
+    {
+      "dimensions": {
+        "viewport": 1760,
+        "grid": {
+          "x": 0,
+          "width": 1760,
+          "columns": "348px 348px 348px 348px 348px",
+          "gap": "5px"
+        },
+        "image": {
+          "width": 348,
+          "height": 464
+        },
+        "cards": 5,
+        "titleFont": "14.4px",
+        "overflow": false,
+        "images": [
+          {
+            "alt": "Premium White T-Shirt with Logo",
+            "loaded": true
+          },
+          {
+            "alt": "Premium White T-Shirt with Logo",
+            "loaded": true
+          },
+          {
+            "alt": "Premium White T-Shirt with Logo",
+            "loaded": true
+          },
+          {
+            "alt": "Vogue Baseball Cap",
+            "loaded": true
+          },
+          {
+            "alt": "PREMIUM WHITE POLO",
+            "loaded": true
+          },
+          {
+            "alt": "Sky Bump Cap",
+            "loaded": true
+          },
+          {
+            "alt": "USA Eagle Cap",
+            "loaded": true
+          },
+          {
+            "alt": "No Fun Baseball Cap",
+            "loaded": true
+          }
+        ]
+      },
+      "violations": [],
+      "errors": []
+    }
+  ]
+}

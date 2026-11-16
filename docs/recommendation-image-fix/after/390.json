@@ -1,0 +1,202 @@
+{
+  "width": 390,
+  "cards": [
+    {
+      "title": "Vogue Baseball Cap",
+      "frame": {
+        "x": 0,
+        "y": -4.28125,
+        "width": 193,
+        "height": 257.328125
+      },
+      "image": {
+        "x": 0,
+        "y": -4.28125,
+        "width": 193,
+        "height": 257.328125
+      },
+      "fit": "cover",
+      "position": "50% 50%",
+      "natural": {
+        "width": 260,
+        "height": 260
+      },
+      "titleBox": {
+        "x": 12,
+        "y": 262.046875,
+        "width": 169,
+        "height": 16.3125
+      },
+      "price": {
+        "x": 12,
+        "y": 281.359375,
+        "width": 169,
+        "height": 37.109375
+      },
+      "availability": {
+        "x": 12,
+        "y": 345.46875,
+        "width": 169,
+        "height": 16.640625
+      }
+    },
+    {
+      "title": "PREMIUM WHITE POLO",
+      "frame": {
+        "x": 197,
+        "y": -4.28125,
+        "width": 193,
+        "height": 257.328125
+      },
+      "image": {
+        "x": 197,
+        "y": -4.28125,
+        "width": 193,
+        "height": 257.328125
+      },
+      "fit": "cover",
+      "position": "50% 50%",
+      "natural": {
+        "width": 225,
+        "height": 260
+      },
+      "titleBox": {
+        "x": 209,
+        "y": 262.046875,
+        "width": 169,
+        "height": 16.3125
+      },
+      "price": {
+        "x": 209,
+        "y": 281.359375,
+        "width": 169,
+        "height": 37.109375
+      },
+      "availability": {
+        "x": 209,
+        "y": 345.46875,
+        "width": 169,
+        "height": 16.640625
+      }
+    },
+    {
+      "title": "Sky Bump Cap",
+      "frame": {
+        "x": 0,
+        "y": 384.109375,
+        "width": 193,
+        "height": 257.328125
+      },
+      "image": {
+        "x": 0,
+        "y": 384.109375,
+        "width": 193,
+        "height": 257.328125
+      },
+      "fit": "cover",
+      "position": "50% 50%",
+      "natural": {
+        "width": 260,
+        "height": 260
+      },
+      "titleBox": {
+        "x": 12,
+        "y": 650.4375,
+        "width": 169,
+        "height": 16.3125
+      },
+      "price": {
+        "x": 12,
+        "y": 669.75,
+        "width": 169,
+        "height": 37.109375
+      },
+      "availability": {
+        "x": 12,
+        "y": 733.859375,
+        "width": 169,
+        "height": 16.640625
+      }
+    },
+    {
+      "title": "USA Eagle Cap",
+      "frame": {
+        "x": 197,
+        "y": 384.109375,
+        "width": 193,
+        "height": 257.328125
+      },
+      "image": {
+        "x": 197,
+        "y": 384.109375,
+        "width": 193,
+        "height": 257.328125
+      },
+      "fit": "cover",
+      "position": "50% 50%",
+      "natural": {
+        "width": 260,
+        "height": 260
+      },
+      "titleBox": {
+        "x": 209,
+        "y": 650.4375,
+        "width": 169,
+        "height": 16.3125
+      },
+      "price": {
+        "x": 209,
+        "y": 669.75,
+        "width": 169,
+        "height": 37.109375
+      },
+      "availability": {
+        "x": 209,
+        "y": 733.859375,
+        "width": 169,
+        "height": 16.640625
+      }
+    },
+    {
+      "title": "No Fun Baseball Cap",
+      "frame": {
+        "x": 0,
+        "y": 772.5,
+        "width": 193,
+        "height": 257.328125
+      },
+      "image": {
+        "x": 0,
+        "y": 772.5,
+        "width": 193,
+        "height": 257.328125
+      },
+      "fit": "cover",
+      "position": "50% 50%",
+      "natural": {
+        "width": 260,
+        "height": 260
+      },
+      "titleBox": {
+        "x": 12,
+        "y": 1038.828125,
+        "width": 169,
+        "height": 16.3125
+      },
+      "price": {
+        "x": 12,
+        "y": 1058.140625,
+        "width": 169,
+        "height": 37.109375
+      },
+      "availability": {
+        "x": 12,
+        "y": 1122.25,
+        "width": 169,
+        "height": 16.640625
+      }
+    }
+  ],
+  "overflow": false,
+  "errors": []
+}

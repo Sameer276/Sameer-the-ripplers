@@ -1,0 +1,54 @@
+{
+  "dimensions": {
+    "viewport": 1760,
+    "grid": {
+      "x": 0,
+      "width": 1760,
+      "columns": "348px 348px 348px 348px 348px",
+      "gap": "5px"
+    },
+    "image": {
+      "width": 348,
+      "height": 464
+    },
+    "cards": 5,
+    "titleFont": "14.4px",
+    "overflow": false,
+    "images": [
+      {
+        "alt": "Premium White T-Shirt with Logo",
+        "loaded": true
+      },
+      {
+        "alt": "Premium White T-Shirt with Logo",
+        "loaded": true
+      },
+      {
+        "alt": "Premium White T-Shirt with Logo",
+        "loaded": true
+      },
+      {
+        "alt": "Vogue Baseball Cap",
+        "loaded": true
+      },
+      {
+        "alt": "PREMIUM WHITE POLO",
+        "loaded": true
+      },
+      {
+        "alt": "Sky Bump Cap",
+        "loaded": true
+      },
+      {
+        "alt": "USA Eagle Cap",
+        "loaded": true
+      },
+      {
+        "alt": "No Fun Baseball Cap",
+        "loaded": true
+      }
+    ]
+  },
+  "violations": [],
+  "errors": []
+}

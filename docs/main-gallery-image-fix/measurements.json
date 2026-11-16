@@ -1,0 +1,28 @@
+[
+  {
+    "width": 1440,
+    "geometry": {
+      "frameWidth": 811.1875,
+      "frameHeight": 1081.578125,
+      "imageWidth": 811.1875,
+      "imageHeight": 1081.578125,
+      "fit": "cover",
+      "source": "963x1113",
+      "overflow": false
+    },
+    "errors": []
+  },
+  {
+    "width": 390,
+    "geometry": {
+      "frameWidth": 390,
+      "frameHeight": 520,
+      "imageWidth": 390,
+      "imageHeight": 520,
+      "fit": "cover",
+      "source": "450x519",
+      "overflow": false
+    },
+    "errors": []
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "width": 1920,
+    "columns": 5,
+    "frameWidth": 380,
+    "frameHeight": 506.65625,
+    "maxWithinRowImageHeightDifference": 0,
+    "maxWithinRowTitleDifference": 0,
+    "maxWithinRowPriceDifference": 0,
+    "maxWithinRowAvailabilityDifference": 0,
+    "overflow": false,
+    "consoleErrors": []
+  },
+  {
+    "width": 1440,
+    "columns": 5,
+    "frameWidth": 284,
+    "frameHeight": 378.65625,
+    "maxWithinRowImageHeightDifference": 0,
+    "maxWithinRowTitleDifference": 0,
+    "maxWithinRowPriceDifference": 0,
+    "maxWithinRowAvailabilityDifference": 0,
+    "overflow": false,
+    "consoleErrors": []
+  },
+  {
+    "width": 1024,
+    "columns": 4,
+    "frameWidth": 252.25,
+    "frameHeight": 336.328125,
+    "maxWithinRowImageHeightDifference": 0,
+    "maxWithinRowTitleDifference": 0,
+    "maxWithinRowPriceDifference": 0,
+    "maxWithinRowAvailabilityDifference": 0,
+    "overflow": false,
+    "consoleErrors": []
+  },
+  {
+    "width": 768,
+    "columns": 3,
+    "frameWidth": 252.65625,
+    "frameHeight": 336.875,
+    "maxWithinRowImageHeightDifference": 0.015625,
+    "maxWithinRowTitleDifference": 0,
+    "maxWithinRowPriceDifference": 0,
+    "maxWithinRowAvailabilityDifference": 0,
+    "overflow": false,
+    "consoleErrors": []
+  },
+  {
+    "width": 390,
+    "columns": 2,
+    "frameWidth": 193,
+    "frameHeight": 257.328125,
+    "maxWithinRowImageHeightDifference": 0,
+    "maxWithinRowTitleDifference": 0,
+    "maxWithinRowPriceDifference": 0,
+    "maxWithinRowAvailabilityDifference": 0,
+    "overflow": false,
+    "consoleErrors": []
+  }
+]

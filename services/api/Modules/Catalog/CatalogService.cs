@@ -128,7 +128,7 @@ public sealed class CatalogService(RipplersDbContext db, CatalogMedia media, Cat
         var publishedPolicies=await db.ContentDocuments.AsNoTracking().Where(d=>d.Kind==TheRipplers.Api.Modules.Engagement.ContentKind.Page&&!d.Archived&&d.PublishedJson!=null&&(d.Slug=="shipping-policy"||d.Slug=="returns-exchanges")).Select(d=>new{d.Slug,d.PublishedJson}).ToDictionaryAsync(d=>d.Slug,d=>TheRipplers.Api.Modules.Engagement.ContentService.Read(d.PublishedJson!).Body,ct);
         var categoryIds = categories.Select(category => category.Id).ToArray();
         var related = await CardsAsync(Published.Where(item => item.Id != product.Id && db.ProductCategories.Any(link => link.ProductId == item.Id && categoryIds.Contains(link.CategoryId)))
-            .OrderByDescending(item => item.CreatedAt).ThenBy(item => item.Id).Take(4), LiveVariants, ct);
+            .OrderByDescending(item => item.CreatedAt).ThenBy(item => item.Id).Take(5), LiveVariants, ct);
         return new(product.Id, product.Slug, product.Title, product.Description, product.SeoTitle, product.SeoDescription, product.SizeGuide,
             product.Vendor, product.ProductType, tags, categories, variants, images, related, "PKR", publishedPolicies.GetValueOrDefault("shipping-policy")??policies.GetValueOrDefault("shipping.public_information"), publishedPolicies.GetValueOrDefault("returns-exchanges")??policies.GetValueOrDefault("returns.public_policy"), RichDescription.Parse(product.DescriptionDocument, product.Description).Html,System.Text.Json.JsonSerializer.Deserialize<ProductAttributeInput[]>(product.AttributesJson,TheRipplers.Api.Modules.Engagement.ContentService.Json)??[]);
     }

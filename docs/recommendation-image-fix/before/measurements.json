@@ -1,0 +1,352 @@
+[
+  {
+    "width": 1440,
+    "cards": [
+      {
+        "title": "Vogue Baseball Cap",
+        "frame": {
+          "x": 0,
+          "y": 335.90625,
+          "width": 284,
+          "height": 378.65625
+        },
+        "image": {
+          "x": 0,
+          "y": 335.90625,
+          "width": 284,
+          "height": 378.65625
+        },
+        "fit": "contain",
+        "titleBox": {
+          "x": 12,
+          "y": 724.5625,
+          "width": 260,
+          "height": 34.546875
+        },
+        "price": {
+          "x": 12,
+          "y": 762.109375,
+          "width": 260,
+          "height": 19.96875
+        },
+        "availability": {
+          "x": 12,
+          "y": 809.078125,
+          "width": 260,
+          "height": 16.640625
+        }
+      },
+      {
+        "title": "PREMIUM WHITE POLO",
+        "frame": {
+          "x": 289,
+          "y": 335.90625,
+          "width": 284,
+          "height": 378.65625
+        },
+        "image": {
+          "x": 289,
+          "y": 335.90625,
+          "width": 284,
+          "height": 378.65625
+        },
+        "fit": "contain",
+        "titleBox": {
+          "x": 301,
+          "y": 724.5625,
+          "width": 260,
+          "height": 34.546875
+        },
+        "price": {
+          "x": 301,
+          "y": 762.109375,
+          "width": 260,
+          "height": 19.96875
+        },
+        "availability": {
+          "x": 301,
+          "y": 809.078125,
+          "width": 260,
+          "height": 16.640625
+        }
+      },
+      {
+        "title": "Sky Bump Cap",
+        "frame": {
+          "x": 578,
+          "y": 335.90625,
+          "width": 284,
+          "height": 378.65625
+        },
+        "image": {
+          "x": 578,
+          "y": 335.90625,
+          "width": 284,
+          "height": 378.65625
+        },
+        "fit": "contain",
+        "titleBox": {
+          "x": 590,
+          "y": 724.5625,
+          "width": 260,
+          "height": 34.546875
+        },
+        "price": {
+          "x": 590,
+          "y": 762.109375,
+          "width": 260,
+          "height": 19.96875
+        },
+        "availability": {
+          "x": 590,
+          "y": 809.078125,
+          "width": 260,
+          "height": 16.640625
+        }
+      },
+      {
+        "title": "USA Eagle Cap",
+        "frame": {
+          "x": 867,
+          "y": 335.90625,
+          "width": 284,
+          "height": 378.65625
+        },
+        "image": {
+          "x": 867,
+          "y": 335.90625,
+          "width": 284,
+          "height": 378.65625
+        },
+        "fit": "contain",
+        "titleBox": {
+          "x": 879,
+          "y": 724.5625,
+          "width": 260,
+          "height": 34.546875
+        },
+        "price": {
+          "x": 879,
+          "y": 762.109375,
+          "width": 260,
+          "height": 19.96875
+        },
+        "availability": {
+          "x": 879,
+          "y": 809.078125,
+          "width": 260,
+          "height": 16.640625
+        }
+      },
+      {
+        "title": "No Fun Baseball Cap",
+        "frame": {
+          "x": 1156,
+          "y": 335.90625,
+          "width": 284,
+          "height": 378.65625
+        },
+        "image": {
+          "x": 1156,
+          "y": 335.90625,
+          "width": 284,
+          "height": 378.65625
+        },
+        "fit": "contain",
+        "titleBox": {
+          "x": 1168,
+          "y": 724.5625,
+          "width": 260,
+          "height": 34.546875
+        },
+        "price": {
+          "x": 1168,
+          "y": 762.109375,
+          "width": 260,
+          "height": 19.96875
+        },
+        "availability": {
+          "x": 1168,
+          "y": 809.078125,
+          "width": 260,
+          "height": 16.640625
+        }
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "cards": [
+      {
+        "title": "Vogue Baseball Cap",
+        "frame": {
+          "x": 0,
+          "y": 165.71875,
+          "width": 193,
+          "height": 257.328125
+        },
+        "image": {
+          "x": 0,
+          "y": 165.71875,
+          "width": 193,
+          "height": 257.328125
+        },
+        "fit": "contain",
+        "titleBox": {
+          "x": 12,
+          "y": 432.046875,
+          "width": 169,
+          "height": 32.625
+        },
+        "price": {
+          "x": 12,
+          "y": 467.671875,
+          "width": 169,
+          "height": 37.109375
+        },
+        "availability": {
+          "x": 12,
+          "y": 531.78125,
+          "width": 169,
+          "height": 16.640625
+        }
+      },
+      {
+        "title": "PREMIUM WHITE POLO",
+        "frame": {
+          "x": 197,
+          "y": 165.71875,
+          "width": 193,
+          "height": 257.328125
+        },
+        "image": {
+          "x": 197,
+          "y": 165.71875,
+          "width": 193,
+          "height": 257.328125
+        },
+        "fit": "contain",
+        "titleBox": {
+          "x": 209,
+          "y": 432.046875,
+          "width": 169,
+          "height": 32.625
+        },
+        "price": {
+          "x": 209,
+          "y": 467.671875,
+          "width": 169,
+          "height": 37.109375
+        },
+        "availability": {
+          "x": 209,
+          "y": 531.78125,
+          "width": 169,
+          "height": 16.640625
+        }
+      },
+      {
+        "title": "Sky Bump Cap",
+        "frame": {
+          "x": 0,
+          "y": 570.421875,
+          "width": 193,
+          "height": 257.328125
+        },
+        "image": {
+          "x": 0,
+          "y": 570.421875,
+          "width": 193,
+          "height": 257.328125
+        },
+        "fit": "contain",
+        "titleBox": {
+          "x": 12,
+          "y": 836.75,
+          "width": 169,
+          "height": 32.625
+        },
+        "price": {
+          "x": 12,
+          "y": 872.375,
+          "width": 169,
+          "height": 37.109375
+        },
+        "availability": {
+          "x": 12,
+          "y": 936.484375,
+          "width": 169,
+          "height": 16.640625
+        }
+      },
+      {
+        "title": "USA Eagle Cap",
+        "frame": {
+          "x": 197,
+          "y": 570.421875,
+          "width": 193,
+          "height": 257.328125
+        },
+        "image": {
+          "x": 197,
+          "y": 570.421875,
+          "width": 193,
+          "height": 257.328125
+        },
+        "fit": "contain",
+        "titleBox": {
+          "x": 209,
+          "y": 836.75,
+          "width": 169,
+          "height": 32.625
+        },
+        "price": {
+          "x": 209,
+          "y": 872.375,
+          "width": 169,
+          "height": 37.109375
+        },
+        "availability": {
+          "x": 209,
+          "y": 936.484375,
+          "width": 169,
+          "height": 16.640625
+        }
+      },
+      {
+        "title": "No Fun Baseball Cap",
+        "frame": {
+          "x": 0,
+          "y": 975.125,
+          "width": 193,
+          "height": 257.328125
+        },
+        "image": {
+          "x": 0,
+          "y": 975.125,
+          "width": 193,
+          "height": 257.328125
+        },
+        "fit": "contain",
+        "titleBox": {
+          "x": 12,
+          "y": 1241.453125,
+          "width": 169,
+          "height": 32.625
+        },
+        "price": {
+          "x": 12,
+          "y": 1277.078125,
+          "width": 169,
+          "height": 37.109375
+        },
+        "availability": {
+          "x": 12,
+          "y": 1341.1875,
+          "width": 169,
+          "height": 16.640625
+        }
+      }
+    ]
+  }
+]

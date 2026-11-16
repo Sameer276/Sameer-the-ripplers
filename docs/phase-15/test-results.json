@@ -1,0 +1,48 @@
+{
+  "backend": {
+    "existingSuitePassed": 166,
+    "newRecommendationTestPassed": 1,
+    "total": 167,
+    "failed": 0
+  },
+  "browser": {
+    "catalogAndProductPassed": 62,
+    "shoppingPassed": 6,
+    "engagementPassed": 4,
+    "total": 72,
+    "failed": 0,
+    "skipped": 4,
+    "skipReason": "Large-catalog-only infinite-scroll tests are outside this UI change; normal infinite-scroll regressions passed."
+  },
+  "builds": {
+    "storefront": "passed",
+    "admin": "passed"
+  },
+  "productionDeployed": false,
+  "checkoutEnabled": false,
+  "performance": {
+    "mobileTrials": [
+      97,
+      96,
+      96
+    ],
+    "mobileMedian": {
+      "performance": 96,
+      "lcpMs": 2606.737,
+      "tbtMs": 94.5,
+      "cls": 0
+    },
+    "desktop": {
+      "mode": "desktop",
+      "performance": 100,
+      "accessibility": 100,
+      "lcpMs": 518.373,
+      "cls": 0,
+      "tbtMs": 0,
+      "ttfbMs": 165
+    },
+    "fieldP75Lcp": "Not measured",
+    "fieldINP": "Not measured",
+    "controlledBeforeAfter": false
+  }
+}

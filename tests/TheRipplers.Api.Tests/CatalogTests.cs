@@ -15,6 +15,26 @@ namespace TheRipplers.Api.Tests;
 public sealed class CatalogTests
 {
     [TestMethod]
+    public async Task Recommendations_return_five_unique_public_products_and_exclude_the_current_product()
+    {
+        await using var fixture = await PostgresFixture.CreateAsync();var seed=await CatalogFixture.SeedAsync(fixture);
+        await using(var db=fixture.OpenDb())
+        {
+            var child=await db.Categories.SingleAsync(c=>c.Slug=="test-child");
+            for(var i=0;i<8;i++)
+            {
+                var product=new Product{Title="TEST recommendation "+i,Slug="test-recommendation-"+i,Status=i<6?PublicationStatus.Active:i==6?PublicationStatus.Draft:PublicationStatus.Archived,
+                    Variants=[new TheRipplers.Api.Modules.Catalog.ProductVariant{Price=1200,TrackInventory=false}]};
+                db.Products.Add(product);db.ProductCategories.Add(new ProductCategory{Product=product,Category=child});
+            }
+            await db.SaveChangesAsync();
+        }
+        using var client=fixture.Factory.HttpsClient();var detail=(await client.GetFromJsonAsync<CatalogProductDto>("/api/v1/catalog/products/test-cotton-study"))!;
+        Assert.HasCount(5,detail.Related);Assert.AreEqual(5,detail.Related.Select(p=>p.Id).Distinct().Count());
+        Assert.IsFalse(detail.Related.Any(p=>p.Id==seed.First.Id||p.Slug=="test-recommendation-6"||p.Slug=="test-recommendation-7"||p.Id==seed.Draft.Id));
+        foreach(var item in detail.Related)Assert.IsTrue((await client.GetAsync("/api/v1/catalog/products/"+item.Slug)).IsSuccessStatusCode);
+    }
+    [TestMethod]
     public async Task Public_catalog_is_paginated_projected_and_excludes_every_unpublished_path()
     {
         await using var fixture = await PostgresFixture.CreateAsync();

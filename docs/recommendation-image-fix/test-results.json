@@ -1,0 +1,15 @@
+{
+  "storefrontProductionBuild": "passed",
+  "initialRawKB": 336.13,
+  "existingBundleBudgetWarningKB": 36.13,
+  "catalogSuitePassed": 66,
+  "shoppingSuitePassed": 6,
+  "focusedLayoutOverlaySuitePassed": 6,
+  "additionalUniqueOverlayCases": 2,
+  "uniqueBrowserCasesPassed": 74,
+  "failed": 0,
+  "skippedLargeCatalogOnly": 4,
+  "backendTests": "Not rerun: no backend/API/database changes for this fix",
+  "lighthouse": "Not rerun for this targeted fix",
+  "newArrivalsUnchanged": true
+}

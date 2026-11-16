@@ -1,11 +1,11 @@
-import { ChangeDetectionStrategy, Component, DestroyRef, RESPONSE_INIT, inject, signal } from '@angular/core';
+import { ChangeDetectionStrategy, Component, DestroyRef, RESPONSE_INIT, inject, signal, computed } from '@angular/core';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { catchError, map, of, startWith, Subject, switchMap, combineLatest, tap } from 'rxjs';
 import { CatalogApi, failure } from './catalog.api';
 import { CatalogSeo } from './catalog.seo';
 import { imageSources, loaded, loading } from './catalog.models';
-import type { CatalogProduct, LoadState } from './catalog.models';
+import type { CatalogCard, CatalogImage, CatalogProduct, LoadState } from './catalog.models';
 import { ImageFrame } from '../ui/image-frame';
 import { Skeleton } from '../ui/skeleton';
 import { EmptyState } from '../ui/empty-state';
@@ -20,6 +20,9 @@ import { Icon } from '../ui/icon';
 export class ProductDetail {
   readonly state = signal<LoadState<CatalogProduct>>(loading()); readonly activeImage = signal(0); readonly zoom = signal(false); readonly sources = imageSources;
   readonly zoomScale = signal(1);
+  readonly fit=computed(()=>this.state().data?.attributes?.find(a=>a.name.trim().toLowerCase()==='fit')?.value||'');
+  readonly care=computed(()=>this.state().data?.attributes?.filter(a=>/^(fabric|material|care instructions|care)$/i.test(a.name.trim()))||[]);
+  readonly composition=computed(()=>this.state().data?.attributes?.filter(a=>!/^(fabric|material|care instructions|care)$/i.test(a.name.trim()))||[]);
   private readonly api = inject(CatalogApi); private readonly route = inject(ActivatedRoute); private readonly seo = inject(CatalogSeo); private readonly destroy = inject(DestroyRef);
   private readonly response = inject(RESPONSE_INIT, { optional: true }); private readonly retry$ = new Subject<void>();
   constructor() {
@@ -30,6 +33,17 @@ export class ProductDetail {
       }), takeUntilDestroyed(this.destroy)).subscribe(state => this.state.set(state));
   }
   selectMedia(id: string | null): void { if (!id) {this.activeImage.set(0);return;} const index = this.state().data?.media.findIndex(image => image.id === id) ?? -1; if (index >= 0) this.activeImage.set(index); }
+  gallerySizes(image:CatalogImage):string {
+    const scale=image.width>0&&image.height>0?Math.max(1,(image.width/image.height)/(3/4)):1;
+    return `(max-width:760px) ${(100*scale).toFixed(4)}vw, (max-width:1600px) ${(58*scale).toFixed(4)}vw, ${(910*scale).toFixed(2)}px`;
+  }
+  recommendationSizes(card:CatalogCard):string {
+    // A square image covering a portrait frame paints wider than the frame.
+    // Let srcset select enough real source pixels for that centered crop.
+    const image=card.image,scale=image&&image.width>0&&image.height>0?Math.max(1,(image.width/image.height)/(3/4)):1;
+    const size=(vw:number)=>(vw*scale).toFixed(4)+'vw';
+    return `(min-width:1440px) ${size(20)}, (min-width:1024px) ${size(25)}, (min-width:768px) ${size(100/3)}, ${size(50)}`;
+  }
   private pointer:{x:number;y:number;id:number}|null=null;private suppressZoom=false;
   pointerStart(event:PointerEvent):void{if(event.pointerType==='touch'&&event.isPrimary)this.pointer={x:event.clientX,y:event.clientY,id:event.pointerId};}
   pointerEnd(event:PointerEvent):void{const start=this.pointer;this.pointer=null;if(!start||start.id!==event.pointerId)return;const x=event.clientX-start.x,y=event.clientY-start.y;if(Math.abs(x)>50&&Math.abs(x)>Math.abs(y)*1.3&&(this.state().data?.media.length||0)>1){this.moveImage(x<0?1:-1);this.suppressZoom=true;setTimeout(()=>this.suppressZoom=false,250);}}

@@ -1,0 +1,202 @@
+{
+  "width": 768,
+  "cards": [
+    {
+      "title": "Vogue Baseball Cap",
+      "frame": {
+        "x": 0,
+        "y": 132.96875,
+        "width": 252.65625,
+        "height": 336.875
+      },
+      "image": {
+        "x": 0,
+        "y": 132.96875,
+        "width": 252.65625,
+        "height": 336.875
+      },
+      "fit": "cover",
+      "position": "50% 50%",
+      "natural": {
+        "width": 341,
+        "height": 341
+      },
+      "titleBox": {
+        "x": 12,
+        "y": 479.859375,
+        "width": 228.65625,
+        "height": 17.265625
+      },
+      "price": {
+        "x": 12,
+        "y": 500.125,
+        "width": 228.65625,
+        "height": 19.96875
+      },
+      "availability": {
+        "x": 12,
+        "y": 552.125,
+        "width": 228.65625,
+        "height": 16.640625
+      }
+    },
+    {
+      "title": "PREMIUM WHITE POLO",
+      "frame": {
+        "x": 257.65625,
+        "y": 132.96875,
+        "width": 252.671875,
+        "height": 336.890625
+      },
+      "image": {
+        "x": 257.65625,
+        "y": 132.96875,
+        "width": 252.671875,
+        "height": 336.890625
+      },
+      "fit": "cover",
+      "position": "50% 50%",
+      "natural": {
+        "width": 295,
+        "height": 341
+      },
+      "titleBox": {
+        "x": 269.65625,
+        "y": 479.859375,
+        "width": 228.671875,
+        "height": 17.265625
+      },
+      "price": {
+        "x": 269.65625,
+        "y": 500.125,
+        "width": 228.671875,
+        "height": 19.96875
+      },
+      "availability": {
+        "x": 269.65625,
+        "y": 552.125,
+        "width": 228.671875,
+        "height": 16.640625
+      }
+    },
+    {
+      "title": "Sky Bump Cap",
+      "frame": {
+        "x": 515.328125,
+        "y": 132.96875,
+        "width": 252.671875,
+        "height": 336.890625
+      },
+      "image": {
+        "x": 515.328125,
+        "y": 132.96875,
+        "width": 252.671875,
+        "height": 336.890625
+      },
+      "fit": "cover",
+      "position": "50% 50%",
+      "natural": {
+        "width": 341,
+        "height": 341
+      },
+      "titleBox": {
+        "x": 527.328125,
+        "y": 479.859375,
+        "width": 228.671875,
+        "height": 17.265625
+      },
+      "price": {
+        "x": 527.328125,
+        "y": 500.125,
+        "width": 228.671875,
+        "height": 19.96875
+      },
+      "availability": {
+        "x": 527.328125,
+        "y": 552.125,
+        "width": 228.671875,
+        "height": 16.640625
+      }
+    },
+    {
+      "title": "USA Eagle Cap",
+      "frame": {
+        "x": 0,
+        "y": 592.765625,
+        "width": 252.65625,
+        "height": 336.875
+      },
+      "image": {
+        "x": 0,
+        "y": 592.765625,
+        "width": 252.65625,
+        "height": 336.875
+      },
+      "fit": "cover",
+      "position": "50% 50%",
+      "natural": {
+        "width": 341,
+        "height": 341
+      },
+      "titleBox": {
+        "x": 12,
+        "y": 939.65625,
+        "width": 228.65625,
+        "height": 17.265625
+      },
+      "price": {
+        "x": 12,
+        "y": 959.921875,
+        "width": 228.65625,
+        "height": 19.96875
+      },
+      "availability": {
+        "x": 12,
+        "y": 1011.921875,
+        "width": 228.65625,
+        "height": 16.640625
+      }
+    },
+    {
+      "title": "No Fun Baseball Cap",
+      "frame": {
+        "x": 257.65625,
+        "y": 592.765625,
+        "width": 252.671875,
+        "height": 336.890625
+      },
+      "image": {
+        "x": 257.65625,
+        "y": 592.765625,
+        "width": 252.671875,
+        "height": 336.890625
+      },
+      "fit": "cover",
+      "position": "50% 50%",
+      "natural": {
+        "width": 341,
+        "height": 341
+      },
+      "titleBox": {
+        "x": 269.65625,
+        "y": 939.65625,
+        "width": 228.671875,
+        "height": 17.265625
+      },
+      "price": {
+        "x": 269.65625,
+        "y": 959.921875,
+        "width": 228.671875,
+        "height": 19.96875
+      },
+      "availability": {
+        "x": 269.65625,
+        "y": 1011.921875,
+        "width": 228.671875,
+        "height": 16.640625
+      }
+    }
+  ],
+  "overflow": false,
+  "errors": []
+}
