@@ -1,0 +1,1266 @@
+{
+  "verifiedAt": "2026-11-16T19:30:36.498Z",
+  "pageErrors": [],
+  "results": [
+    {
+      "viewport": 1760,
+      "section": {
+        "x": 16,
+        "y": 125,
+        "width": 1728,
+        "height": 1018.71875
+      },
+      "grid": {
+        "x": 16,
+        "y": 306.609375,
+        "width": 1728,
+        "height": 691.453125
+      },
+      "gap": "20px",
+      "columns": "417px 417px 417px 417px",
+      "cards": [
+        {
+          "card": {
+            "x": 16,
+            "y": 306.609375,
+            "width": 417,
+            "height": 691.453125
+          },
+          "image": {
+            "x": 16,
+            "y": 306.609375,
+            "width": 417,
+            "height": 556
+          },
+          "title": {
+            "x": 16,
+            "y": 874.609375,
+            "width": 417,
+            "height": 40.796875
+          },
+          "price": {
+            "x": 16,
+            "y": 922.59375,
+            "width": 417,
+            "height": 21.96875
+          },
+          "src": "https://localhost:7080/api/v1/catalog/assets/public/catalog/store/54c3b93d8e9948248085da71f7f71267/7ed31a9874e44a4fb3166aaea3080eda/640.webp",
+          "naturalWidth": 417,
+          "loading": "lazy",
+          "sizes": "(max-width:767px) calc((100vw - 36px)/2), (max-width:1023px) calc((100vw - 52px)/2), (max-width:1199px) calc((100vw - 72px)/3), calc((100vw - 92px)/4)"
+        },
+        {
+          "card": {
+            "x": 453,
+            "y": 306.609375,
+            "width": 417,
+            "height": 691.453125
+          },
+          "image": {
+            "x": 453,
+            "y": 306.609375,
+            "width": 417,
+            "height": 556
+          },
+          "title": {
+            "x": 453,
+            "y": 874.609375,
+            "width": 417,
+            "height": 40.796875
+          },
+          "price": {
+            "x": 453,
+            "y": 922.59375,
+            "width": 417,
+            "height": 21.96875
+          },
+          "src": "https://localhost:7080/api/v1/catalog/assets/public/catalog/store/85a6b3a336ce4930ba0b9b97ac399c56/f4c8e60f91c7451fb2ac2e850c58f76a/640.webp",
+          "naturalWidth": 417,
+          "loading": "lazy",
+          "sizes": "(max-width:767px) calc((100vw - 36px)/2), (max-width:1023px) calc((100vw - 52px)/2), (max-width:1199px) calc((100vw - 72px)/3), calc((100vw - 92px)/4)"
+        },
+        {
+          "card": {
+            "x": 890,
+            "y": 306.609375,
+            "width": 417,
+            "height": 691.453125
+          },
+          "image": {
+            "x": 890,
+            "y": 306.609375,
+            "width": 417,
+            "height": 556
+          },
+          "title": {
+            "x": 890,
+            "y": 874.609375,
+            "width": 417,
+            "height": 40.796875
+          },
+          "price": {
+            "x": 890,
+            "y": 922.59375,
+            "width": 417,
+            "height": 21.96875
+          },
+          "src": "https://localhost:7080/api/v1/catalog/assets/public/catalog/store/5782e5e403664e1da74508fcad75c4ff/117e691631ee42559e9e8e6305060b31/640.webp",
+          "naturalWidth": 417,
+          "loading": "lazy",
+          "sizes": "(max-width:767px) calc((100vw - 36px)/2), (max-width:1023px) calc((100vw - 52px)/2), (max-width:1199px) calc((100vw - 72px)/3), calc((100vw - 92px)/4)"
+        },
+        {
+          "card": {
+            "x": 1327,
+            "y": 306.609375,
+            "width": 417,
+            "height": 691.453125
+          },
+          "image": {
+            "x": 1327,
+            "y": 306.609375,
+            "width": 417,
+            "height": 556
+          },
+          "title": {
+            "x": 1327,
+            "y": 874.609375,
+            "width": 417,
+            "height": 40.796875
+          },
+          "price": {
+            "x": 1327,
+            "y": 922.59375,
+            "width": 417,
+            "height": 21.96875
+          },
+          "src": "https://localhost:7080/api/v1/catalog/assets/public/catalog/store/a798fea7d5774905be2cff51dcdf3b76/e048e1b2f2c14e09a3034a1273ef8cc2/640.webp",
+          "naturalWidth": 417,
+          "loading": "lazy",
+          "sizes": "(max-width:767px) calc((100vw - 36px)/2), (max-width:1023px) calc((100vw - 52px)/2), (max-width:1199px) calc((100vw - 72px)/3), calc((100vw - 92px)/4)"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "viewport": 1200,
+      "section": {
+        "x": 16,
+        "y": 125,
+        "width": 1168,
+        "height": 829.65625
+      },
+      "grid": {
+        "x": 16,
+        "y": 304.21875,
+        "width": 1168,
+        "height": 504.78125
+      },
+      "gap": "20px",
+      "columns": "277px 277px 277px 277px",
+      "cards": [
+        {
+          "card": {
+            "x": 16,
+            "y": 304.21875,
+            "width": 277,
+            "height": 504.78125
+          },
+          "image": {
+            "x": 16,
+            "y": 304.21875,
+            "width": 277,
+            "height": 369.328125
+          },
+          "title": {
+            "x": 16,
+            "y": 685.546875,
+            "width": 277,
+            "height": 40.796875
+          },
+          "price": {
+            "x": 16,
+            "y": 733.53125,
+            "width": 277,
+            "height": 21.96875
+          },
+          "src": "https://localhost:7080/api/v1/catalog/assets/public/catalog/store/54c3b93d8e9948248085da71f7f71267/7ed31a9874e44a4fb3166aaea3080eda/640.webp",
+          "naturalWidth": 417,
+          "loading": "lazy",
+          "sizes": "(max-width:767px) calc((100vw - 36px)/2), (max-width:1023px) calc((100vw - 52px)/2), (max-width:1199px) calc((100vw - 72px)/3), calc((100vw - 92px)/4)"
+        },
+        {
+          "card": {
+            "x": 313,
+            "y": 304.21875,
+            "width": 277,
+            "height": 504.78125
+          },
+          "image": {
+            "x": 313,
+            "y": 304.21875,
+            "width": 277,
+            "height": 369.328125
+          },
+          "title": {
+            "x": 313,
+            "y": 685.546875,
+            "width": 277,
+            "height": 40.796875
+          },
+          "price": {
+            "x": 313,
+            "y": 733.53125,
+            "width": 277,
+            "height": 21.96875
+          },
+          "src": "https://localhost:7080/api/v1/catalog/assets/public/catalog/store/85a6b3a336ce4930ba0b9b97ac399c56/f4c8e60f91c7451fb2ac2e850c58f76a/640.webp",
+          "naturalWidth": 417,
+          "loading": "lazy",
+          "sizes": "(max-width:767px) calc((100vw - 36px)/2), (max-width:1023px) calc((100vw - 52px)/2), (max-width:1199px) calc((100vw - 72px)/3), calc((100vw - 92px)/4)"
+        },
+        {
+          "card": {
+            "x": 610,
+            "y": 304.21875,
+            "width": 277,
+            "height": 504.78125
+          },
+          "image": {
+            "x": 610,
+            "y": 304.21875,
+            "width": 277,
+            "height": 369.328125
+          },
+          "title": {
+            "x": 610,
+            "y": 685.546875,
+            "width": 277,
+            "height": 40.796875
+          },
+          "price": {
+            "x": 610,
+            "y": 733.53125,
+            "width": 277,
+            "height": 21.96875
+          },
+          "src": "https://localhost:7080/api/v1/catalog/assets/public/catalog/store/5782e5e403664e1da74508fcad75c4ff/117e691631ee42559e9e8e6305060b31/640.webp",
+          "naturalWidth": 417,
+          "loading": "lazy",
+          "sizes": "(max-width:767px) calc((100vw - 36px)/2), (max-width:1023px) calc((100vw - 52px)/2), (max-width:1199px) calc((100vw - 72px)/3), calc((100vw - 92px)/4)"
+        },
+        {
+          "card": {
+            "x": 907,
+            "y": 304.21875,
+            "width": 277,
+            "height": 504.78125
+          },
+          "image": {
+            "x": 907,
+            "y": 304.21875,
+            "width": 277,
+            "height": 369.328125
+          },
+          "title": {
+            "x": 907,
+            "y": 685.546875,
+            "width": 277,
+            "height": 40.796875
+          },
+          "price": {
+            "x": 907,
+            "y": 733.53125,
+            "width": 277,
+            "height": 21.96875
+          },
+          "src": "https://localhost:7080/api/v1/catalog/assets/public/catalog/store/a798fea7d5774905be2cff51dcdf3b76/e048e1b2f2c14e09a3034a1273ef8cc2/640.webp",
+          "naturalWidth": 417,
+          "loading": "lazy",
+          "sizes": "(max-width:767px) calc((100vw - 36px)/2), (max-width:1023px) calc((100vw - 52px)/2), (max-width:1199px) calc((100vw - 72px)/3), calc((100vw - 92px)/4)"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "viewport": 1199,
+      "section": {
+        "x": 16,
+        "y": 125.4375,
+        "width": 1167,
+        "height": 1593.90625
+      },
+      "grid": {
+        "x": 16,
+        "y": 304.609375,
+        "width": 1167,
+        "height": 1269.078125
+      },
+      "gap": "20px",
+      "columns": "375.656px 375.672px 375.656px",
+      "cards": [
+        {
+          "card": {
+            "x": 16,
+            "y": 304.609375,
+            "width": 375.65625,
+            "height": 636.34375
+          },
+          "image": {
+            "x": 16,
+            "y": 304.609375,
+            "width": 375.65625,
+            "height": 500.875
+          },
+          "title": {
+            "x": 16,
+            "y": 817.484375,
+            "width": 375.65625,
+            "height": 40.796875
+          },
+          "price": {
+            "x": 16,
+            "y": 865.46875,
+            "width": 375.65625,
+            "height": 21.96875
+          },
+          "src": "https://localhost:7080/api/v1/catalog/assets/public/catalog/store/54c3b93d8e9948248085da71f7f71267/7ed31a9874e44a4fb3166aaea3080eda/640.webp",
+          "naturalWidth": 375,
+          "loading": "lazy",
+          "sizes": "(max-width:767px) calc((100vw - 36px)/2), (max-width:1023px) calc((100vw - 52px)/2), (max-width:1199px) calc((100vw - 72px)/3), calc((100vw - 92px)/4)"
+        },
+        {
+          "card": {
+            "x": 411.65625,
+            "y": 304.609375,
+            "width": 375.671875,
+            "height": 636.34375
+          },
+          "image": {
+            "x": 411.65625,
+            "y": 304.609375,
+            "width": 375.671875,
+            "height": 500.890625
+          },
+          "title": {
+            "x": 411.65625,
+            "y": 817.5,
+            "width": 375.671875,
+            "height": 40.796875
+          },
+          "price": {
+            "x": 411.65625,
+            "y": 865.484375,
+            "width": 375.671875,
+            "height": 21.96875
+          },
+          "src": "https://localhost:7080/api/v1/catalog/assets/public/catalog/store/85a6b3a336ce4930ba0b9b97ac399c56/f4c8e60f91c7451fb2ac2e850c58f76a/640.webp",
+          "naturalWidth": 375,
+          "loading": "lazy",
+          "sizes": "(max-width:767px) calc((100vw - 36px)/2), (max-width:1023px) calc((100vw - 52px)/2), (max-width:1199px) calc((100vw - 72px)/3), calc((100vw - 92px)/4)"
+        },
+        {
+          "card": {
+            "x": 807.328125,
+            "y": 304.609375,
+            "width": 375.65625,
+            "height": 636.34375
+          },
+          "image": {
+            "x": 807.328125,
+            "y": 304.609375,
+            "width": 375.65625,
+            "height": 500.875
+          },
+          "title": {
+            "x": 807.328125,
+            "y": 817.484375,
+            "width": 375.65625,
+            "height": 40.796875
+          },
+          "price": {
+            "x": 807.328125,
+            "y": 865.46875,
+            "width": 375.65625,
+            "height": 21.96875
+          },
+          "src": "https://localhost:7080/api/v1/catalog/assets/public/catalog/store/5782e5e403664e1da74508fcad75c4ff/117e691631ee42559e9e8e6305060b31/640.webp",
+          "naturalWidth": 375,
+          "loading": "lazy",
+          "sizes": "(max-width:767px) calc((100vw - 36px)/2), (max-width:1023px) calc((100vw - 52px)/2), (max-width:1199px) calc((100vw - 72px)/3), calc((100vw - 92px)/4)"
+        },
+        {
+          "card": {
+            "x": 16,
+            "y": 960.953125,
+            "width": 375.65625,
+            "height": 612.734375
+          },
+          "image": {
+            "x": 16,
+            "y": 960.953125,
+            "width": 375.65625,
+            "height": 500.875
+          },
+          "title": {
+            "x": 16,
+            "y": 1473.828125,
+            "width": 375.65625,
+            "height": 40.796875
+          },
+          "price": {
+            "x": 16,
+            "y": 1521.8125,
+            "width": 375.65625,
+            "height": 21.96875
+          },
+          "src": "https://localhost:7080/api/v1/catalog/assets/public/catalog/store/a798fea7d5774905be2cff51dcdf3b76/e048e1b2f2c14e09a3034a1273ef8cc2/640.webp",
+          "naturalWidth": 375,
+          "loading": "lazy",
+          "sizes": "(max-width:767px) calc((100vw - 36px)/2), (max-width:1023px) calc((100vw - 52px)/2), (max-width:1199px) calc((100vw - 72px)/3), calc((100vw - 92px)/4)"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "viewport": 1024,
+      "section": {
+        "x": 16,
+        "y": 125,
+        "width": 992,
+        "height": 1433.109375
+      },
+      "grid": {
+        "x": 16,
+        "y": 298.921875,
+        "width": 992,
+        "height": 1113.53125
+      },
+      "gap": "20px",
+      "columns": "317.328px 317.328px 317.344px",
+      "cards": [
+        {
+          "card": {
+            "x": 16,
+            "y": 298.921875,
+            "width": 317.328125,
+            "height": 558.578125
+          },
+          "image": {
+            "x": 16,
+            "y": 298.921875,
+            "width": 317.328125,
+            "height": 423.09375
+          },
+          "title": {
+            "x": 16,
+            "y": 734.015625,
+            "width": 317.328125,
+            "height": 40.796875
+          },
+          "price": {
+            "x": 16,
+            "y": 782,
+            "width": 317.328125,
+            "height": 21.96875
+          },
+          "src": "https://localhost:7080/api/v1/catalog/assets/public/catalog/store/54c3b93d8e9948248085da71f7f71267/7ed31a9874e44a4fb3166aaea3080eda/640.webp",
+          "naturalWidth": 375,
+          "loading": "lazy",
+          "sizes": "(max-width:767px) calc((100vw - 36px)/2), (max-width:1023px) calc((100vw - 52px)/2), (max-width:1199px) calc((100vw - 72px)/3), calc((100vw - 92px)/4)"
+        },
+        {
+          "card": {
+            "x": 353.328125,
+            "y": 298.921875,
+            "width": 317.328125,
+            "height": 558.578125
+          },
+          "image": {
+            "x": 353.328125,
+            "y": 298.921875,
+            "width": 317.328125,
+            "height": 423.09375
+          },
+          "title": {
+            "x": 353.328125,
+            "y": 734.015625,
+            "width": 317.328125,
+            "height": 40.796875
+          },
+          "price": {
+            "x": 353.328125,
+            "y": 782,
+            "width": 317.328125,
+            "height": 21.96875
+          },
+          "src": "https://localhost:7080/api/v1/catalog/assets/public/catalog/store/85a6b3a336ce4930ba0b9b97ac399c56/f4c8e60f91c7451fb2ac2e850c58f76a/640.webp",
+          "naturalWidth": 375,
+          "loading": "lazy",
+          "sizes": "(max-width:767px) calc((100vw - 36px)/2), (max-width:1023px) calc((100vw - 52px)/2), (max-width:1199px) calc((100vw - 72px)/3), calc((100vw - 92px)/4)"
+        },
+        {
+          "card": {
+            "x": 690.65625,
+            "y": 298.921875,
+            "width": 317.34375,
+            "height": 558.578125
+          },
+          "image": {
+            "x": 690.65625,
+            "y": 298.921875,
+            "width": 317.34375,
+            "height": 423.125
+          },
+          "title": {
+            "x": 690.65625,
+            "y": 734.046875,
+            "width": 317.34375,
+            "height": 40.796875
+          },
+          "price": {
+            "x": 690.65625,
+            "y": 782.03125,
+            "width": 317.34375,
+            "height": 21.96875
+          },
+          "src": "https://localhost:7080/api/v1/catalog/assets/public/catalog/store/5782e5e403664e1da74508fcad75c4ff/117e691631ee42559e9e8e6305060b31/640.webp",
+          "naturalWidth": 375,
+          "loading": "lazy",
+          "sizes": "(max-width:767px) calc((100vw - 36px)/2), (max-width:1023px) calc((100vw - 52px)/2), (max-width:1199px) calc((100vw - 72px)/3), calc((100vw - 92px)/4)"
+        },
+        {
+          "card": {
+            "x": 16,
+            "y": 877.5,
+            "width": 317.328125,
+            "height": 534.953125
+          },
+          "image": {
+            "x": 16,
+            "y": 877.5,
+            "width": 317.328125,
+            "height": 423.09375
+          },
+          "title": {
+            "x": 16,
+            "y": 1312.59375,
+            "width": 317.328125,
+            "height": 40.796875
+          },
+          "price": {
+            "x": 16,
+            "y": 1360.578125,
+            "width": 317.328125,
+            "height": 21.96875
+          },
+          "src": "https://localhost:7080/api/v1/catalog/assets/public/catalog/store/a798fea7d5774905be2cff51dcdf3b76/e048e1b2f2c14e09a3034a1273ef8cc2/640.webp",
+          "naturalWidth": 375,
+          "loading": "lazy",
+          "sizes": "(max-width:767px) calc((100vw - 36px)/2), (max-width:1023px) calc((100vw - 52px)/2), (max-width:1199px) calc((100vw - 72px)/3), calc((100vw - 92px)/4)"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "viewport": 820,
+      "section": {
+        "x": 16,
+        "y": 121.25,
+        "width": 788,
+        "height": 1632.578125
+      },
+      "grid": {
+        "x": 16,
+        "y": 293.265625,
+        "width": 788,
+        "height": 1314.90625
+      },
+      "gap": "20px",
+      "columns": "384px 384px",
+      "cards": [
+        {
+          "card": {
+            "x": 16,
+            "y": 293.265625,
+            "width": 384,
+            "height": 647.453125
+          },
+          "image": {
+            "x": 16,
+            "y": 293.265625,
+            "width": 384,
+            "height": 512
+          },
+          "title": {
+            "x": 16,
+            "y": 817.265625,
+            "width": 384,
+            "height": 40.796875
+          },
+          "price": {
+            "x": 16,
+            "y": 865.25,
+            "width": 384,
+            "height": 21.96875
+          },
+          "src": "https://localhost:7080/api/v1/catalog/assets/public/catalog/store/54c3b93d8e9948248085da71f7f71267/7ed31a9874e44a4fb3166aaea3080eda/640.webp",
+          "naturalWidth": 384,
+          "loading": "lazy",
+          "sizes": "(max-width:767px) calc((100vw - 36px)/2), (max-width:1023px) calc((100vw - 52px)/2), (max-width:1199px) calc((100vw - 72px)/3), calc((100vw - 92px)/4)"
+        },
+        {
+          "card": {
+            "x": 420,
+            "y": 293.265625,
+            "width": 384,
+            "height": 647.453125
+          },
+          "image": {
+            "x": 420,
+            "y": 293.265625,
+            "width": 384,
+            "height": 512
+          },
+          "title": {
+            "x": 420,
+            "y": 817.265625,
+            "width": 384,
+            "height": 40.796875
+          },
+          "price": {
+            "x": 420,
+            "y": 865.25,
+            "width": 384,
+            "height": 21.96875
+          },
+          "src": "https://localhost:7080/api/v1/catalog/assets/public/catalog/store/85a6b3a336ce4930ba0b9b97ac399c56/f4c8e60f91c7451fb2ac2e850c58f76a/640.webp",
+          "naturalWidth": 384,
+          "loading": "lazy",
+          "sizes": "(max-width:767px) calc((100vw - 36px)/2), (max-width:1023px) calc((100vw - 52px)/2), (max-width:1199px) calc((100vw - 72px)/3), calc((100vw - 92px)/4)"
+        },
+        {
+          "card": {
+            "x": 16,
+            "y": 960.71875,
+            "width": 384,
+            "height": 647.453125
+          },
+          "image": {
+            "x": 16,
+            "y": 960.71875,
+            "width": 384,
+            "height": 512
+          },
+          "title": {
+            "x": 16,
+            "y": 1484.71875,
+            "width": 384,
+            "height": 40.796875
+          },
+          "price": {
+            "x": 16,
+            "y": 1532.703125,
+            "width": 384,
+            "height": 21.96875
+          },
+          "src": "https://localhost:7080/api/v1/catalog/assets/public/catalog/store/5782e5e403664e1da74508fcad75c4ff/117e691631ee42559e9e8e6305060b31/640.webp",
+          "naturalWidth": 384,
+          "loading": "lazy",
+          "sizes": "(max-width:767px) calc((100vw - 36px)/2), (max-width:1023px) calc((100vw - 52px)/2), (max-width:1199px) calc((100vw - 72px)/3), calc((100vw - 92px)/4)"
+        },
+        {
+          "card": {
+            "x": 420,
+            "y": 960.71875,
+            "width": 384,
+            "height": 647.453125
+          },
+          "image": {
+            "x": 420,
+            "y": 960.71875,
+            "width": 384,
+            "height": 512
+          },
+          "title": {
+            "x": 420,
+            "y": 1484.71875,
+            "width": 384,
+            "height": 40.796875
+          },
+          "price": {
+            "x": 420,
+            "y": 1532.703125,
+            "width": 384,
+            "height": 21.96875
+          },
+          "src": "https://localhost:7080/api/v1/catalog/assets/public/catalog/store/a798fea7d5774905be2cff51dcdf3b76/e048e1b2f2c14e09a3034a1273ef8cc2/640.webp",
+          "naturalWidth": 384,
+          "loading": "lazy",
+          "sizes": "(max-width:767px) calc((100vw - 36px)/2), (max-width:1023px) calc((100vw - 52px)/2), (max-width:1199px) calc((100vw - 72px)/3), calc((100vw - 92px)/4)"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "viewport": 768,
+      "section": {
+        "x": 16,
+        "y": 121,
+        "width": 736,
+        "height": 1563.234375
+      },
+      "grid": {
+        "x": 16,
+        "y": 293.015625,
+        "width": 736,
+        "height": 1245.5625
+      },
+      "gap": "20px",
+      "columns": "358px 358px",
+      "cards": [
+        {
+          "card": {
+            "x": 16,
+            "y": 293.015625,
+            "width": 358,
+            "height": 612.78125
+          },
+          "image": {
+            "x": 16,
+            "y": 293.015625,
+            "width": 358,
+            "height": 477.328125
+          },
+          "title": {
+            "x": 16,
+            "y": 782.34375,
+            "width": 358,
+            "height": 40.796875
+          },
+          "price": {
+            "x": 16,
+            "y": 830.328125,
+            "width": 358,
+            "height": 21.96875
+          },
+          "src": "https://localhost:7080/api/v1/catalog/assets/public/catalog/store/54c3b93d8e9948248085da71f7f71267/7ed31a9874e44a4fb3166aaea3080eda/640.webp",
+          "naturalWidth": 384,
+          "loading": "lazy",
+          "sizes": "(max-width:767px) calc((100vw - 36px)/2), (max-width:1023px) calc((100vw - 52px)/2), (max-width:1199px) calc((100vw - 72px)/3), calc((100vw - 92px)/4)"
+        },
+        {
+          "card": {
+            "x": 394,
+            "y": 293.015625,
+            "width": 358,
+            "height": 612.78125
+          },
+          "image": {
+            "x": 394,
+            "y": 293.015625,
+            "width": 358,
+            "height": 477.328125
+          },
+          "title": {
+            "x": 394,
+            "y": 782.34375,
+            "width": 358,
+            "height": 40.796875
+          },
+          "price": {
+            "x": 394,
+            "y": 830.328125,
+            "width": 358,
+            "height": 21.96875
+          },
+          "src": "https://localhost:7080/api/v1/catalog/assets/public/catalog/store/85a6b3a336ce4930ba0b9b97ac399c56/f4c8e60f91c7451fb2ac2e850c58f76a/640.webp",
+          "naturalWidth": 384,
+          "loading": "lazy",
+          "sizes": "(max-width:767px) calc((100vw - 36px)/2), (max-width:1023px) calc((100vw - 52px)/2), (max-width:1199px) calc((100vw - 72px)/3), calc((100vw - 92px)/4)"
+        },
+        {
+          "card": {
+            "x": 16,
+            "y": 925.796875,
+            "width": 358,
+            "height": 612.78125
+          },
+          "image": {
+            "x": 16,
+            "y": 925.796875,
+            "width": 358,
+            "height": 477.328125
+          },
+          "title": {
+            "x": 16,
+            "y": 1415.125,
+            "width": 358,
+            "height": 40.796875
+          },
+          "price": {
+            "x": 16,
+            "y": 1463.109375,
+            "width": 358,
+            "height": 21.96875
+          },
+          "src": "https://localhost:7080/api/v1/catalog/assets/public/catalog/store/5782e5e403664e1da74508fcad75c4ff/117e691631ee42559e9e8e6305060b31/640.webp",
+          "naturalWidth": 384,
+          "loading": "lazy",
+          "sizes": "(max-width:767px) calc((100vw - 36px)/2), (max-width:1023px) calc((100vw - 52px)/2), (max-width:1199px) calc((100vw - 72px)/3), calc((100vw - 92px)/4)"
+        },
+        {
+          "card": {
+            "x": 394,
+            "y": 925.796875,
+            "width": 358,
+            "height": 612.78125
+          },
+          "image": {
+            "x": 394,
+            "y": 925.796875,
+            "width": 358,
+            "height": 477.328125
+          },
+          "title": {
+            "x": 394,
+            "y": 1415.125,
+            "width": 358,
+            "height": 40.796875
+          },
+          "price": {
+            "x": 394,
+            "y": 1463.109375,
+            "width": 358,
+            "height": 21.96875
+          },
+          "src": "https://localhost:7080/api/v1/catalog/assets/public/catalog/store/a798fea7d5774905be2cff51dcdf3b76/e048e1b2f2c14e09a3034a1273ef8cc2/640.webp",
+          "naturalWidth": 384,
+          "loading": "lazy",
+          "sizes": "(max-width:767px) calc((100vw - 36px)/2), (max-width:1023px) calc((100vw - 52px)/2), (max-width:1199px) calc((100vw - 72px)/3), calc((100vw - 92px)/4)"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "viewport": 767,
+      "section": {
+        "x": 12,
+        "y": 121.4375,
+        "width": 743,
+        "height": 1575.234375
+      },
+      "grid": {
+        "x": 12,
+        "y": 293.453125,
+        "width": 743,
+        "height": 1257.5625
+      },
+      "gap": "12px",
+      "columns": "365.5px 365.5px",
+      "cards": [
+        {
+          "card": {
+            "x": 12,
+            "y": 293.453125,
+            "width": 365.5,
+            "height": 622.78125
+          },
+          "image": {
+            "x": 12,
+            "y": 293.453125,
+            "width": 365.5,
+            "height": 487.328125
+          },
+          "title": {
+            "x": 12,
+            "y": 792.78125,
+            "width": 365.5,
+            "height": 40.796875
+          },
+          "price": {
+            "x": 12,
+            "y": 840.765625,
+            "width": 365.5,
+            "height": 21.96875
+          },
+          "src": "https://localhost:7080/api/v1/catalog/assets/public/catalog/store/54c3b93d8e9948248085da71f7f71267/7ed31a9874e44a4fb3166aaea3080eda/640.webp",
+          "naturalWidth": 358,
+          "loading": "lazy",
+          "sizes": "(max-width:767px) calc((100vw - 36px)/2), (max-width:1023px) calc((100vw - 52px)/2), (max-width:1199px) calc((100vw - 72px)/3), calc((100vw - 92px)/4)"
+        },
+        {
+          "card": {
+            "x": 389.5,
+            "y": 293.453125,
+            "width": 365.5,
+            "height": 622.78125
+          },
+          "image": {
+            "x": 389.5,
+            "y": 293.453125,
+            "width": 365.5,
+            "height": 487.328125
+          },
+          "title": {
+            "x": 389.5,
+            "y": 792.78125,
+            "width": 365.5,
+            "height": 40.796875
+          },
+          "price": {
+            "x": 389.5,
+            "y": 840.765625,
+            "width": 365.5,
+            "height": 21.96875
+          },
+          "src": "https://localhost:7080/api/v1/catalog/assets/public/catalog/store/85a6b3a336ce4930ba0b9b97ac399c56/f4c8e60f91c7451fb2ac2e850c58f76a/640.webp",
+          "naturalWidth": 358,
+          "loading": "lazy",
+          "sizes": "(max-width:767px) calc((100vw - 36px)/2), (max-width:1023px) calc((100vw - 52px)/2), (max-width:1199px) calc((100vw - 72px)/3), calc((100vw - 92px)/4)"
+        },
+        {
+          "card": {
+            "x": 12,
+            "y": 928.234375,
+            "width": 365.5,
+            "height": 622.78125
+          },
+          "image": {
+            "x": 12,
+            "y": 928.234375,
+            "width": 365.5,
+            "height": 487.328125
+          },
+          "title": {
+            "x": 12,
+            "y": 1427.5625,
+            "width": 365.5,
+            "height": 40.796875
+          },
+          "price": {
+            "x": 12,
+            "y": 1475.546875,
+            "width": 365.5,
+            "height": 21.96875
+          },
+          "src": "https://localhost:7080/api/v1/catalog/assets/public/catalog/store/5782e5e403664e1da74508fcad75c4ff/117e691631ee42559e9e8e6305060b31/640.webp",
+          "naturalWidth": 358,
+          "loading": "lazy",
+          "sizes": "(max-width:767px) calc((100vw - 36px)/2), (max-width:1023px) calc((100vw - 52px)/2), (max-width:1199px) calc((100vw - 72px)/3), calc((100vw - 92px)/4)"
+        },
+        {
+          "card": {
+            "x": 389.5,
+            "y": 928.234375,
+            "width": 365.5,
+            "height": 622.78125
+          },
+          "image": {
+            "x": 389.5,
+            "y": 928.234375,
+            "width": 365.5,
+            "height": 487.328125
+          },
+          "title": {
+            "x": 389.5,
+            "y": 1427.5625,
+            "width": 365.5,
+            "height": 40.796875
+          },
+          "price": {
+            "x": 389.5,
+            "y": 1475.546875,
+            "width": 365.5,
+            "height": 21.96875
+          },
+          "src": "https://localhost:7080/api/v1/catalog/assets/public/catalog/store/a798fea7d5774905be2cff51dcdf3b76/e048e1b2f2c14e09a3034a1273ef8cc2/640.webp",
+          "naturalWidth": 358,
+          "loading": "lazy",
+          "sizes": "(max-width:767px) calc((100vw - 36px)/2), (max-width:1023px) calc((100vw - 52px)/2), (max-width:1199px) calc((100vw - 72px)/3), calc((100vw - 92px)/4)"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "viewport": 390,
+      "section": {
+        "x": 12,
+        "y": 65.375,
+        "width": 366,
+        "height": 1037.828125
+      },
+      "grid": {
+        "x": 12,
+        "y": 201.859375,
+        "width": 366,
+        "height": 779.6875
+      },
+      "gap": "12px",
+      "columns": "177px 177px",
+      "cards": [
+        {
+          "card": {
+            "x": 12,
+            "y": 201.859375,
+            "width": 177,
+            "height": 383.84375
+          },
+          "image": {
+            "x": 12,
+            "y": 201.859375,
+            "width": 177,
+            "height": 236
+          },
+          "title": {
+            "x": 12,
+            "y": 449.859375,
+            "width": 177,
+            "height": 36
+          },
+          "price": {
+            "x": 12,
+            "y": 493.046875,
+            "width": 177,
+            "height": 40.4375
+          },
+          "src": "https://localhost:7080/api/v1/catalog/assets/public/catalog/store/54c3b93d8e9948248085da71f7f71267/7ed31a9874e44a4fb3166aaea3080eda/640.webp",
+          "naturalWidth": 177,
+          "loading": "lazy",
+          "sizes": "(max-width:767px) calc((100vw - 36px)/2), (max-width:1023px) calc((100vw - 52px)/2), (max-width:1199px) calc((100vw - 72px)/3), calc((100vw - 92px)/4)"
+        },
+        {
+          "card": {
+            "x": 201,
+            "y": 201.859375,
+            "width": 177,
+            "height": 383.84375
+          },
+          "image": {
+            "x": 201,
+            "y": 201.859375,
+            "width": 177,
+            "height": 236
+          },
+          "title": {
+            "x": 201,
+            "y": 449.859375,
+            "width": 177,
+            "height": 36
+          },
+          "price": {
+            "x": 201,
+            "y": 493.046875,
+            "width": 177,
+            "height": 40.4375
+          },
+          "src": "https://localhost:7080/api/v1/catalog/assets/public/catalog/store/85a6b3a336ce4930ba0b9b97ac399c56/f4c8e60f91c7451fb2ac2e850c58f76a/640.webp",
+          "naturalWidth": 177,
+          "loading": "lazy",
+          "sizes": "(max-width:767px) calc((100vw - 36px)/2), (max-width:1023px) calc((100vw - 52px)/2), (max-width:1199px) calc((100vw - 72px)/3), calc((100vw - 92px)/4)"
+        },
+        {
+          "card": {
+            "x": 12,
+            "y": 597.703125,
+            "width": 177,
+            "height": 383.84375
+          },
+          "image": {
+            "x": 12,
+            "y": 597.703125,
+            "width": 177,
+            "height": 236
+          },
+          "title": {
+            "x": 12,
+            "y": 845.703125,
+            "width": 177,
+            "height": 36
+          },
+          "price": {
+            "x": 12,
+            "y": 888.890625,
+            "width": 177,
+            "height": 40.4375
+          },
+          "src": "https://localhost:7080/api/v1/catalog/assets/public/catalog/store/5782e5e403664e1da74508fcad75c4ff/117e691631ee42559e9e8e6305060b31/640.webp",
+          "naturalWidth": 177,
+          "loading": "lazy",
+          "sizes": "(max-width:767px) calc((100vw - 36px)/2), (max-width:1023px) calc((100vw - 52px)/2), (max-width:1199px) calc((100vw - 72px)/3), calc((100vw - 92px)/4)"
+        },
+        {
+          "card": {
+            "x": 201,
+            "y": 597.703125,
+            "width": 177,
+            "height": 383.84375
+          },
+          "image": {
+            "x": 201,
+            "y": 597.703125,
+            "width": 177,
+            "height": 236
+          },
+          "title": {
+            "x": 201,
+            "y": 845.703125,
+            "width": 177,
+            "height": 36
+          },
+          "price": {
+            "x": 201,
+            "y": 888.890625,
+            "width": 177,
+            "height": 40.4375
+          },
+          "src": "https://localhost:7080/api/v1/catalog/assets/public/catalog/store/a798fea7d5774905be2cff51dcdf3b76/e048e1b2f2c14e09a3034a1273ef8cc2/640.webp",
+          "naturalWidth": 177,
+          "loading": "lazy",
+          "sizes": "(max-width:767px) calc((100vw - 36px)/2), (max-width:1023px) calc((100vw - 52px)/2), (max-width:1199px) calc((100vw - 72px)/3), calc((100vw - 92px)/4)"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "viewport": 320,
+      "section": {
+        "x": 12,
+        "y": 65,
+        "width": 296,
+        "height": 944.484375
+      },
+      "grid": {
+        "x": 12,
+        "y": 201.484375,
+        "width": 296,
+        "height": 686.34375
+      },
+      "gap": "12px",
+      "columns": "142px 142px",
+      "cards": [
+        {
+          "card": {
+            "x": 12,
+            "y": 201.484375,
+            "width": 142,
+            "height": 337.171875
+          },
+          "image": {
+            "x": 12,
+            "y": 201.484375,
+            "width": 142,
+            "height": 189.328125
+          },
+          "title": {
+            "x": 12,
+            "y": 402.8125,
+            "width": 142,
+            "height": 36
+          },
+          "price": {
+            "x": 12,
+            "y": 446,
+            "width": 142,
+            "height": 40.4375
+          },
+          "src": "https://localhost:7080/api/v1/catalog/assets/public/catalog/store/54c3b93d8e9948248085da71f7f71267/7ed31a9874e44a4fb3166aaea3080eda/640.webp",
+          "naturalWidth": 142,
+          "loading": "lazy",
+          "sizes": "(max-width:767px) calc((100vw - 36px)/2), (max-width:1023px) calc((100vw - 52px)/2), (max-width:1199px) calc((100vw - 72px)/3), calc((100vw - 92px)/4)"
+        },
+        {
+          "card": {
+            "x": 166,
+            "y": 201.484375,
+            "width": 142,
+            "height": 337.171875
+          },
+          "image": {
+            "x": 166,
+            "y": 201.484375,
+            "width": 142,
+            "height": 189.328125
+          },
+          "title": {
+            "x": 166,
+            "y": 402.8125,
+            "width": 142,
+            "height": 36
+          },
+          "price": {
+            "x": 166,
+            "y": 446,
+            "width": 142,
+            "height": 40.4375
+          },
+          "src": "https://localhost:7080/api/v1/catalog/assets/public/catalog/store/85a6b3a336ce4930ba0b9b97ac399c56/f4c8e60f91c7451fb2ac2e850c58f76a/640.webp",
+          "naturalWidth": 142,
+          "loading": "lazy",
+          "sizes": "(max-width:767px) calc((100vw - 36px)/2), (max-width:1023px) calc((100vw - 52px)/2), (max-width:1199px) calc((100vw - 72px)/3), calc((100vw - 92px)/4)"
+        },
+        {
+          "card": {
+            "x": 12,
+            "y": 550.65625,
+            "width": 142,
+            "height": 337.171875
+          },
+          "image": {
+            "x": 12,
+            "y": 550.65625,
+            "width": 142,
+            "height": 189.328125
+          },
+          "title": {
+            "x": 12,
+            "y": 751.984375,
+            "width": 142,
+            "height": 36
+          },
+          "price": {
+            "x": 12,
+            "y": 795.171875,
+            "width": 142,
+            "height": 40.4375
+          },
+          "src": "https://localhost:7080/api/v1/catalog/assets/public/catalog/store/5782e5e403664e1da74508fcad75c4ff/117e691631ee42559e9e8e6305060b31/640.webp",
+          "naturalWidth": 142,
+          "loading": "lazy",
+          "sizes": "(max-width:767px) calc((100vw - 36px)/2), (max-width:1023px) calc((100vw - 52px)/2), (max-width:1199px) calc((100vw - 72px)/3), calc((100vw - 92px)/4)"
+        },
+        {
+          "card": {
+            "x": 166,
+            "y": 550.65625,
+            "width": 142,
+            "height": 337.171875
+          },
+          "image": {
+            "x": 166,
+            "y": 550.65625,
+            "width": 142,
+            "height": 189.328125
+          },
+          "title": {
+            "x": 166,
+            "y": 751.984375,
+            "width": 142,
+            "height": 36
+          },
+          "price": {
+            "x": 166,
+            "y": 795.171875,
+            "width": 142,
+            "height": 40.4375
+          },
+          "src": "https://localhost:7080/api/v1/catalog/assets/public/catalog/store/a798fea7d5774905be2cff51dcdf3b76/e048e1b2f2c14e09a3034a1273ef8cc2/640.webp",
+          "naturalWidth": 142,
+          "loading": "lazy",
+          "sizes": "(max-width:767px) calc((100vw - 36px)/2), (max-width:1023px) calc((100vw - 52px)/2), (max-width:1199px) calc((100vw - 72px)/3), calc((100vw - 92px)/4)"
+        }
+      ],
+      "overflow": false
+    }
+  ]
+}

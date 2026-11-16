@@ -1,0 +1,7 @@
+import {ChangeDetectionStrategy,Component,inject,input} from '@angular/core';
+import {ProductCard} from '../ui/cards';
+import {Skeleton} from '../ui/skeleton';
+import {CatalogGridPreference} from './grid-preference';
+import type {CatalogCard} from './catalog.models';
+@Component({selector:'rip-catalog-grid',imports:[ProductCard,Skeleton],changeDetection:ChangeDetectionStrategy.OnPush,host:{class:'product-grid','[attr.data-columns]':'grid.columns()'},template:`@if(loading()){@for(i of [0,1,2,3];track i){<rip-skeleton/>}}@else{@for(product of products();track product.id;let index=$index){<rip-product-card [product]="product" [catalog]="true" [sizes]="grid.sizes()" [priority]="index<2"/>}}`,styles:`:host{display:grid;width:100%;min-width:0;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px 6px}:host([data-columns="2"]){grid-template-columns:repeat(2,minmax(0,1fr))}:host([data-columns="3"]){grid-template-columns:repeat(3,minmax(0,1fr))}:host([data-columns="4"]){grid-template-columns:repeat(4,minmax(0,1fr))}@media(min-width:1024px) and (max-width:1199px){:host{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:1023px){:host{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:767px){:host{column-gap:4px;row-gap:24px}}`})
+export class ProductGrid {readonly products=input<CatalogCard[]>([]);readonly loading=input(false);readonly grid=inject(CatalogGridPreference);}

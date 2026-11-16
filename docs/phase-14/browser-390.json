@@ -1,0 +1,23 @@
+{
+  "results": [
+    {
+      "width": 390,
+      "geometry": {
+        "card": {
+          "x": 0,
+          "width": 193
+        },
+        "image": {
+          "width": 193,
+          "height": 289.5
+        },
+        "columns": "193px 193px",
+        "gap": "4px",
+        "overflow": false
+      },
+      "audit": [],
+      "drawerAudit": []
+    }
+  ],
+  "errors": []
+}

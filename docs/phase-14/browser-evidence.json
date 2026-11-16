@@ -1,0 +1,85 @@
+{
+  "environment": {
+    "browser": "Microsoft Edge 157 / Playwright 1.65",
+    "localOrigin": "https://localhost:7080",
+    "build": "Angular production SSR with hydration",
+    "height": 1000,
+    "touchViewport": 390,
+    "requestPacingSeconds": 45
+  },
+  "results": [
+    {
+      "width": 1760,
+      "geometry": {
+        "card": {
+          "x": 0,
+          "width": 435.5
+        },
+        "image": {
+          "width": 435.5,
+          "height": 653.25
+        },
+        "columns": "435.5px 435.5px 435.5px 435.5px",
+        "gap": "6px",
+        "overflow": false
+      },
+      "audit": [],
+      "drawerAudit": []
+    },
+    {
+      "width": 1440,
+      "geometry": {
+        "card": {
+          "x": 0,
+          "width": 355.5
+        },
+        "image": {
+          "width": 355.5,
+          "height": 533.25
+        },
+        "columns": "355.5px 355.5px 355.5px 355.5px",
+        "gap": "6px",
+        "overflow": false
+      },
+      "audit": [],
+      "drawerAudit": []
+    },
+    {
+      "width": 820,
+      "geometry": {
+        "card": {
+          "x": 0,
+          "width": 407
+        },
+        "image": {
+          "width": 407,
+          "height": 610.5
+        },
+        "columns": "407px 407px",
+        "gap": "6px",
+        "overflow": false
+      },
+      "audit": [],
+      "drawerAudit": []
+    },
+    {
+      "width": 390,
+      "geometry": {
+        "card": {
+          "x": 0,
+          "width": 193
+        },
+        "image": {
+          "width": 193,
+          "height": 289.5
+        },
+        "columns": "193px 193px",
+        "gap": "4px",
+        "overflow": false
+      },
+      "audit": [],
+      "drawerAudit": []
+    }
+  ],
+  "errors": []
+}

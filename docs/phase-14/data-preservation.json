@@ -1,0 +1,15 @@
+{
+    "unchanged":  true,
+    "checkoutEnabled":  false,
+    "orders":  0,
+    "checks":  {
+                   "variants":  true,
+                   "products":  true,
+                   "checkout":  true,
+                   "users":  true,
+                   "inventory":  true,
+                   "orders":  true,
+                   "media":  true,
+                   "collections":  true
+               }
+}

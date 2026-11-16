@@ -1,0 +1,29 @@
+{
+  "catalog": {
+    "passed": 44,
+    "failed": 0
+  },
+  "shopping": {
+    "passed": 6,
+    "failed": 0
+  },
+  "engagement": {
+    "passed": 4,
+    "failed": 0
+  },
+  "totalBrowserPassed": 54,
+  "productionBuilds": {
+    "storefront": "passed",
+    "admin": "passed"
+  },
+  "backendTests": "Not rerun: no backend/API changes",
+  "initialRawKB": {
+    "storefront": 336.09,
+    "admin": 305.28
+  },
+  "accessibility": "Zero violations in audited WCAG A/AA tags at all four viewport sizes, listing and drawer",
+  "browserConsoleErrors": 0,
+  "horizontalOverflow": false,
+  "checkoutEnabled": false,
+  "deployed": false
+}

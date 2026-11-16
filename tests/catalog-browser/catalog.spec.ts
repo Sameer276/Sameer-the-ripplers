@@ -1,8 +1,44 @@
 import { expect, test, type Page } from '@playwright/test';
+import { readFileSync } from 'node:fs';
 
-async function openFilters(page: Page, mobile: boolean): Promise<void> {
-  if (mobile) await page.getByRole('button', { name: /^Filters/ }).click();
+async function openFilters(page: Page, _mobile: boolean): Promise<void> {
+  if (!await page.getByRole('dialog',{name:'Filters',exact:true}).isVisible()) await page.getByRole('button', { name: /^Filters/ }).click();
+  await expect(page.getByRole('dialog',{name:'Filters',exact:true})).toBeVisible();
 }
+
+test('grid density persists and only offers layouts that fit the viewport',async({page,isMobile})=>{
+ await page.goto('/products');
+ const controls=page.getByRole('group',{name:'Product grid layout'});
+ const two=controls.getByRole('button',{name:'2 columns',exact:true});await expect(two).toBeEnabled();await two.click();
+ await expect(page.locator('rip-catalog-grid')).toHaveAttribute('data-columns','2');
+ await page.reload();await expect(two).toHaveAttribute('aria-pressed','true');
+ await expect(page.locator('rip-catalog-grid')).toHaveAttribute('data-columns','2');
+ if(isMobile){await expect(controls.getByRole('button',{name:'3 columns'})).toBeHidden();await expect(controls.getByRole('button',{name:'4 columns'})).toBeHidden();}
+ else{await controls.getByRole('button',{name:'4 columns'}).click();await expect(page.locator('rip-catalog-grid')).toHaveAttribute('data-columns','4');await page.setViewportSize({width:820,height:1000});await expect(page.locator('rip-catalog-grid')).toHaveAttribute('data-columns','3');}
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBeTruthy();
+});
+
+test('filter drawer traps focus, closes with Escape, and removes individual URL filters',async({page,isMobile})=>{
+ await page.goto('/products?size=S&size=M&color=Black');await openFilters(page,isMobile);
+ const dialog=page.getByRole('dialog',{name:'Filters',exact:true});
+ await dialog.getByRole('button',{name:'Close filters'}).focus();await page.keyboard.press('Shift+Tab');
+ expect(await dialog.evaluate(d=>d.contains(document.activeElement))).toBeTruthy();
+ await page.keyboard.press('Escape');await expect(dialog).not.toBeVisible();
+ await expect(page.getByRole('button',{name:/^Filters/})).toBeFocused();
+ await page.getByRole('link',{name:'Remove Size: S',exact:true}).click();await expect(page).not.toHaveURL(/size=S/);await expect(page).toHaveURL(/size=M/);await expect(page).toHaveURL(/color=Black/);
+ expect(await page.evaluate(()=>document.body.style.overflow)).not.toBe('hidden');
+});
+
+test('SSR filter form works without JavaScript and ignores empty optional controls',async({browser})=>{
+ const context=await browser.newContext({javaScriptEnabled:false});try{const page=await context.newPage();await page.goto('http://localhost:4300/products');await page.getByRole('button',{name:/^Filters/}).click();await page.locator('#catalog-filters').getByRole('checkbox',{name:'M',exact:true}).check();await page.getByRole('button',{name:'Apply filters'}).click();await expect(page).toHaveURL(/size=M/);await expect(page.locator('rip-product-card')).toHaveCount(1);await expect(page.locator('rip-product-card')).toContainText('Test cotton study');}finally{await context.close();}
+});
+
+test('catalog and filter drawer pass automated WCAG accessibility checks',async({page,isMobile})=>{
+ await page.goto('/products',{waitUntil:'networkidle'});
+ await page.evaluate(source=>{const script=document.createElement('script');script.nonce=document.querySelector('script[nonce]')?.nonce||'';script.textContent=source;document.head.append(script);},readFileSync('node_modules/axe-core/axe.min.js','utf8'));
+ const audit=()=>page.evaluate(async()=>{const axe=(window as unknown as {axe:{run:(root:Document,options:unknown)=>Promise<{violations:unknown[]}>}}).axe;return(await axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa']}})).violations;});
+ expect(await audit()).toEqual([]);await openFilters(page,isMobile);await page.getByRole('dialog',{name:'Filters',exact:true}).evaluate(async dialog=>{await Promise.all(dialog.getAnimations().map(animation=>animation.finished.catch(()=>{})));});expect(await audit()).toEqual([]);
+});
 
 test('incremental menu keeps SSR catalog links when late catalog reads are unavailable',async({page,isMobile})=>{
  await page.goto('/',{waitUntil:'networkidle'});
@@ -106,6 +142,7 @@ test('size color price and stock filters run through the backend and survive rel
   await expect(form.getByRole('combobox', { name: 'Availability', exact: true })).toHaveValue('out-of-stock');
   await form.getByRole('link', { name: 'Clear filters', exact: true }).click();
   await expect(page.locator('rip-product-card')).toHaveCount(12);
+  await openFilters(page,isMobile);
   await expect(form.getByRole('checkbox', { name: 'M', exact: true })).not.toBeChecked();
   await expect(form.getByRole('combobox', { name: 'Availability', exact: true })).toHaveValue('');
 });
@@ -118,6 +155,7 @@ test('native filter edits made before hydration are preserved', async ({ page })
   await page.route('**/main-*.js', async route => { await gate; await route.continue(); });
   try {
     await page.goto('/products?sort=price-asc', { waitUntil: 'commit' });
+    await page.getByRole('button',{name:/^Filters/}).click();
     const form = page.locator('#catalog-filters');
     await form.getByRole('checkbox', { name: 'M', exact: true }).check();
     await form.getByLabel('Search', { exact: true }).fill('cotton');

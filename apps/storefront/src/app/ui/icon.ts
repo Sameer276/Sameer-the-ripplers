@@ -11,6 +11,7 @@ const paths: Record<string, string> = {
   box: 'm12 3 9 5-9 5-9-5 9-5Zm-9 5v10l9 5 9-5V8M12 13v10M7 5.8l9 5',
   mail: 'M3 5h18v14H3Zm0 0 9 8 9-8', check: 'm5 12 4 4L19 6',
   info: 'M12 11v6m0-10v.5M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0Z'
+  ,filter: 'M3 6h18M3 12h18M3 18h18M7 3v6M16 9v6M10 15v6'
 };
 @Component({ selector: 'rip-icon', changeDetection: ChangeDetectionStrategy.OnPush,
   template: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path [attr.d]="path()" /></svg>',

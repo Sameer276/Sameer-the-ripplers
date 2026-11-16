@@ -1,0 +1,4 @@
+import {ChangeDetectionStrategy,Component,input} from '@angular/core';
+import {Icon} from './icon';
+@Component({selector:'rip-filter-accordion',imports:[Icon],changeDetection:ChangeDetectionStrategy.OnPush,template:`<details open><summary>{{label()}} <rip-icon name="plus"/></summary><div><ng-content/></div></details>`,styles:`:host{display:block;border-bottom:1px solid var(--sf-line)}summary{display:flex;align-items:center;justify-content:space-between;min-height:52px;font-size:.8rem;font-weight:500;text-transform:uppercase;list-style:none;cursor:pointer}summary::-webkit-details-marker{display:none}summary rip-icon{width:14px;height:14px}details[open] summary rip-icon{transform:rotate(45deg)}details>div{padding:0 0 18px}`})
+export class FilterAccordion {readonly label=input.required<string>();}

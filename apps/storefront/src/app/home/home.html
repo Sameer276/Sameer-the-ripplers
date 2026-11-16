@@ -10,7 +10,7 @@
 
 <section class="sf-section sf-container arrivals" id="new-arrivals" aria-labelledby="arrivals-title">
   <div class="sf-heading section-center"><div><p class="sf-eyebrow">The latest from The Ripplers</p><h2 id="arrivals-title">New arrivals</h2></div></div>
-  @if(catalog().loading){<div class="product-grid" aria-busy="true"><rip-skeleton/><rip-skeleton/><rip-skeleton/><rip-skeleton/></div>}@else if(catalog().data?.newArrivals?.length){<div class="product-grid">@for(product of catalog().data!.newArrivals;track product.id){<rip-product-card [product]="product"/>}</div>}@else{<rip-empty-state heading="New arrivals are on the way." [message]="catalog().error||'No published products are available yet. Approved pieces will appear here.'" [compact]="true"/>}
+  @if(catalog().loading){<div class="product-grid" aria-busy="true"><rip-skeleton/><rip-skeleton/><rip-skeleton/><rip-skeleton/></div>}@else if(catalog().data?.newArrivals?.length){<div class="product-grid">@for(product of catalog().data!.newArrivals;track product.id){<rip-product-card class="arrivals-card" [product]="product" sizes="(max-width:767px) calc((100vw - 36px)/2), (max-width:1023px) calc((100vw - 52px)/2), (max-width:1199px) calc((100vw - 72px)/3), calc((100vw - 92px)/4)"/>}</div>}@else{<rip-empty-state heading="New arrivals are on the way." [message]="catalog().error||'No published products are available yet. Approved pieces will appear here.'" [compact]="true"/>}
   <div class="center"><a ripButton tone="outline" routerLink="/products" [queryParams]="{sort:'newest'}">View all arrivals <rip-icon name="arrow"/></a></div>
 </section>
 
