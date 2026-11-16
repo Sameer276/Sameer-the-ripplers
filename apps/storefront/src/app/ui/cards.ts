@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, computed, inject, input, signal } from '@angular/core';
+import { ChangeDetectionStrategy, Component, computed, effect, inject, input, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { ImageFrame } from './image-frame';
 import { Icon } from './icon';
@@ -6,12 +6,13 @@ import { StoreBadge } from './badge';
 import { QuickView } from '../catalog/quick-view';
 import { WishlistStore } from '../catalog/wishlist.store';
 import { discountPercent, imageSources, pkr } from '../catalog/catalog.models';
-import type { CatalogCard, Category, Collection } from '../catalog/catalog.models';
+import type { CatalogCard, CatalogImage, Category, Collection } from '../catalog/catalog.models';
+import { CatalogApi } from '../catalog/catalog.api';
 
 @Component({ selector: 'rip-product-card', imports: [ImageFrame, Icon, StoreBadge, RouterLink, QuickView], changeDetection: ChangeDetectionStrategy.OnPush,
   template: `@if (product(); as item) {<article>
-    <div class="product-image"><a [routerLink]="['/products', item.slug]"><rip-image-frame [src]="item.image?.url ?? null" [srcset]="sources(item.image)" [priority]="priority()" sizes="(max-width: 760px) 50vw, (max-width: 1100px) 33vw, 25vw" [alt]="item.image?.alt || item.title + '. Product image awaiting publication.'" [width]="item.image?.width ?? 600" [height]="item.image?.height ?? 800"/></a>
-      @if (!item.available) {<rip-store-badge>Out of stock</rip-store-badge>} @else if (discount() > 0) {<rip-store-badge>−{{ discount() }}%</rip-store-badge>}
+    <div class="product-image"><a [routerLink]="['/products', item.slug]"><rip-image-frame [src]="item.image?.url ?? null" [srcset]="sources(item.image)" [priority]="priority()" sizes="(max-width: 760px) 50vw, (max-width: 1100px) 33vw, 25vw" [alt]="item.image ? (item.image.alt || item.title) : item.title + '. Image unavailable.'" [width]="item.image?.width ?? 600" [height]="item.image?.height ?? 800"/></a>
+      <div class="badges">@if (!item.available) {<rip-store-badge>Out of stock</rip-store-badge>} @if (discount() > 0) {<rip-store-badge>−{{ discount() }}%</rip-store-badge>}</div>
       <button type="button" class="wish" [attr.aria-label]="(wishlist.slugs().includes(item.slug) ? 'Remove ' : 'Save ') + item.title + (wishlist.slugs().includes(item.slug) ? ' from wishlist' : ' to wishlist')" [attr.aria-pressed]="wishlist.slugs().includes(item.slug)" (click)="wishlist.toggle(item.slug)"><rip-icon name="heart"/></button>
       <button type="button" class="quick" [attr.aria-label]="'Quick view ' + item.title" aria-haspopup="dialog" (click)="quick.set(true)">Quick view <rip-icon name="plus"/></button>
     </div>
@@ -28,11 +29,17 @@ export class ProductCard {
 }
 
 @Component({ selector: 'rip-category-card', imports: [ImageFrame, Icon, RouterLink], changeDetection: ChangeDetectionStrategy.OnPush,
-  template: `@if (category(); as item) {<a [routerLink]="['/categories', item.slug]"><rip-image-frame [variant]="index()" [alt]="item.name + '. Category image awaiting publication.'"/><span class="caption"><span><small>EXPLORE CATEGORY</small><strong>{{ item.name }}</strong></span><rip-icon name="upRight"/></span></a>}`,
-  styles: `:host{display:block;min-width:0}a{display:block;text-decoration:none}rip-image-frame{aspect-ratio:4/3;transition:filter .2s}a:hover rip-image-frame{filter:brightness(.97)}.caption{padding:1.1rem 0;display:flex;justify-content:space-between;align-items:center}small{display:block;font-size:.52rem;letter-spacing:.11em;color:var(--sf-muted);margin-bottom:.35rem}strong{font-size:1rem;font-weight:500}` })
-export class CategoryCard { readonly category = input<Category | null>(null); readonly index = input(1); }
+  template: `@if (category(); as item) {<a [routerLink]="['/categories', item.slug]">@if(image();as photo){<rip-image-frame [src]="photo.url" [srcset]="sources(photo)" sizes="(max-width:760px) 50vw, 33vw" [width]="photo.width" [height]="photo.height" [alt]="photo.alt||item.name"/>}@else{<div class="category-type"><strong>{{item.name}}</strong><span>Explore category</span></div>}<span class="caption"><strong>{{ item.name }}</strong><rip-icon name="upRight"/></span></a>}`,
+  styles: `:host{display:block;min-width:0}a{display:block;text-decoration:none}rip-image-frame,.category-type{aspect-ratio:3/4;transition:filter .15s}.category-type{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.7rem;background:#eee;padding:1rem;text-align:center}.category-type strong{font-size:clamp(1.1rem,2.5vw,2rem)}.category-type span{font-size:.75rem;color:var(--sf-muted)}a:hover rip-image-frame{filter:brightness(.97)}.caption{padding:1rem 0;display:flex;justify-content:space-between;align-items:center;gap:.5rem}strong{font-size:.9rem;font-weight:500;text-transform:uppercase;letter-spacing:.025em}.caption rip-icon{width:1rem;height:1rem;flex-shrink:0}` })
+export class CategoryCard {
+ readonly category=input<Category|null>(null);readonly index=input(1);readonly image=signal<CatalogImage|null>(null);readonly sources=imageSources;private readonly api=inject(CatalogApi);
+ constructor(){effect(onCleanup=>{const item=this.category();this.image.set(null);if(!item)return;const request=this.api.products({category:item.slug,pageSize:'1'}).subscribe({next:page=>this.image.set(page.items[0]?.image||null),error:()=>this.image.set(null)});onCleanup(()=>request.unsubscribe());});}
+}
 
 @Component({ selector: 'rip-collection-card', imports: [ImageFrame, Icon, RouterLink], changeDetection: ChangeDetectionStrategy.OnPush,
-  template: `@if (collection(); as item) {<a [routerLink]="['/collections', item.slug]"><rip-image-frame [variant]="index()" [alt]="item.name + '. Collection image awaiting publication.'"/><div class="caption"><small>THE RIPPLERS / COLLECTION</small><h3>{{ item.name }} <rip-icon name="upRight"/></h3>@if (item.description) {<p>{{ item.description.slice(0, 160) }}</p>}</div></a>}`,
-  styles: `:host{display:block;min-width:0}a{display:block;text-decoration:none}rip-image-frame{aspect-ratio:16/10}.caption{padding:1.3rem 0}small{font-size:.55rem;letter-spacing:.12em;color:var(--sf-muted)}h3{font-size:clamp(1.15rem,2vw,1.7rem);font-weight:400;letter-spacing:-.035em;margin:.65rem 0;display:flex;justify-content:space-between;align-items:center}p{font-size:.76rem;color:var(--sf-muted);margin:0}` })
-export class CollectionCard { readonly collection = input<Collection | null>(null); readonly index = input(1); }
+  template: `@if (collection(); as item) {<a [routerLink]="['/collections', item.slug]"><rip-image-frame [src]="image()?.url||null" [srcset]="sources(image())" sizes="(max-width:1000px) 50vw, 25vw" [width]="image()?.width||600" [height]="image()?.height||800" [alt]="image()?.alt||item.name + '. Browse this collection.'"/><div class="caption"><h3>{{ item.name }} <rip-icon name="upRight"/></h3><span>Explore collection</span></div></a>}`,
+  styles: `:host{display:block;min-width:0}a{display:block;text-decoration:none}rip-image-frame{aspect-ratio:3/4;transition:filter .15s}a:hover rip-image-frame{filter:brightness(.97)}.caption{padding:1rem 0}h3{font-size:.9rem;font-weight:500;text-transform:uppercase;letter-spacing:.02em;margin:0 0 .5rem;display:flex;justify-content:space-between;gap:.4rem;align-items:center}h3 rip-icon{width:1rem;height:1rem;flex-shrink:0}span{font-size:.75rem;color:var(--sf-muted)}` })
+export class CollectionCard {
+ readonly collection=input<Collection|null>(null);readonly index=input(1);readonly image=signal<CatalogImage|null>(null);readonly sources=imageSources;private readonly api=inject(CatalogApi);
+ constructor(){effect(onCleanup=>{const item=this.collection();this.image.set(null);if(!item)return;const request=this.api.products({collection:item.slug,pageSize:'1'}).subscribe({next:page=>this.image.set(page.items[0]?.image||null),error:()=>this.image.set(null)});onCleanup(()=>request.unsubscribe());});}
+}

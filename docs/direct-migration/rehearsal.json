@@ -1,0 +1,20 @@
+{
+  "verifiedAt": "2026-11-15T21:43:21.087Z",
+  "isolated": true,
+  "products": 27,
+  "variants": 112,
+  "imageReferences": 94,
+  "collections": 14,
+  "allDraft": true,
+  "pricesOptionsWeightsPreserved": true,
+  "merchantSkuNormalizationVerified": true,
+  "sourceSkuSpellingRetainedInJournal": true,
+  "inventoryArraysEmpty": true,
+  "collectionMembershipsPreserved": true,
+  "mediaOrderPreserved": true,
+  "publicApiHidden": true,
+  "adminEditorVisible": true,
+  "sourceProductAndVariantIdJournalVerified": true,
+  "repeatRunUnchanged": true,
+  "realDatabaseWrites": 0
+}

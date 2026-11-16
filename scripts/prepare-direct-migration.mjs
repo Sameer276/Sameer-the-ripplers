@@ -1,0 +1,20 @@
+import {readFile,writeFile,mkdir} from 'node:fs/promises';
+import {digest} from './preview-shopify-migration.mjs';
+const preview=JSON.parse(await readFile('docs/migration-preview/preview.json','utf8'));
+let target=null;try{const bytes=await readFile('.local/direct-target-snapshot.json');target=JSON.parse(bytes.toString(bytes[0]===255?'utf16le':'utf8').replace(/^\uFEFF/,''));}catch(error){if(error.code!=='ENOENT')throw error;}
+const duplicateTitleIds=new Set(preview.duplicateProducts.titles.flatMap(g=>g.items.map(String)));
+const products=preview.products.map(source=>{
+ const p=structuredClone(source);const blockers=[...p.errors];
+ if(p.variants.some(v=>v.weightKg===null))blockers.push('unknown weight cannot be represented without fabrication');
+ if(p.variants.some(v=>v.weightKg!==null&&Math.abs(v.weightKg*100-Math.round(v.weightKg*100))>1e-8))blockers.push('source weight exceeds target precision');
+ if(duplicateTitleIds.has(p.sourceId))blockers.push('duplicate-title pair requires owner decision');
+ const warnings=[];if(p.variants.some(v=>!v.sku))warnings.push('Missing merchant SKU stays null; source IDs retained in append-only import journal');if(p.variants.some(v=>v.sku&&v.sku!==v.sku.trim().toUpperCase()))warnings.push('Existing API normalizes merchant SKU casing to uppercase; source spelling retained in journal');
+ p.sourceSeo=structuredClone(p.seo);p.seo={title:(p.seo.title?.length||0)<=70?p.seo.title:null,description:(p.seo.description?.length||0)<=320?p.seo.description:null};
+ if(!p.seo.title||!p.seo.description)warnings.push('Optional SEO missing or outside target limit; left null, original retained in sourceSeo');
+ p.currency='PKR';p.currencyEvidence='Owner-confirmed source currency; saved Shopify storefront metadata confirms PKR';
+ p.approved=false;p.target={...p.target,collectionMappings:{},collectionIds:[],categoryIds:[]};p.directImport={contentReady:blockers.length===0,blockers:[...new Set(blockers)],warnings,mappingPending:p.collections.length>0};return p;
+});
+const ready=products.filter(p=>p.directImport.contentReady);const urls=new Set(ready.flatMap(p=>p.images.map(i=>i.url)));
+const report={schemaVersion:1,preparedAt:new Date().toISOString(),source:preview.source,sourceMode:'saved public Shopify JSON and cached images; no CSV required',importApproved:false,assetsApproved:false,dryRun:true,inventoryWrites:0,summary:{discoveredProducts:products.length,discoveredVariants:products.reduce((s,p)=>s+p.variants.length,0),contentReadyProducts:ready.length,contentReadyVariants:ready.reduce((s,p)=>s+p.variants.length,0),contentReadyImageReferences:ready.reduce((s,p)=>s+p.images.length,0),contentReadyUniqueImages:urls.size,blockedProducts:products.length-ready.length,executableReadyProducts:0,missingSkus:products.flatMap(p=>p.variants).filter(v=>!v.sku).length,unknownWeights:products.flatMap(p=>p.variants).filter(v=>v.weightKg===null).length,unknownStockQuantities:products.flatMap(p=>p.variants).length},collections:preview.collections.map(c=>({...c,targetId:target?.collections.find(t=>t.slug===c.slug)?.id??null,approved:false})),categoryPolicy:'No verified source garment taxonomy. Preserve collection memberships; do not map simple/variable to categories.',products,downloads:preview.downloads,protectedExistingProducts:target?.products??preview.protectedExistingProducts,activeTestProductsForOwnerReview:target?.products.filter(p=>p.status==='Active'&&p.title.includes('TEST ONLY'))??preview.activeTestProductsForOwnerReview,targetSnapshot:target};
+await mkdir('docs/direct-migration',{recursive:true});const data=JSON.stringify(report,null,2)+'\n';await writeFile('docs/direct-migration/approval-plan.json',data);await writeFile('docs/direct-migration/plan-sha256.txt',digest(data)+'\n');console.log(JSON.stringify(report.summary));
+await writeFile('docs/direct-migration/collection-requests.json',JSON.stringify(report.collections.map(c=>({sourceId:c.sourceId,approved:false,existingTargetId:c.targetId,request:{method:'POST',path:'/api/v1/admin/catalog/collections',body:{name:c.name,slug:c.slug,parentId:null,status:0,isFeatured:false,description:c.description}}})),null,2)+'\n');

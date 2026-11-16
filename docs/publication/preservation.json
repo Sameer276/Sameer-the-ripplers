@@ -1,0 +1,18 @@
+{
+  "verifiedAt": "2026-11-15T22:57:36.785Z",
+  "unchangedSnapshotGroups": [
+    "existingProducts",
+    "existingVariants",
+    "existingMedia",
+    "inventory",
+    "users",
+    "customers",
+    "orders",
+    "shipping",
+    "checkout"
+  ],
+  "preservationDifferences": [],
+  "variantIdsAssociationsPricesSkusWeightsVerified": 175,
+  "realOrdersCreated": 0,
+  "checkoutEnabled": false
+}

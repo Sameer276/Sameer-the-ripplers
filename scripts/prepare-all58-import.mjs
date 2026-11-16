@@ -1,0 +1,9 @@
+import {readFile,writeFile,mkdir} from 'node:fs/promises';
+import {payload} from './shopify-migration-payload.mjs';
+import {digest} from './preview-shopify-migration.mjs';
+const source=JSON.parse(await readFile('docs/migration-preview/preview.json','utf8'));
+const counts=new Map();for(const p of source.products)for(const v of p.variants)if(v.sku){const key=v.sku.trim().toUpperCase();counts.set(key,(counts.get(key)||0)+1);}
+const products=source.products.map(original=>{const p=structuredClone(original);p.sourceVariants=structuredClone(p.variants);p.sourceSeo=structuredClone(p.seo);p.approved=true;p.currency='PKR';p.errors=[];p.allowIncompleteDraft=true;p.allowDuplicateTitles=true;p.tags=[...p.tags,'migration-needs-review'];p.seo={title:(p.seo.title?.length||0)<=70?p.seo.title:null,description:(p.seo.description?.length||0)<=320?p.seo.description:null};p.variants=p.variants.map(v=>({...v,sku:v.sku&&counts.get(v.sku.trim().toUpperCase())>1?null:v.sku}));const memberships=p.collections;p.collections=[];const draft=payload(p);p.collections=memberships;return {...p,draft};});
+const plan={preparedAt:new Date().toISOString(),importApproved:true,authorization:'Owner explicitly authorized all 58 products into local development as unpublished incomplete Drafts; no inventory or existing-record changes.',collections:source.collections,products,downloads:source.downloads};
+if(products.length!==58||products.flatMap(p=>p.variants).length!==175)throw Error('Unexpected source count');
+await mkdir('docs/all58-import',{recursive:true});const bytes=JSON.stringify(plan,null,2)+'\n';await writeFile('docs/all58-import/plan.json',bytes);await writeFile('docs/all58-import/plan-sha256.txt',digest(bytes)+'\n');console.log(JSON.stringify({products:58,variants:175,collections:plan.collections.length,nullWeights:products.flatMap(p=>p.variants).filter(v=>v.weightKg===null).length,nullSkus:products.flatMap(p=>p.variants).filter(v=>!v.sku).length}));

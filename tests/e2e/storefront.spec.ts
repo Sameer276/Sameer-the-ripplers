@@ -58,6 +58,16 @@ test('search supports keyboard input, focus trapping, escape and restoration', a
   await expect(page.getByRole('heading', { name: 'No products in this selection.' })).toBeVisible();
 });
 
+test('touchscreen catalog menu opens with one tap and closes with the next',async({browser,isMobile})=>{
+ const context=await browser.newContext({viewport:{width:isMobile?820:1024,height:1180},hasTouch:true});
+ try{
+  const page=await context.newPage();await page.goto(storefrontOrigin);
+  const trigger=page.getByRole('button',{name:'Shop the catalog',exact:true});
+  await trigger.tap();await expect(trigger).toHaveAttribute('aria-expanded','true');await expect(page.locator('#shop-mega')).toBeVisible();
+  await trigger.tap();await expect(trigger).toHaveAttribute('aria-expanded','false');
+ }finally{await context.close();}
+});
+
 test('wishlist and bag keep empty states while accounts offer a secure entry point', async ({ page, isMobile }) => {
   await connect(page); await page.goto(storefrontOrigin);
   const quick = page.getByRole('navigation', { name: 'Quick navigation' });

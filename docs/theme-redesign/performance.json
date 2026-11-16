@@ -1,0 +1,180 @@
+{
+  "measuredAt": "2026-11-16T18:59:18.982Z",
+  "tool": "Lighthouse 13.6.0",
+  "cpu": "Intel(R) Core(TM) i7-14700HX",
+  "platform": "win32",
+  "node": "v24.22.2",
+  "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36 Edg/157.0.0.0",
+  "methodology": "Normal local Development storefront with real published products; no order writes. Warm SSR/API, three fresh-browser cold-cache default simulated-mobile runs per route and one desktop-preset run. Builds and regressions finished before measurement. Audits paced with 30-second pauses; valid earlier trials retained, HTTP-429-affected trials excluded and retained separately. No field INP measurement or guarantee.",
+  "settings": {
+    "throttlingMethod": "simulate",
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "screenEmulation": {
+      "mobile": true,
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75,
+      "disabled": false
+    }
+  },
+  "excludedRuns": [
+    {
+      "name": "home",
+      "mode": "mobile-3",
+      "reason": "HTTP 429 affected the document or a page resource"
+    },
+    {
+      "name": "home",
+      "mode": "desktop",
+      "reason": "HTTP 429 affected the document or a page resource"
+    }
+  ],
+  "pages": [
+    {
+      "name": "home",
+      "url": "https://localhost:7080/",
+      "mobile": [
+        {
+          "performance": 100,
+          "accessibility": 100,
+          "lcpMs": 1870.28,
+          "cls": 0,
+          "tbtMs": 14,
+          "fcpMs": 992.28
+        },
+        {
+          "performance": 94,
+          "accessibility": 100,
+          "lcpMs": 3078.891,
+          "cls": 0,
+          "tbtMs": 6.5,
+          "fcpMs": 992.891
+        },
+        {
+          "performance": 92,
+          "accessibility": 100,
+          "lcpMs": 3303.5689999999995,
+          "cls": 0,
+          "tbtMs": 9,
+          "fcpMs": 993.569
+        }
+      ],
+      "mobileMedian": {
+        "performance": 94,
+        "accessibility": 100,
+        "lcpMs": 3078.891,
+        "cls": 0,
+        "tbtMs": 9,
+        "fcpMs": 992.891
+      },
+      "desktop": {
+        "performance": 100,
+        "accessibility": 100,
+        "lcpMs": 550.739,
+        "cls": 0,
+        "tbtMs": 0,
+        "fcpMs": 265.23900000000003
+      }
+    },
+    {
+      "name": "listing",
+      "url": "https://localhost:7080/products",
+      "mobile": [
+        {
+          "performance": 90,
+          "accessibility": 100,
+          "lcpMs": 3636.3454999999994,
+          "cls": 0,
+          "tbtMs": 16.5,
+          "fcpMs": 985.3455
+        },
+        {
+          "performance": 90,
+          "accessibility": 100,
+          "lcpMs": 3633.3975,
+          "cls": 0,
+          "tbtMs": 12.5,
+          "fcpMs": 984.8975
+        },
+        {
+          "performance": 90,
+          "accessibility": 100,
+          "lcpMs": 3631.6369999999997,
+          "cls": 0,
+          "tbtMs": 10,
+          "fcpMs": 983.137
+        }
+      ],
+      "mobileMedian": {
+        "performance": 90,
+        "accessibility": 100,
+        "lcpMs": 3633.3975,
+        "cls": 0,
+        "tbtMs": 12.5,
+        "fcpMs": 984.8975
+      },
+      "desktop": {
+        "performance": 100,
+        "accessibility": 100,
+        "lcpMs": 689.7909999999999,
+        "cls": 0,
+        "tbtMs": 0,
+        "fcpMs": 265.791
+      }
+    },
+    {
+      "name": "product",
+      "url": "https://localhost:7080/products/premium-grey-trouser",
+      "mobile": [
+        {
+          "performance": 98,
+          "accessibility": 100,
+          "lcpMs": 2429.59,
+          "cls": 0,
+          "tbtMs": 3,
+          "fcpMs": 999.09
+        },
+        {
+          "performance": 98,
+          "accessibility": 100,
+          "lcpMs": 2430.7855,
+          "cls": 0,
+          "tbtMs": 5,
+          "fcpMs": 990.2855
+        },
+        {
+          "performance": 99,
+          "accessibility": 100,
+          "lcpMs": 2204.674,
+          "cls": 0,
+          "tbtMs": 4,
+          "fcpMs": 990.674
+        }
+      ],
+      "mobileMedian": {
+        "performance": 98,
+        "accessibility": 100,
+        "lcpMs": 2429.59,
+        "cls": 0,
+        "tbtMs": 4,
+        "fcpMs": 990.674
+      },
+      "desktop": {
+        "performance": 100,
+        "accessibility": 100,
+        "lcpMs": 514.3969999999999,
+        "cls": 0,
+        "tbtMs": 0,
+        "fcpMs": 263.397
+      }
+    }
+  ],
+  "rawReports": ".local/theme-performance"
+}

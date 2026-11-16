@@ -1,0 +1,12 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {mapProduct,duplicateGroups} from '../scripts/preview-shopify-migration.mjs';
+import {payload} from '../scripts/shopify-migration-payload.mjs';
+const fixture=()=>({id:1,title:'TEST ONLY',handle:'test-only',body_html:'<p>Actual source text</p>',tags:[],options:[{name:'Size',values:['S','M']}],variants:[{id:11,option1:'S',price:'1200.00',grams:0},{id:12,option1:'M',price:'1300.00',grams:250}],images:[]});
+test('unknown source weights and quantities are not invented',()=>{const p=mapProduct(fixture());assert.equal(p.variants[0].weightKg,null);assert.equal(p.variants[0].stock,null);assert.equal(p.variants[1].weightKg,.25);assert.equal(p.target.inventoryWrites,false);});
+test('default Shopify option is not made into a clothing option',()=>{const f=fixture();f.options=[{name:'Title',values:['Default Title']}];f.variants=[f.variants[0]];assert.deepEqual(mapProduct(f).variants[0].options,{});});
+test('sparse matrices are blocked rather than filling invented combinations',()=>{const f=fixture();f.variants.pop();assert.match(mapProduct(f).errors.join(),/sparse/);});
+test('duplicates expose all source identifiers',()=>assert.deepEqual(duplicateGroups([{id:1,name:'same'},{id:2,name:'same'}],r=>r.name),[{value:'same',items:[1,2]}]));
+test('executor payload requires approval, PKR and known weight',()=>{const p=mapProduct(fixture());assert.throws(()=>payload(p));p.approved=true;p.currency='PKR';assert.throws(()=>payload(p),/weight/);p.variants[0].weightKg=.25;const result=payload(p);assert.equal(result.status,0);assert.equal(result.isFeatured,false);assert.ok(result.variants.every(v=>v.trackInventory&&v.stock.length===0&&!v.continueSellingWhenOutOfStock));p.currency='USD';assert.throws(()=>payload(p));});
+test('nullable merchant SKU is preserved without fabrication',()=>{const p=mapProduct(fixture());p.approved=true;p.currency='PKR';p.variants.forEach(v=>v.weightKg=.25);assert.equal(payload(p).variants[0].sku,null);});
+test('source collection membership cannot silently be dropped',()=>{const p=mapProduct(fixture(),['winter']);p.approved=true;p.currency='PKR';p.variants.forEach(v=>v.weightKg=.25);p.target.collectionIds=[];assert.throws(()=>payload(p),/collection/);p.target.collectionMappings={winter:'00000000-0000-0000-0000-000000000001'};p.target.collectionIds=[p.target.collectionMappings.winter];assert.deepEqual(payload(p).collectionIds,p.target.collectionIds);});

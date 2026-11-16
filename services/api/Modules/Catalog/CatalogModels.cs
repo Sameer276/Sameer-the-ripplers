@@ -78,7 +78,7 @@ public sealed class ProductVariant : Entity
     public bool Taxable { get; set; }
     public bool TrackInventory { get; set; } = true;
     public bool Physical { get; set; } = true;
-    public decimal WeightKg { get; set; }
+    public decimal? WeightKg { get; set; } = 0;
     public decimal LengthCm { get; set; }
     public decimal WidthCm { get; set; }
     public decimal HeightCm { get; set; }

@@ -27,7 +27,7 @@ public sealed class CatalogService(RipplersDbContext db, CatalogMedia media, Cat
             var colors = query.Color.Select(value => value.ToLowerInvariant()).Distinct().ToArray();
             variants = variants.Where(variant => variant.OptionValues.Any(link => (link.OptionValue.Option.Name.ToLower() == "color" || link.OptionValue.Option.Name.ToLower() == "colour") && colors.Contains(link.OptionValue.Label.ToLower())));
         }
-        if (query.Availability == "in-stock") variants = variants.Where(variant => !variant.TrackInventory || db.InventoryBalances.Any(balance => balance.VariantId == variant.Id && balance.Location.Enabled && balance.OnHand > balance.Reserved));
+        if (query.Availability == "in-stock") variants = variants.Where(variant => (!variant.Physical || variant.WeightKg != null) && (!variant.TrackInventory || db.InventoryBalances.Any(balance => balance.VariantId == variant.Id && balance.Location.Enabled && balance.OnHand > balance.Reserved)));
         if (query.Availability == "out-of-stock") variants = variants.Where(variant => variant.TrackInventory && !db.InventoryBalances.Any(balance => balance.VariantId == variant.Id && balance.Location.Enabled && balance.OnHand > balance.Reserved));
         return variants;
     }
@@ -96,7 +96,7 @@ public sealed class CatalogService(RipplersDbContext db, CatalogMedia media, Cat
             Price = variants.Where(variant => variant.ProductId == product.Id).OrderBy(variant => variant.Price).ThenBy(variant => variant.Id)
                 .Select(variant => new { variant.Price, variant.CompareAtPrice }).First(),
             MaxPrice = variants.Where(variant => variant.ProductId == product.Id).Max(variant => variant.Price),
-            Available = variants.Any(variant => variant.ProductId == product.Id && (!variant.TrackInventory || db.InventoryBalances.Any(balance => balance.VariantId == variant.Id && balance.Location.Enabled && balance.OnHand > balance.Reserved))),
+            Available = variants.Any(variant => variant.ProductId == product.Id && (!variant.Physical || variant.WeightKg != null) && (!variant.TrackInventory || db.InventoryBalances.Any(balance => balance.VariantId == variant.Id && balance.Location.Enabled && balance.OnHand > balance.Reserved))),
             Media = publicImages.Where(image => image.ProductId == product.Id).OrderBy(image => image.SortOrder).ThenBy(image => image.Id).Take(1).Select(image => new MediaRow
             {
                 Id = image.Id, Key = image.ObjectKey, Type = image.ContentType, Alt = image.AltText, Width = image.Width, Height = image.Height,
@@ -123,7 +123,7 @@ public sealed class CatalogService(RipplersDbContext db, CatalogMedia media, Cat
         var images = await MediaAsync(slug, ct);
         var categories = await db.ProductCategories.AsNoTracking().Where(link => link.ProductId == product.Id).OrderBy(link => link.Category.SortOrder).ThenBy(link => link.CategoryId)
             .Select(link => new CategoryDto(link.Category.Id, link.Category.Slug, link.Category.Name, link.Category.ParentId, link.Category.SortOrder)).ToArrayAsync(ct);
-        var tags = await db.ProductTags.AsNoTracking().Where(link => link.ProductId == product.Id).OrderBy(link => link.Tag.Name).Select(link => link.Tag.Name).ToArrayAsync(ct);
+        var tags = await db.ProductTags.AsNoTracking().Where(link => link.ProductId == product.Id && !link.Tag.Name.StartsWith("migration-")).OrderBy(link => link.Tag.Name).Select(link => link.Tag.Name).ToArrayAsync(ct);
         var policies = await db.CommerceSettings.AsNoTracking().Where(setting => setting.Key == "shipping.public_information" || setting.Key == "returns.public_policy").ToDictionaryAsync(setting => setting.Key, setting => setting.Value, ct);
         var publishedPolicies=await db.ContentDocuments.AsNoTracking().Where(d=>d.Kind==TheRipplers.Api.Modules.Engagement.ContentKind.Page&&!d.Archived&&d.PublishedJson!=null&&(d.Slug=="shipping-policy"||d.Slug=="returns-exchanges")).Select(d=>new{d.Slug,d.PublishedJson}).ToDictionaryAsync(d=>d.Slug,d=>TheRipplers.Api.Modules.Engagement.ContentService.Read(d.PublishedJson!).Body,ct);
         var categoryIds = categories.Select(category => category.Id).ToArray();
@@ -139,12 +139,13 @@ public sealed class CatalogService(RipplersDbContext db, CatalogMedia media, Cat
         var rows = await LiveVariants.Where(variant => variant.ProductId == id).OrderBy(variant => variant.Price).ThenBy(variant => variant.Id).Select(variant => new
         {
             variant.Id, variant.Price, variant.CompareAtPrice, variant.TrackInventory, variant.MediaId,
+            Configured = !variant.Physical || variant.WeightKg!=null,
             Quantity = db.InventoryBalances.Where(balance => balance.VariantId == variant.Id && balance.Location.Enabled).Sum(balance => (long?)(balance.OnHand - balance.Reserved)) ?? 0,
             Options = variant.OptionValues.OrderBy(link => link.OptionValue.Option.SortOrder).ThenBy(link => link.OptionId)
                 .Select(link => new CatalogOptionDto(link.OptionValue.Option.Name, link.OptionValue.Label, link.OptionValue.ColorValue)).ToArray()
         }).AsSplitQuery().ToArrayAsync(ct);
         return rows.Select(row => new CatalogVariantDto(row.Id, row.Price, row.CompareAtPrice > row.Price ? row.CompareAtPrice : null, "PKR",
-            !row.TrackInventory || row.Quantity > 0, row.TrackInventory ? row.Quantity : null, row.Options, row.MediaId)).ToArray();
+            row.Configured && (!row.TrackInventory || row.Quantity > 0), row.TrackInventory ? row.Quantity : null, row.Options, row.MediaId)).ToArray();
     }
     private async Task<Guid> ProductIdAsync(string slug, CancellationToken ct)
     {

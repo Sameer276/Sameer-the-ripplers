@@ -1,0 +1,3196 @@
+{
+  "products": [
+    {
+      "sourceProductId": "15506827444314",
+      "targetProductId": "9afbf10a-c311-458b-8b85-23dbb864d987",
+      "title": "Premium Grey Trouser",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "68065474117722",
+          "targetVariantId": "2eca71f2-6b8c-476d-b198-c6b98de247aa",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {
+            "Color": "Grey",
+            "Size": "S",
+            "Fabric": "Fleece"
+          }
+        },
+        {
+          "sourceVariantId": "68065474150490",
+          "targetVariantId": "bc5c231c-843a-4df6-b3dc-16de8e6591ce",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {
+            "Color": "Grey",
+            "Size": "M",
+            "Fabric": "Fleece"
+          }
+        },
+        {
+          "sourceVariantId": "68065474183258",
+          "targetVariantId": "f8aa2f40-982d-4a2b-9c4e-a9ff43f9b58f",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {
+            "Color": "Grey",
+            "Size": "L",
+            "Fabric": "Fleece"
+          }
+        },
+        {
+          "sourceVariantId": "68065474216026",
+          "targetVariantId": "25037568-3ced-4a7c-95b1-4bcc3029bf77",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {
+            "Color": "Grey",
+            "Size": "XL",
+            "Fabric": "Fleece"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "43771968520282",
+          "targetMediaId": "073012af-f7b7-4685-9bf0-a4bab60ee5d0",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/grey-front_jpg.jpg?v=1794571825"
+        },
+        {
+          "sourceImageId": "43771968487514",
+          "targetMediaId": "b6672c82-95f3-46eb-915c-1f2277704b22",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/grey-back_jpg.jpg?v=1794571825"
+        },
+        {
+          "sourceImageId": "43771968553050",
+          "targetMediaId": "76b0254d-28af-4056-96d9-f1385a3c7f73",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/grey-side_jpg.jpg?v=1794571825"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "8059049967706",
+      "targetProductId": "5d931352-f5f8-455f-b996-861fb4ce1496",
+      "title": "Dark Brown Baggy Trouser",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "43802239271002",
+          "targetVariantId": "49f63408-90a5-4b20-bbd4-3a22e9da993d",
+          "sourceMerchantSku": "DRN124",
+          "targetMerchantSku": "DRN124",
+          "options": {
+            "Color": "Brown",
+            "Size": "S",
+            "Fabric": "Cotton"
+          }
+        },
+        {
+          "sourceVariantId": "43802239303770",
+          "targetVariantId": "053232e9-d920-4018-a9f1-af0db9a2b910",
+          "sourceMerchantSku": "DRN125",
+          "targetMerchantSku": "DRN125",
+          "options": {
+            "Color": "Brown",
+            "Size": "M",
+            "Fabric": "Cotton"
+          }
+        },
+        {
+          "sourceVariantId": "43802239336538",
+          "targetVariantId": "2e2cb7b4-50c9-422b-8984-45dfad5849e1",
+          "sourceMerchantSku": "DRN123",
+          "targetMerchantSku": "DRN123",
+          "options": {
+            "Color": "Brown",
+            "Size": "L",
+            "Fabric": "Cotton"
+          }
+        },
+        {
+          "sourceVariantId": "43802239369306",
+          "targetVariantId": "b19b4f7a-6b8b-4e98-8060-24bd5b0ccc4c",
+          "sourceMerchantSku": "DRN126",
+          "targetMerchantSku": "DRN126",
+          "options": {
+            "Color": "Brown",
+            "Size": "XL",
+            "Fabric": "Cotton"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "41430690922586",
+          "targetMediaId": "94a253b8-09d8-4f3f-891d-940753331125",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/ChatGPTImageAug6_2026_11_02_59AM.png?v=1786205390"
+        },
+        {
+          "sourceImageId": "41430690988122",
+          "targetMediaId": "f4d4386b-dad4-41a3-aacd-420bb67b65f2",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/ChatGPT_Image_Aug_6_2026_11_02_44_AM.png?v=1786205412"
+        },
+        {
+          "sourceImageId": "41430691020890",
+          "targetMediaId": "d98de2f2-3633-41f2-bfa9-81dee01e3887",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/ChatGPT_Image_Aug_6_2026_11_02_52_AM.png?v=1786205413"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "8059023818842",
+      "targetProductId": "b7d8bd74-6858-4d40-a9a9-5a68ff0caf6f",
+      "title": "Premium Black Baggy Trouser",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "43802215743578",
+          "targetVariantId": "7834c9ff-ee43-4f4b-a47f-c0354ff258cc",
+          "sourceMerchantSku": "BRU1234",
+          "targetMerchantSku": "BRU1234",
+          "options": {
+            "Color": "Black",
+            "Size": "S",
+            "Fabric": "Cotton"
+          }
+        },
+        {
+          "sourceVariantId": "43802215776346",
+          "targetVariantId": "3ffc92f8-f737-4f58-b8a8-bf0273f77b1e",
+          "sourceMerchantSku": "BRU1235",
+          "targetMerchantSku": "BRU1235",
+          "options": {
+            "Color": "Black",
+            "Size": "M",
+            "Fabric": "Cotton"
+          }
+        },
+        {
+          "sourceVariantId": "43802215809114",
+          "targetVariantId": "05e393b4-0c2e-4c9f-b593-97f9db061fc9",
+          "sourceMerchantSku": "BRU1236",
+          "targetMerchantSku": "BRU1236",
+          "options": {
+            "Color": "Black",
+            "Size": "L",
+            "Fabric": "Cotton"
+          }
+        },
+        {
+          "sourceVariantId": "43802215841882",
+          "targetVariantId": "753cdc96-b3ee-4c81-ab9a-0697581f2717",
+          "sourceMerchantSku": "BRU1237",
+          "targetMerchantSku": "BRU1237",
+          "options": {
+            "Color": "Black",
+            "Size": "XL",
+            "Fabric": "Cotton"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "41430636855386",
+          "targetMediaId": "327ac532-bc1a-4dfc-a08d-7be1dd22e8de",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/ChatGPTImageAug6_2026_10_40_02AM_1.png?v=1786204121"
+        },
+        {
+          "sourceImageId": "41430674538586",
+          "targetMediaId": "1e4216d4-1a49-48cb-abab-a04a9b77f711",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/ripplers_black_trousers_website_1365x2048_7fc4d03f-5ff1-48c7-bde6-0eb1b634e3d0.png?v=1786204856"
+        },
+        {
+          "sourceImageId": "41430637936730",
+          "targetMediaId": "fc9987d0-9d8c-4bee-b787-aea6fbd49fa9",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/ChatGPT_Image_Aug_6_2026_10_44_43_AM.png?v=1786204145"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "8059015659610",
+      "targetProductId": "fdab203d-d1d0-444d-a403-2a611600597b",
+      "title": "Premium Brown Baggy Trouser",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "43802190938202",
+          "targetVariantId": "232a611f-5751-460f-8223-82e5d64d407c",
+          "sourceMerchantSku": "Brow345",
+          "targetMerchantSku": "BROW345",
+          "options": {
+            "Color": "Brown",
+            "Fabric": "Cotton",
+            "Size": "S"
+          }
+        },
+        {
+          "sourceVariantId": "43802190970970",
+          "targetVariantId": "17976c2d-cae0-4275-aa9c-6fcff8444144",
+          "sourceMerchantSku": "Brow346",
+          "targetMerchantSku": "BROW346",
+          "options": {
+            "Color": "Brown",
+            "Fabric": "Cotton",
+            "Size": "L"
+          }
+        },
+        {
+          "sourceVariantId": "43802191003738",
+          "targetVariantId": "c62c3e0f-38ae-448f-a0a7-4e0da20013ab",
+          "sourceMerchantSku": "Brow347",
+          "targetMerchantSku": "BROW347",
+          "options": {
+            "Color": "Brown",
+            "Fabric": "Cotton",
+            "Size": "M"
+          }
+        },
+        {
+          "sourceVariantId": "43802191036506",
+          "targetVariantId": "b70f1054-697a-4bde-b914-4f604ad618d4",
+          "sourceMerchantSku": "Brow348",
+          "targetMerchantSku": "BROW348",
+          "options": {
+            "Color": "Brown",
+            "Fabric": "Cotton",
+            "Size": "XL"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "41430609559642",
+          "targetMediaId": "04e7e39b-b675-4d10-92c7-ed4c38d0cff7",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/ChatGPTImageAug6_2026_10_57_05AM.png?v=1786203763"
+        },
+        {
+          "sourceImageId": "41430609526874",
+          "targetMediaId": "bc73b063-f734-4263-a866-82dad6f8d479",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/ChatGPTImageAug6_2026_10_56_45AM.png?v=1786203763"
+        },
+        {
+          "sourceImageId": "41430609494106",
+          "targetMediaId": "ca69d151-ea52-4c91-bdac-f11959c6ab68",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/ChatGPTImageAug6_2026_10_56_30AM.png?v=1786203763"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7904513851482",
+      "targetProductId": "92ebe964-e56a-4cf9-be7a-ae61b18f3794",
+      "title": "PREMIUM OVERSIZED T-SHIRT FOR WOMEN",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "43366367002714",
+          "targetVariantId": "b3268ae4-37f3-4d5f-8b24-90ee5510cbef",
+          "sourceMerchantSku": "PIK444",
+          "targetMerchantSku": "PIK444",
+          "options": {
+            "Color": "Pink",
+            "Size": "S",
+            "Fabric": "Cotton"
+          }
+        },
+        {
+          "sourceVariantId": "43366367035482",
+          "targetVariantId": "9c8c210f-47a7-42d6-a022-77284c744d7e",
+          "sourceMerchantSku": "PIK445",
+          "targetMerchantSku": "PIK445",
+          "options": {
+            "Color": "Pink",
+            "Size": "M",
+            "Fabric": "Cotton"
+          }
+        },
+        {
+          "sourceVariantId": "43366367068250",
+          "targetVariantId": "fac16de2-377c-4f23-972a-74ca56cea4d3",
+          "sourceMerchantSku": "PIK446",
+          "targetMerchantSku": "PIK446",
+          "options": {
+            "Color": "Pink",
+            "Size": "L",
+            "Fabric": "Cotton"
+          }
+        },
+        {
+          "sourceVariantId": "43366367101018",
+          "targetVariantId": "46224202-4bf2-4bcb-92fe-ae0e3bd09856",
+          "sourceMerchantSku": "PIK447",
+          "targetMerchantSku": "PIK447",
+          "options": {
+            "Color": "Pink",
+            "Size": "XL",
+            "Fabric": "Cotton"
+          }
+        },
+        {
+          "sourceVariantId": "43366367133786",
+          "targetVariantId": "11e6aba6-3a78-4672-ad77-cbff916bc48a",
+          "sourceMerchantSku": "PIK448",
+          "targetMerchantSku": "PIK448",
+          "options": {
+            "Color": "Floral",
+            "Size": "S",
+            "Fabric": "Cotton"
+          }
+        },
+        {
+          "sourceVariantId": "43366367166554",
+          "targetVariantId": "338477ad-5836-4378-bfe5-23247c15b2b7",
+          "sourceMerchantSku": "PIK449",
+          "targetMerchantSku": "PIK449",
+          "options": {
+            "Color": "Floral",
+            "Size": "M",
+            "Fabric": "Cotton"
+          }
+        },
+        {
+          "sourceVariantId": "43366367199322",
+          "targetVariantId": "93b809dc-a7c3-4a5d-af47-f59af8e223df",
+          "sourceMerchantSku": "PIK450",
+          "targetMerchantSku": "PIK450",
+          "options": {
+            "Color": "Floral",
+            "Size": "L",
+            "Fabric": "Cotton"
+          }
+        },
+        {
+          "sourceVariantId": "43366367232090",
+          "targetVariantId": "2810c22f-8462-409f-9b44-0f64924e9be4",
+          "sourceMerchantSku": "PIK451",
+          "targetMerchantSku": "PIK451",
+          "options": {
+            "Color": "Floral",
+            "Size": "XL",
+            "Fabric": "Cotton"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "40183061348442",
+          "targetMediaId": "01da0f62-b40d-438f-b95b-c41301b6da6f",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/WhatsApp_Image_2026-05-09_at_6.12.57_PM_1.jpg?v=1778332453"
+        },
+        {
+          "sourceImageId": "40183004463194",
+          "targetMediaId": "fec0f718-1419-4678-927a-0c350e951145",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/ChatGPTImageMay8_2026_11_53_07AM.png?v=1778332325"
+        },
+        {
+          "sourceImageId": "40183061315674",
+          "targetMediaId": "b88de78d-e3e8-46bb-8f80-2c2b8bb6a74f",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/WhatsApp_Image_2026-05-09_at_6.13.31_PM.jpg?v=1778332453"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7904494649434",
+      "targetProductId": "de7d8afd-9249-4bfc-a8e4-0834c750bbea",
+      "title": "PREMIUM BLACK BAGGY TROUSER",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "43792440295514",
+          "targetVariantId": "acc70ee5-d11f-4bf2-a82b-496fdc52f96f",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {
+            "Color": "Black",
+            "Size": "S",
+            "Fabric": "Cotton"
+          }
+        },
+        {
+          "sourceVariantId": "43792440328282",
+          "targetVariantId": "490316c8-6094-4e64-a228-7d2eef5fe39d",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {
+            "Color": "Black",
+            "Size": "M",
+            "Fabric": "Cotton"
+          }
+        },
+        {
+          "sourceVariantId": "43792440361050",
+          "targetVariantId": "dfc4e7b4-6177-4add-8492-2c9e725cadb7",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {
+            "Color": "Black",
+            "Size": "L",
+            "Fabric": "Cotton"
+          }
+        },
+        {
+          "sourceVariantId": "43792440393818",
+          "targetVariantId": "71f70179-72f7-4ef8-99bc-a6bad4f203da",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {
+            "Color": "Black",
+            "Size": "XL",
+            "Fabric": "Cotton"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "40182872539226",
+          "targetMediaId": "7bfc57f4-63cc-4b54-a6b0-3c2c8f3d3b4b",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/ChatGPTImageMay9_2026_01_26_09AM_5d3b7e8a-f308-474a-a13f-dad578778588.png?v=1778330765"
+        },
+        {
+          "sourceImageId": "40182872571994",
+          "targetMediaId": "e2269fe1-41f4-4c8a-80a0-0f1a494ae94c",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/ChatGPTImageMay9_2026_01_27_59AM_96352d18-2da3-4862-9e74-c82f84b876b1.png?v=1778330765"
+        },
+        {
+          "sourceImageId": "40182872604762",
+          "targetMediaId": "cfd98f7e-f9f4-4110-9760-33acbd1320b1",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/ChatGPTImageMay9_2026_01_30_01AM_e2cfd786-2e91-469b-85c3-f729a61c14b5.png?v=1778330765"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7904494190682",
+      "targetProductId": "020c4f9a-ecd2-4ec5-af40-52d07c4ae80f",
+      "title": "PREMIUM OFF-WHITE BAGGY TROUSER",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "43366390366298",
+          "targetVariantId": "13194bd7-9664-4629-821c-3da4cb489d15",
+          "sourceMerchantSku": "WHY6753",
+          "targetMerchantSku": "WHY6753",
+          "options": {
+            "Color": "White",
+            "Size": "S",
+            "Fabric": "Cotton"
+          }
+        },
+        {
+          "sourceVariantId": "43366390399066",
+          "targetVariantId": "7550f41c-9e3a-4a08-9123-9bd4cd5fb406",
+          "sourceMerchantSku": "WHY6754",
+          "targetMerchantSku": "WHY6754",
+          "options": {
+            "Color": "White",
+            "Size": "M",
+            "Fabric": "Cotton"
+          }
+        },
+        {
+          "sourceVariantId": "43366390431834",
+          "targetVariantId": "a7a78b03-2d46-4f41-85cb-6b213cb337e6",
+          "sourceMerchantSku": "WHY6755",
+          "targetMerchantSku": "WHY6755",
+          "options": {
+            "Color": "White",
+            "Size": "L",
+            "Fabric": "Cotton"
+          }
+        },
+        {
+          "sourceVariantId": "43366390464602",
+          "targetVariantId": "3dc8f388-09a8-48b4-8a6d-538fb7157ea2",
+          "sourceMerchantSku": "WHY6756",
+          "targetMerchantSku": "WHY6756",
+          "options": {
+            "Color": "White",
+            "Size": "XL",
+            "Fabric": "Cotton"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "40182851600474",
+          "targetMediaId": "1db30f8c-6cf2-4f5b-b73a-d8bc24a1e126",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/ChatGPTImageMay9_2026_01_13_57AM.png?v=1778330178"
+        },
+        {
+          "sourceImageId": "40182852943962",
+          "targetMediaId": "84ca37bf-b7c6-429f-9e36-7690049bca9d",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/ChatGPT_Image_May_9_2026_01_21_14_AM.png?v=1778330227"
+        },
+        {
+          "sourceImageId": "40182854418522",
+          "targetMediaId": "6e1238fb-1fd1-4064-836b-49854d50b797",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/WhatsApp_Image_2026-05-09_at_5.37.39_PM.jpg?v=1778330280"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7904493863002",
+      "targetProductId": "d5e24ab5-c8c9-455b-8358-1e416cd57210",
+      "title": "PREMIUM BLACK OVERSIZED T-SHIRT",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "43366397083738",
+          "targetVariantId": "d0452c13-f4fd-418b-bb37-c0bec51746d5",
+          "sourceMerchantSku": "blk5678",
+          "targetMerchantSku": "BLK5678",
+          "options": {
+            "Color": "Black",
+            "Size": "S",
+            "Fabric": "Cotton"
+          }
+        },
+        {
+          "sourceVariantId": "43366397116506",
+          "targetVariantId": "abf32cf8-3b1d-4510-a634-6065ea9a353a",
+          "sourceMerchantSku": "blk5679",
+          "targetMerchantSku": "BLK5679",
+          "options": {
+            "Color": "Black",
+            "Size": "M",
+            "Fabric": "Cotton"
+          }
+        },
+        {
+          "sourceVariantId": "43366397149274",
+          "targetVariantId": "b9539e52-66b9-4abc-b95f-683f358efc17",
+          "sourceMerchantSku": "blk5680",
+          "targetMerchantSku": "BLK5680",
+          "options": {
+            "Color": "Black",
+            "Size": "L",
+            "Fabric": "Cotton"
+          }
+        },
+        {
+          "sourceVariantId": "43366397182042",
+          "targetVariantId": "4697ac29-8342-4e09-97c2-6046e5fbe629",
+          "sourceMerchantSku": "blk5681",
+          "targetMerchantSku": "BLK5681",
+          "options": {
+            "Color": "Black",
+            "Size": "XL",
+            "Fabric": "Cotton"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "40182841049178",
+          "targetMediaId": "5414093f-1dc2-4eea-bc66-f6be747abe2a",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/ChatGPTImageMay9_2026_01_53_03AM.png?v=1778329934"
+        },
+        {
+          "sourceImageId": "40182841081946",
+          "targetMediaId": "bffd20ff-3042-4772-b1a6-f4c1c0c6b864",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/ChatGPTImageMay9_2026_01_51_12AM.png?v=1778329934"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7904477085786",
+      "targetProductId": "4644d24e-6d0d-4576-b9d4-d263ea77eeb1",
+      "title": "NAVY OVERSIZED T-SHIRT",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "43366401638490",
+          "targetVariantId": "dcf1f295-3247-4cdc-a9d8-0d970bfb37f0",
+          "sourceMerchantSku": "BLU345",
+          "targetMerchantSku": "BLU345",
+          "options": {
+            "Color": "Navy",
+            "Size": "S",
+            "Fabric": "Cotton"
+          }
+        },
+        {
+          "sourceVariantId": "43366401671258",
+          "targetVariantId": "4f658622-5e58-4a15-b52d-f320e1dcafb6",
+          "sourceMerchantSku": "BLU346",
+          "targetMerchantSku": "BLU346",
+          "options": {
+            "Color": "Navy",
+            "Size": "M",
+            "Fabric": "Cotton"
+          }
+        },
+        {
+          "sourceVariantId": "43366401704026",
+          "targetVariantId": "0d03aaaa-f90e-4e79-8fe1-0f80bb5c89f5",
+          "sourceMerchantSku": "BLU347",
+          "targetMerchantSku": "BLU347",
+          "options": {
+            "Color": "Navy",
+            "Size": "L",
+            "Fabric": "Cotton"
+          }
+        },
+        {
+          "sourceVariantId": "43366401736794",
+          "targetVariantId": "2eeb8966-42d0-441b-bc0a-0ebc5a3f5bd0",
+          "sourceMerchantSku": "BLU348",
+          "targetMerchantSku": "BLU348",
+          "options": {
+            "Color": "Navy",
+            "Size": "XL",
+            "Fabric": "Cotton"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "40182722265178",
+          "targetMediaId": "6f70e4af-6c9b-426a-859a-cb4a6cedb84f",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/ChatGPTImageMay9_2026_01_49_08AM.png?v=1778329657"
+        },
+        {
+          "sourceImageId": "40182722199642",
+          "targetMediaId": "ea9710c7-a6ae-4804-92c9-ba613ce72e58",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/ChatGPTImageMay9_2026_01_46_59AM.png?v=1778329657"
+        },
+        {
+          "sourceImageId": "40182722232410",
+          "targetMediaId": "f3c13986-6e7d-4bda-8d3f-80ba81d3a6ff",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/ChatGPTImageMay9_2026_01_43_13AM.png?v=1778329657"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7904476561498",
+      "targetProductId": "94cdb90e-47fe-4a26-8d8a-0e4c6484cb1f",
+      "title": "SIGNATURE EDITION Baggy T-shirt",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "43366401900634",
+          "targetVariantId": "01bec84c-20d3-4337-bab5-22dbbdb90882",
+          "sourceMerchantSku": "WHT444",
+          "targetMerchantSku": "WHT444",
+          "options": {
+            "Color": "White",
+            "Size": "S",
+            "Fabric": "Cotton"
+          }
+        },
+        {
+          "sourceVariantId": "43366401933402",
+          "targetVariantId": "2150b778-e88f-4d47-971d-cc93107f0fb1",
+          "sourceMerchantSku": "WHT445",
+          "targetMerchantSku": "WHT445",
+          "options": {
+            "Color": "White",
+            "Size": "M",
+            "Fabric": "Cotton"
+          }
+        },
+        {
+          "sourceVariantId": "43366401966170",
+          "targetVariantId": "fcb75221-ea44-4d3a-9044-c66b2912d167",
+          "sourceMerchantSku": "WHT446",
+          "targetMerchantSku": "WHT446",
+          "options": {
+            "Color": "White",
+            "Size": "L",
+            "Fabric": "Cotton"
+          }
+        },
+        {
+          "sourceVariantId": "43366401998938",
+          "targetVariantId": "a4261935-2e8d-4273-848b-8925d7752e56",
+          "sourceMerchantSku": "WHT447",
+          "targetMerchantSku": "WHT447",
+          "options": {
+            "Color": "White",
+            "Size": "XL",
+            "Fabric": "Cotton"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "40182637723738",
+          "targetMediaId": "2c581dd9-0211-471f-8991-ffec647ec96f",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/ChatGPTImageMay9_2026_04_28_01AM.png?v=1778328740"
+        },
+        {
+          "sourceImageId": "40182637756506",
+          "targetMediaId": "55d2d2e2-ffd1-4808-9e2c-9a2c73d2ef56",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/ChatGPTImageMay9_2026_01_35_31AM.png?v=1778328740"
+        },
+        {
+          "sourceImageId": "40182637789274",
+          "targetMediaId": "fbf4edd1-b66d-4f7f-b529-996890f9b929",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/ChatGPTImageMay9_2026_01_40_40AM.png?v=1778328739"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7806247436378",
+      "targetProductId": "082a5311-519a-4a94-bb9b-ae918d66011f",
+      "title": "Black Premium Knitted Polo",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "43005631889498",
+          "targetVariantId": "53bf3ac6-8593-478e-b2ce-fade4651b686",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "S"
+          }
+        },
+        {
+          "sourceVariantId": "43005631922266",
+          "targetVariantId": "07246f69-bc47-4345-9001-0742827673ff",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "M"
+          }
+        },
+        {
+          "sourceVariantId": "43005631955034",
+          "targetVariantId": "27410590-71aa-49e4-b117-6631f4faf259",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "L"
+          }
+        },
+        {
+          "sourceVariantId": "43005631987802",
+          "targetVariantId": "a331f310-423e-40a6-bd01-d0307748b5a9",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "XL"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "39271081934938",
+          "targetMediaId": "1896ebd3-7877-4956-b10b-ebb4244e5ce8",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/66.jpg?v=1772829129"
+        },
+        {
+          "sourceImageId": "39271081967706",
+          "targetMediaId": "5e9367bc-3cc5-4b8b-b41e-fe927e30c3b7",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/55.png?v=1772829129"
+        },
+        {
+          "sourceImageId": "39271082000474",
+          "targetMediaId": "607268cc-3418-4bda-a351-aa52e2c0c03e",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_8314.png?v=1772829129"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7806244290650",
+      "targetProductId": "359e5ba2-3bfe-479d-afb6-9c1700c8ebb7",
+      "title": "Off white Premium Knitted Polo",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "43005619667034",
+          "targetVariantId": "ee93f4cc-dfd5-4285-85c0-f646aed8edc5",
+          "sourceMerchantSku": "WHTPO3",
+          "targetMerchantSku": "WHTPO3",
+          "options": {
+            "Size": "S"
+          }
+        },
+        {
+          "sourceVariantId": "43005619699802",
+          "targetVariantId": "5390599f-a5ab-4617-b650-71302cee8555",
+          "sourceMerchantSku": "WHTPO4",
+          "targetMerchantSku": "WHTPO4",
+          "options": {
+            "Size": "M"
+          }
+        },
+        {
+          "sourceVariantId": "43005619732570",
+          "targetVariantId": "0528718e-3f00-4715-a382-38ae8e33a260",
+          "sourceMerchantSku": "WHTPO5",
+          "targetMerchantSku": "WHTPO5",
+          "options": {
+            "Size": "L"
+          }
+        },
+        {
+          "sourceVariantId": "43005619765338",
+          "targetVariantId": "e2f16739-6649-4cee-8cf4-16d3d0f755b4",
+          "sourceMerchantSku": "WHTPO6",
+          "targetMerchantSku": "WHTPO6",
+          "options": {
+            "Size": "XL"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "39271092486234",
+          "targetMediaId": "ab3e54ca-301f-431b-bb62-836d4aae1355",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/55.jpg?v=1772829405"
+        },
+        {
+          "sourceImageId": "39271092453466",
+          "targetMediaId": "5313abe8-7833-403a-b9cd-fddd1ddf4726",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/rr.jpg?v=1772829405"
+        },
+        {
+          "sourceImageId": "39224366956634",
+          "targetMediaId": "d119f950-89b4-4184-8164-b799ba8f57a9",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_8251_JPG.webp?v=1772829405"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7806238523482",
+      "targetProductId": "2bb9c8d9-f7f2-4889-ac91-43b35af40141",
+      "title": "Camel Premium Knitted Polo",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "43005597778010",
+          "targetVariantId": "d102821c-f7ad-4fd1-89af-add8157a3f38",
+          "sourceMerchantSku": "CMLPOL6",
+          "targetMerchantSku": "CMLPOL6",
+          "options": {
+            "Color": "Gold",
+            "Size": "S"
+          }
+        },
+        {
+          "sourceVariantId": "43005597810778",
+          "targetVariantId": "84885579-c8d6-4910-a602-0c06369a817e",
+          "sourceMerchantSku": "CMLPOL7",
+          "targetMerchantSku": "CMLPOL7",
+          "options": {
+            "Color": "Gold",
+            "Size": "M"
+          }
+        },
+        {
+          "sourceVariantId": "43005597843546",
+          "targetVariantId": "198f4734-8929-4f2a-9119-8174cdf14c46",
+          "sourceMerchantSku": "CMLPOL8",
+          "targetMerchantSku": "CMLPOL8",
+          "options": {
+            "Color": "Gold",
+            "Size": "L"
+          }
+        },
+        {
+          "sourceVariantId": "43005597876314",
+          "targetVariantId": "c9e996f7-ee46-431d-b917-f7e24b995cfd",
+          "sourceMerchantSku": "CMLPOL9",
+          "targetMerchantSku": "CMLPOL9",
+          "options": {
+            "Color": "Gold",
+            "Size": "XL"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "39271076135002",
+          "targetMediaId": "a80ed6c6-fdc4-4620-998e-cb5f210533ef",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/1_1.jpg?v=1772828537"
+        },
+        {
+          "sourceImageId": "39271078232154",
+          "targetMediaId": "da4a074c-5583-4fa1-95f9-0463e42f2dab",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/444.jpg?v=1772828736"
+        },
+        {
+          "sourceImageId": "39224364040282",
+          "targetMediaId": "3a5aa257-0de1-4158-b8b4-f4dc9a3857de",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_8269_JPG.webp?v=1772828736"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7700267106394",
+      "targetProductId": "5158e2aa-3827-4e65-a67e-c625f2629db4",
+      "title": "Silver Grey Premium Trouser",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42658464170074",
+          "targetVariantId": "2d4453fb-f2bd-4a92-8f57-425e7babfa8c",
+          "sourceMerchantSku": "TRVGRY21",
+          "targetMerchantSku": "TRVGRY21",
+          "options": {
+            "Size": "S"
+          }
+        },
+        {
+          "sourceVariantId": "42658464202842",
+          "targetVariantId": "c1994473-f21c-489d-81c5-ba6e4dfa870d",
+          "sourceMerchantSku": "TRVGRY22",
+          "targetMerchantSku": "TRVGRY22",
+          "options": {
+            "Size": "M"
+          }
+        },
+        {
+          "sourceVariantId": "42658464235610",
+          "targetVariantId": "8c931d09-e130-4a18-b647-7cc919b62bf9",
+          "sourceMerchantSku": "TRVGRY23",
+          "targetMerchantSku": "TRVGRY23",
+          "options": {
+            "Size": "L"
+          }
+        },
+        {
+          "sourceVariantId": "42658464268378",
+          "targetVariantId": "fe8cacd7-cdf3-479e-a5ba-3536906df041",
+          "sourceMerchantSku": "TRVGRY24",
+          "targetMerchantSku": "TRVGRY24",
+          "options": {
+            "Size": "XL"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "37791019696218",
+          "targetMediaId": "53be66e9-f046-4703-bf66-6804e12347ac",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/Untitleddesign_6.png?v=1765607011"
+        },
+        {
+          "sourceImageId": "37791020023898",
+          "targetMediaId": "931f3117-3605-442e-b867-389af53f104f",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/DSC03341.jpg?v=1765607046"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7679140200538",
+      "targetProductId": "4b0742b4-5c05-4dcc-8c37-f264ea29d67f",
+      "title": "Dragon Printed Hoodie - Black",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42595635527770",
+          "targetVariantId": "3a044f96-61d4-497d-98ef-bc8b9bae8528",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "S"
+          }
+        },
+        {
+          "sourceVariantId": "42595635560538",
+          "targetVariantId": "9f32e7bc-6fda-4cfb-b3a6-4e39115e37d0",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "M"
+          }
+        },
+        {
+          "sourceVariantId": "42595635593306",
+          "targetVariantId": "0de4622f-f151-4c05-b126-4f90e98e41e7",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "L"
+          }
+        },
+        {
+          "sourceVariantId": "42595635626074",
+          "targetVariantId": "6e6b0acf-ae68-4093-994c-a9dd060cc6b1",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "XL"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "37275804401754",
+          "targetMediaId": "270d3fdf-ee21-41d1-84d3-2e523e15069a",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/6_b1d1aae1-a9c5-4933-ac70-a1fb825ae2ca.jpg?v=1763885798"
+        },
+        {
+          "sourceImageId": "37275808268378",
+          "targetMediaId": "3e6f748b-3348-4f2a-8bb0-b6bb85b876bf",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/7_f51bcefc-b8c2-401f-972f-a141869e207c.jpg?v=1763885824"
+        },
+        {
+          "sourceImageId": "37275618115674",
+          "targetMediaId": "4815538d-d1f1-48d3-9c29-c609760bfbb3",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/7_69bec1d1-ce29-4c85-b82a-c101ae6bfe6f.jpg?v=1763884369"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7681315045466",
+      "targetProductId": "e3033e83-8e73-4659-97db-021edb4e6797",
+      "title": "Flag Green Premium Hoodie",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42591446728794",
+          "targetVariantId": "7f15f38b-b1d6-4e80-a9cb-061591f16d99",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "S"
+          }
+        },
+        {
+          "sourceVariantId": "42591446761562",
+          "targetVariantId": "ccb8cee7-0e92-4a34-8b82-f891d594c9d3",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "M"
+          }
+        },
+        {
+          "sourceVariantId": "42591446794330",
+          "targetVariantId": "301e7564-288e-45bf-a830-e623c7415a07",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "L"
+          }
+        },
+        {
+          "sourceVariantId": "42591446827098",
+          "targetVariantId": "8dd597d6-58d1-4b19-80ba-5795bca68cd2",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "XL"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "37349768134746",
+          "targetMediaId": "e6222b35-2ede-4389-ad20-ec6241c5ff01",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/6_6618e67d-8d5c-41f0-9b7f-47b2ee378556.jpg?v=1764090710"
+        },
+        {
+          "sourceImageId": "37349770952794",
+          "targetMediaId": "d9bf62a1-38de-46cd-ad73-c30c4fbc0485",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/DSC03648.jpg?v=1764090842"
+        },
+        {
+          "sourceImageId": "37349770887258",
+          "targetMediaId": "24943420-86c5-4994-a807-04d931354a65",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/DSC03630.jpg?v=1764090841"
+        },
+        {
+          "sourceImageId": "37349768101978",
+          "targetMediaId": "f0f0403d-a9ae-445b-9777-061d41d85c1b",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/1_44b9ae69-ab5a-4181-ab07-0cca62a03721.jpg?v=1764090710"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7681308721242",
+      "targetProductId": "1f954363-a768-48e0-8907-de149dde6a2a",
+      "title": "Sky Blue Premium Hoodie",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42591439716442",
+          "targetVariantId": "cdaa9f2e-19d8-4e6c-a3c4-b8bab3790a29",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "S"
+          }
+        },
+        {
+          "sourceVariantId": "42591439749210",
+          "targetVariantId": "605d88d1-4339-48a4-ba07-4b7deff552e7",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "M"
+          }
+        },
+        {
+          "sourceVariantId": "42591439781978",
+          "targetVariantId": "d9b060ef-a61f-4f6e-b883-76801d29e2dc",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "L"
+          }
+        },
+        {
+          "sourceVariantId": "42591439814746",
+          "targetVariantId": "22c3c8e9-916d-4cf5-97ac-0b90504f8a62",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "XL"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "37349761155162",
+          "targetMediaId": "61772e00-136a-49d4-b974-dcf6b6c442cd",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/5_0cb0e97a-92e8-4a19-908e-dead27a54f6c.jpg?v=1764091044"
+        },
+        {
+          "sourceImageId": "37349761187930",
+          "targetMediaId": "590a7f26-f96b-40ff-83ee-03f9209376a5",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/7_6b94bda8-37bd-4a7c-95ca-2df145b14e90.jpg?v=1764091044"
+        },
+        {
+          "sourceImageId": "37349762138202",
+          "targetMediaId": "757f96e0-9e7d-499f-8349-6674838f69b8",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/3_acd35b91-ee6f-48e2-b322-f5fcf0e746e2.jpg?v=1764090503"
+        },
+        {
+          "sourceImageId": "37349776654426",
+          "targetMediaId": "60009349-c527-477b-b20d-488b765f923f",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/DSC03533.jpg?v=1764091070"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7679140233306",
+      "targetProductId": "6460f64b-b5e6-4f4e-9fcf-d17633695231",
+      "title": "Dragon Printed Hoodie - Brown",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42595638870106",
+          "targetVariantId": "4c804d5f-2b3c-4127-bf58-ae316795ce01",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "S"
+          }
+        },
+        {
+          "sourceVariantId": "42595638902874",
+          "targetVariantId": "f8f6a586-561c-4008-8e01-ccf17b486c9a",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "M"
+          }
+        },
+        {
+          "sourceVariantId": "42595638935642",
+          "targetVariantId": "38b75836-7470-41ce-a8f1-5528566f5800",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "L"
+          }
+        },
+        {
+          "sourceVariantId": "42595638968410",
+          "targetVariantId": "944daaac-4bd3-46e6-bee5-7b04a7bc4e21",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "XL"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "37349760499802",
+          "targetMediaId": "41a0afa4-e2eb-4449-8f6e-ab9afcf35b19",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/3_548c98ea-a6f9-4a2f-86fc-aa18f3c6798a.jpg?v=1764090457"
+        },
+        {
+          "sourceImageId": "37349760532570",
+          "targetMediaId": "fb996ad8-8aee-4ac3-9fe6-5d742aaef271",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/4_5dd06bb5-c4a0-4a25-a90a-036002d450ed.jpg?v=1764090458"
+        },
+        {
+          "sourceImageId": "37349760565338",
+          "targetMediaId": "2affef40-0133-4bca-acae-c9fd4406bd48",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/7_4b5dd651-4425-4cfb-9bbf-9560be3062ce.jpg?v=1764090457"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7679136956506",
+      "targetProductId": "e3d65822-0502-4567-914a-2bac8e8905dd",
+      "title": "Shining Heart Premium Hoodie",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42585687425114",
+          "targetVariantId": "02872490-8977-4b47-89b8-e52bc0d639cc",
+          "sourceMerchantSku": "BPL213",
+          "targetMerchantSku": "BPL213",
+          "options": {
+            "Size": "S"
+          }
+        },
+        {
+          "sourceVariantId": "42585687457882",
+          "targetVariantId": "d58f9ecf-cc7d-4efd-b0af-d5a720d12d8b",
+          "sourceMerchantSku": "BPL214",
+          "targetMerchantSku": "BPL214",
+          "options": {
+            "Size": "M"
+          }
+        },
+        {
+          "sourceVariantId": "42585687490650",
+          "targetVariantId": "89ba4123-508f-4343-8b81-02d2e74f84d8",
+          "sourceMerchantSku": "BPL215",
+          "targetMerchantSku": "BPL215",
+          "options": {
+            "Size": "L"
+          }
+        },
+        {
+          "sourceVariantId": "42585687523418",
+          "targetVariantId": "b2a92867-7f71-4638-86e5-58d1fee9888a",
+          "sourceMerchantSku": "BPL216",
+          "targetMerchantSku": "BPL216",
+          "options": {
+            "Size": "XL"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "37275604025434",
+          "targetMediaId": "065e01de-bd7b-4e42-a520-be514bb9f2e6",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/4_38b1f146-a216-40f3-a476-9556bc09c5ba.jpg?v=1763884266"
+        },
+        {
+          "sourceImageId": "37275608416346",
+          "targetMediaId": "85cd2515-9595-4e46-a58d-798bc302017a",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/1_8faf1e49-c78a-4a67-b70e-59ae332ca385.jpg?v=1763884295"
+        },
+        {
+          "sourceImageId": "37275618115674",
+          "targetMediaId": "9d871447-fdf6-4457-85b4-367a18c38ec2",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/7_69bec1d1-ce29-4c85-b82a-c101ae6bfe6f.jpg?v=1763884369"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7679134138458",
+      "targetProductId": "e7e0ac26-3758-44e8-9e2c-2d664a51c86d",
+      "title": "Basic Grey Hoodie With Logo",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42585658753114",
+          "targetVariantId": "01fb909f-2fba-406b-b374-8175aedf5451",
+          "sourceMerchantSku": "GRU432",
+          "targetMerchantSku": "GRU432",
+          "options": {
+            "Size": "S"
+          }
+        },
+        {
+          "sourceVariantId": "42585658785882",
+          "targetVariantId": "e94ede66-3332-4b7c-8bc1-8ac2c14bb107",
+          "sourceMerchantSku": "GRU433",
+          "targetMerchantSku": "GRU433",
+          "options": {
+            "Size": "M"
+          }
+        },
+        {
+          "sourceVariantId": "42585658818650",
+          "targetVariantId": "2ff7280e-30c2-4534-ae75-cf86065ad96d",
+          "sourceMerchantSku": "GRU434",
+          "targetMerchantSku": "GRU434",
+          "options": {
+            "Size": "L"
+          }
+        },
+        {
+          "sourceVariantId": "42585658851418",
+          "targetVariantId": "edca5233-0478-47de-bb64-87797675269a",
+          "sourceMerchantSku": "GRU435",
+          "targetMerchantSku": "GRU435",
+          "options": {
+            "Size": "XL"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "37275420229722",
+          "targetMediaId": "a3bec944-3474-4c02-b777-09fbd59d3f8c",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/6_b603630d-2970-40eb-b284-5800def66b17.jpg?v=1764091143"
+        },
+        {
+          "sourceImageId": "37278084661338",
+          "targetMediaId": "d0d417d1-d9dc-4b31-a51b-db0ad7247722",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/3_45a4396d-8f5b-4dda-a6f3-72eb9f151e78.jpg?v=1764091143"
+        },
+        {
+          "sourceImageId": "37275423637594",
+          "targetMediaId": "4e8ab614-c48b-4a66-b97d-43fc1e1b5426",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/1_e1cdeaa5-2680-483d-b0d0-f7c10fe824bf.jpg?v=1763895409"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7679133483098",
+      "targetProductId": "22f80e33-2dd9-4dfc-bc7c-ef44f54cfbad",
+      "title": "Premium Trouser - Black",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42599807123546",
+          "targetVariantId": "ea64c523-b963-4e29-99e7-f4b74307de18",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "S"
+          }
+        },
+        {
+          "sourceVariantId": "42599807156314",
+          "targetVariantId": "c50851d7-ed11-49e3-9a36-e301e3b662fe",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "M"
+          }
+        },
+        {
+          "sourceVariantId": "42599807189082",
+          "targetVariantId": "9cdfaa06-19c0-433b-82cb-6f6933dbdf4d",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "L"
+          }
+        },
+        {
+          "sourceVariantId": "42599807221850",
+          "targetVariantId": "047a1694-c0fe-482d-8cce-193386466ee7",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "XL"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "43771784134746",
+          "targetMediaId": "4681b13d-80dd-4988-99ca-d4b70d4ed713",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/black-front-alternate_1.png?v=1794571476"
+        },
+        {
+          "sourceImageId": "43771784101978",
+          "targetMediaId": "45adf82b-f4ce-4763-bc80-83ddca73badb",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/black-back.png?v=1794571476"
+        },
+        {
+          "sourceImageId": "43771784167514",
+          "targetMediaId": "0ee8f498-056e-4749-b339-9765016e8a74",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/black-side.png?v=1794571476"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7679133155418",
+      "targetProductId": "cf038076-c1e2-46d3-81d1-bd92e61e6345",
+      "title": "Premium Trouser - Brown",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42585655115866",
+          "targetVariantId": "85ee69dc-0b1e-4516-a7c8-42a28b889bd0",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "S"
+          }
+        },
+        {
+          "sourceVariantId": "42585655148634",
+          "targetVariantId": "dd5af275-6c15-45c0-89c3-d711f8aae3b4",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "M"
+          }
+        },
+        {
+          "sourceVariantId": "42585655181402",
+          "targetVariantId": "b3daaede-b7af-4df8-af18-c2eb8c32ec0c",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "L"
+          }
+        },
+        {
+          "sourceVariantId": "42585655214170",
+          "targetVariantId": "aac08d8d-1f09-4ca1-a1ce-3f2f8e0f680f",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "XL"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "43771817558106",
+          "targetMediaId": "52a3a688-3502-401b-83dd-dd3577c75bdf",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/brown-front.png?v=1794571543"
+        },
+        {
+          "sourceImageId": "43771817525338",
+          "targetMediaId": "2f21d104-32b8-41ae-8381-77bd4b3677b2",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/brown-back.png?v=1794571543"
+        },
+        {
+          "sourceImageId": "43771817590874",
+          "targetMediaId": "cd14a96e-748e-4b79-93be-abe89bb4456d",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/brown-side.png?v=1794571543"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7679133057114",
+      "targetProductId": "f8689f68-3100-44ad-a8ea-1cf2d1763f20",
+      "title": "Premium Trouser - Green",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42585653182554",
+          "targetVariantId": "ee5d1053-e651-4477-b226-1e85d7470523",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "S"
+          }
+        },
+        {
+          "sourceVariantId": "42585653215322",
+          "targetVariantId": "6ad4449e-9ae5-4550-a98e-86edd0cdb3b7",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "M"
+          }
+        },
+        {
+          "sourceVariantId": "42585653248090",
+          "targetVariantId": "1d113ed7-56a4-4470-ae51-122178c446c2",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "L"
+          }
+        },
+        {
+          "sourceVariantId": "42585653280858",
+          "targetVariantId": "8f611b78-ad9c-492c-bb25-4f74cf227843",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "XL"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "43771886764122",
+          "targetMediaId": "fc17208f-c314-4373-8ace-e3f46853372c",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/green-front.png?v=1794571672"
+        },
+        {
+          "sourceImageId": "43771886731354",
+          "targetMediaId": "83ec6113-6311-49a9-8eea-18bc1a401300",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/green-back_1.png?v=1794571673"
+        },
+        {
+          "sourceImageId": "43771886796890",
+          "targetMediaId": "cea24b70-585e-469a-9f3c-773e71fc96bc",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/green-side.png?v=1794571672"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7679132958810",
+      "targetProductId": "a9ee786b-f432-478d-98f5-12f05970ea3d",
+      "title": "Premium Trouser - Sky",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42585652658266",
+          "targetVariantId": "a734042c-8e80-4b2b-bcdd-1b839e447f3a",
+          "sourceMerchantSku": "KTU2345",
+          "targetMerchantSku": "KTU2345",
+          "options": {
+            "Size": "S"
+          }
+        },
+        {
+          "sourceVariantId": "42585652691034",
+          "targetVariantId": "1c7abcb3-3c16-4873-a74a-5e6c8896df4d",
+          "sourceMerchantSku": "KTU2346",
+          "targetMerchantSku": "KTU2346",
+          "options": {
+            "Size": "M"
+          }
+        },
+        {
+          "sourceVariantId": "42585652723802",
+          "targetVariantId": "32ad17e4-0dce-4ec5-9177-bddd534459a5",
+          "sourceMerchantSku": "KTU2347",
+          "targetMerchantSku": "KTU2347",
+          "options": {
+            "Size": "L"
+          }
+        },
+        {
+          "sourceVariantId": "42585652756570",
+          "targetVariantId": "111b7486-c0e8-4854-b85e-f1c30edbfe43",
+          "sourceMerchantSku": "KTU2348",
+          "targetMerchantSku": "KTU2348",
+          "options": {
+            "Size": "XL"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "43771917992026",
+          "targetMediaId": "e0e91d50-404c-4bb0-bcff-f1f19704aec0",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/blue-front_jpg.jpg?v=1794571742"
+        },
+        {
+          "sourceImageId": "43771917959258",
+          "targetMediaId": "9b5ebeed-0f22-4044-9793-056b8cfc3cd0",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/blue-back_jpg.jpg?v=1794571742"
+        },
+        {
+          "sourceImageId": "43771918024794",
+          "targetMediaId": "57de654d-9d87-4886-92ee-f84fcf8ff5d2",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/blue-side_jpg.jpg?v=1794571743"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7678614929498",
+      "targetProductId": "e098da6a-326f-42da-af3e-c24432fa8290",
+      "title": "Premium Green Twinset",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42584643502170",
+          "targetVariantId": "2d8d23ff-230d-425e-9430-6d35f272a932",
+          "sourceMerchantSku": "GRN342",
+          "targetMerchantSku": "GRN342",
+          "options": {
+            "Size": "S"
+          }
+        },
+        {
+          "sourceVariantId": "42584643534938",
+          "targetVariantId": "ce3203a9-fcdc-47f4-8c7b-58a0e5c4386a",
+          "sourceMerchantSku": "GRN343",
+          "targetMerchantSku": "GRN343",
+          "options": {
+            "Size": "M"
+          }
+        },
+        {
+          "sourceVariantId": "42584643567706",
+          "targetVariantId": "9b0b3bd1-7deb-4063-b411-f2891539478f",
+          "sourceMerchantSku": "GRN344",
+          "targetMerchantSku": "GRN344",
+          "options": {
+            "Size": "L"
+          }
+        },
+        {
+          "sourceVariantId": "42584643600474",
+          "targetVariantId": "08cd0dbf-9040-4aa0-85a7-364020f8d1cd",
+          "sourceMerchantSku": "GRN345",
+          "targetMerchantSku": "GRN345",
+          "options": {
+            "Size": "XL"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "37250163343450",
+          "targetMediaId": "bb4ec557-a037-4ebb-bd1a-7a9f0d8e4245",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/3_dc79ad1f-20fa-4190-a5d8-15717cbadede.jpg?v=1763819886"
+        },
+        {
+          "sourceImageId": "37250163310682",
+          "targetMediaId": "616645cb-0161-49b1-ad69-44e6ed167189",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/2_114bf168-e88d-4d7b-9f13-dccef894a0f1.jpg?v=1763819886"
+        },
+        {
+          "sourceImageId": "37250163277914",
+          "targetMediaId": "0815b341-2e87-44d4-8380-abad87158e3f",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/1_f6687045-d8d2-4203-ab0c-a70ac92fecbb.jpg?v=1763819886"
+        },
+        {
+          "sourceImageId": "37250163540058",
+          "targetMediaId": "d62b126d-2c9d-4f44-a6ee-0e3362e93c7d",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/6_f617c0d2-905c-42c7-a45e-160d002eceb8.jpg?v=1763819903"
+        },
+        {
+          "sourceImageId": "37250163572826",
+          "targetMediaId": "af6f4403-3901-43f0-b5cc-aa62ce27691f",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/5_4822cd3a-a68a-4bcb-b749-84abcb54a3ca.jpg?v=1763819904"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7678606704730",
+      "targetProductId": "8ac1cfb8-82ec-4216-b5aa-622cb0a8e1c8",
+      "title": "Sky Premium Twinset",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42584634785882",
+          "targetVariantId": "6c8ec467-313c-4bba-88b1-2a22d14e4974",
+          "sourceMerchantSku": "BLU234",
+          "targetMerchantSku": "BLU234",
+          "options": {
+            "Size": "S"
+          }
+        },
+        {
+          "sourceVariantId": "42584634818650",
+          "targetVariantId": "0d26e4c9-fe61-4765-9398-8eac700fd2b2",
+          "sourceMerchantSku": "BLU235",
+          "targetMerchantSku": "BLU235",
+          "options": {
+            "Size": "M"
+          }
+        },
+        {
+          "sourceVariantId": "42584634851418",
+          "targetVariantId": "0af4b9f6-a0b5-49e7-8cdb-ccd99fe9f065",
+          "sourceMerchantSku": "BLU236",
+          "targetMerchantSku": "BLU236",
+          "options": {
+            "Size": "L"
+          }
+        },
+        {
+          "sourceVariantId": "42584634884186",
+          "targetVariantId": "c68d076d-2dab-4a02-9424-abc5a2e3b4dc",
+          "sourceMerchantSku": "BLU237",
+          "targetMerchantSku": "BLU237",
+          "options": {
+            "Size": "XL"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "37249971585114",
+          "targetMediaId": "a9ec45a7-6295-4d9d-8ae6-4fcdd869ac9b",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/1_94dcb0dd-1e2b-4503-b408-d448b680ac9d.jpg?v=1763818904"
+        },
+        {
+          "sourceImageId": "37249971617882",
+          "targetMediaId": "22bb873e-e6d4-400b-9e09-1dbf6109ab6a",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/2_9f71d57b-fbf2-4bb1-a454-e715f8e29eea.jpg?v=1763818904"
+        },
+        {
+          "sourceImageId": "37249971650650",
+          "targetMediaId": "6010e8f2-9309-423d-9d7a-677f9c894b2f",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/3_d28328dc-6f86-4eac-9085-6b436282de9e.jpg?v=1763818904"
+        },
+        {
+          "sourceImageId": "37249971683418",
+          "targetMediaId": "442064b5-b18e-45a7-8ae6-17d29f659b38",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/4_54e61de3-bbf3-4221-b7c8-e245a88917c7.jpg?v=1763818905"
+        },
+        {
+          "sourceImageId": "37249971716186",
+          "targetMediaId": "2e9768be-7e65-4f4e-b80b-fa0fa43dd1ed",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/6_4f028ac3-ffb1-4ce7-b30b-c5ff7a937832.jpg?v=1763818904"
+        },
+        {
+          "sourceImageId": "37249971748954",
+          "targetMediaId": "cdf1a73c-62fe-4a62-8895-a0ca6d6337ac",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/7_60509ebf-4d76-4138-80f7-e1deb5df6111.jpg?v=1763818904"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7678049124442",
+      "targetProductId": "da95566a-a792-41d0-b67a-f80902da9bf7",
+      "title": "Dragon Twinset - DARK Brown",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42583829381210",
+          "targetVariantId": "9e22c9c6-1bff-4943-909b-42ec484dd036",
+          "sourceMerchantSku": "BRO333",
+          "targetMerchantSku": "BRO333",
+          "options": {
+            "Size": "S"
+          }
+        },
+        {
+          "sourceVariantId": "42583829413978",
+          "targetVariantId": "eb4f495c-793f-47f6-aa23-6d0481146756",
+          "sourceMerchantSku": "BRO334",
+          "targetMerchantSku": "BRO334",
+          "options": {
+            "Size": "M"
+          }
+        },
+        {
+          "sourceVariantId": "42583829446746",
+          "targetVariantId": "037f1142-a2ed-4198-8728-a065b5c84c20",
+          "sourceMerchantSku": "BRO335",
+          "targetMerchantSku": "BRO335",
+          "options": {
+            "Size": "L"
+          }
+        },
+        {
+          "sourceVariantId": "42583829479514",
+          "targetVariantId": "311ca327-15c1-4a52-b7f8-32dfc00fadf6",
+          "sourceMerchantSku": "BRO336",
+          "targetMerchantSku": "BRO336",
+          "options": {
+            "Size": "XL"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "37248413794394",
+          "targetMediaId": "43bc763d-ff2b-479c-be9e-ea01e62e21d6",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/3_1a799bd9-bd58-4ed0-a8e3-2e2a6d0499e2.jpg?v=1763799652"
+        },
+        {
+          "sourceImageId": "37248413827162",
+          "targetMediaId": "a6d4188e-560a-4f42-965e-7c4bb44ea568",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/5_d99b5209-2489-455a-a0fc-5e5e45a427ba.jpg?v=1763799652"
+        },
+        {
+          "sourceImageId": "37248413859930",
+          "targetMediaId": "f2d60385-d62e-4451-9b15-4a4d9ca18282",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/6_80afa148-5120-46a1-bb3c-cda7e9758e9b.jpg?v=1763799652"
+        },
+        {
+          "sourceImageId": "37248413892698",
+          "targetMediaId": "fe4d487a-86bd-46e0-9c42-66a64dee779c",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/7_2c1103ba-99d9-4c89-88ee-99d3eefe86ac.jpg?v=1763799652"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7678048796762",
+      "targetProductId": "eab5655c-666c-42e0-b838-d404c9c39cfa",
+      "title": "Premium Grey Twinset",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42583831183450",
+          "targetVariantId": "e620dece-1127-4bfa-9813-a381ffd4b3e4",
+          "sourceMerchantSku": "GRY345",
+          "targetMerchantSku": "GRY345",
+          "options": {
+            "Size": "S"
+          }
+        },
+        {
+          "sourceVariantId": "42583831216218",
+          "targetVariantId": "ac706352-5cdb-47b6-96ae-cc065e1ff3df",
+          "sourceMerchantSku": "GRY346",
+          "targetMerchantSku": "GRY346",
+          "options": {
+            "Size": "M"
+          }
+        },
+        {
+          "sourceVariantId": "42583831248986",
+          "targetVariantId": "b5f36ccb-5b58-4311-be4a-ed3833808cba",
+          "sourceMerchantSku": "GRY347",
+          "targetMerchantSku": "GRY347",
+          "options": {
+            "Size": "L"
+          }
+        },
+        {
+          "sourceVariantId": "42583831281754",
+          "targetVariantId": "a5504837-e86b-4d32-aba0-d94f19a21570",
+          "sourceMerchantSku": "GRY348",
+          "targetMerchantSku": "GRY348",
+          "options": {
+            "Size": "XL"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "37248406454362",
+          "targetMediaId": "c370ca5c-8cbe-4158-ad8e-f53f955cbe55",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/2_33fef289-7015-4f25-9a63-21ab83d99ff6.jpg?v=1763887901"
+        },
+        {
+          "sourceImageId": "37248406421594",
+          "targetMediaId": "6328242b-fb08-498a-9d4b-811202d6c6e1",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/1_aca0ca7b-619b-4015-8f72-964002a73370.jpg?v=1763887901"
+        },
+        {
+          "sourceImageId": "37248406487130",
+          "targetMediaId": "b2041542-dccb-4f7e-83e2-93f0936e0b43",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/4_fac178d7-bd99-4f31-8e17-9767c168c642.jpg?v=1763799190"
+        },
+        {
+          "sourceImageId": "37248406519898",
+          "targetMediaId": "38a32fb5-1069-4bfa-952b-4e1d1f19495b",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/5_128c3744-4f64-495c-abf7-cbbf9cf1cbbb.jpg?v=1763799190"
+        },
+        {
+          "sourceImageId": "37248406552666",
+          "targetMediaId": "10ed71cb-dcc8-47c9-9957-72fbcfded7e6",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/6_196a9b98-8260-42b7-80a1-d7aac6ff5f3a.jpg?v=1763799190"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7678046896218",
+      "targetProductId": "6cd89627-f4ba-4dd6-bcf9-a8a7f850a5da",
+      "title": "Dragon twinset Black",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42658442281050",
+          "targetVariantId": "dba66bd2-ac50-492c-b8cb-cf8de852ca77",
+          "sourceMerchantSku": "BLK231",
+          "targetMerchantSku": "BLK231",
+          "options": {
+            "Size": "S"
+          }
+        },
+        {
+          "sourceVariantId": "42658442313818",
+          "targetVariantId": "f8240a7c-c76c-4e1b-a359-faf3e26b4d94",
+          "sourceMerchantSku": "BLK232",
+          "targetMerchantSku": "BLK232",
+          "options": {
+            "Size": "M"
+          }
+        },
+        {
+          "sourceVariantId": "42658442346586",
+          "targetVariantId": "5d9b5e5e-7c83-4da0-bc18-0177cee5e9c2",
+          "sourceMerchantSku": "BLK233",
+          "targetMerchantSku": "BLK233",
+          "options": {
+            "Size": "L"
+          }
+        },
+        {
+          "sourceVariantId": "42658442379354",
+          "targetVariantId": "3f5408aa-1313-4ccd-8e30-1e15ef708818",
+          "sourceMerchantSku": "BLK234",
+          "targetMerchantSku": "BLK234",
+          "options": {
+            "Size": "XL"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "37248379945050",
+          "targetMediaId": "1f4df525-8f0f-4627-86f2-81ff17e1a529",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/6.jpg?v=1763797634"
+        },
+        {
+          "sourceImageId": "37248379846746",
+          "targetMediaId": "ab9d3483-d75e-4948-b577-67a7ad649dc2",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/1_4d76fd11-8c2a-4d9d-bfc4-d9b1adc77d81.jpg?v=1763797634"
+        },
+        {
+          "sourceImageId": "37248379879514",
+          "targetMediaId": "c5f794f8-b9a8-442e-92f5-9fe3e353cdc3",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/3_7198c26b-6d16-4209-8582-84b2cd9808fa.jpg?v=1763797634"
+        },
+        {
+          "sourceImageId": "37248379912282",
+          "targetMediaId": "e66d3c81-a292-4f82-b7e6-9d99ce54d7e9",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/5_23860508-4808-4c72-8bb4-92ab82808ca4.jpg?v=1763797633"
+        },
+        {
+          "sourceImageId": "37248379977818",
+          "targetMediaId": "a6f82ea5-7a30-4827-b921-efd0573dd279",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/7_d93bba25-eac3-41b4-b80b-45b4ad6d1eef.jpg?v=1763797634"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7678044864602",
+      "targetProductId": "4ade8124-dd1b-42a1-8c62-00ccec324b87",
+      "title": "ShiningHeart Flame Twinset – Black",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42658457157722",
+          "targetVariantId": "462a26d1-23fa-460c-b560-4ecd0da2d459",
+          "sourceMerchantSku": "SHI1234",
+          "targetMerchantSku": "SHI1234",
+          "options": {
+            "Size": "S"
+          }
+        },
+        {
+          "sourceVariantId": "42658457190490",
+          "targetVariantId": "2028db0b-d629-4b72-951b-78aa55938b9a",
+          "sourceMerchantSku": "SHI1235",
+          "targetMerchantSku": "SHI1235",
+          "options": {
+            "Size": "M"
+          }
+        },
+        {
+          "sourceVariantId": "42658457223258",
+          "targetVariantId": "18f11454-e58a-41d8-90a0-770934bb44b0",
+          "sourceMerchantSku": "SHI1236",
+          "targetMerchantSku": "SHI1236",
+          "options": {
+            "Size": "L"
+          }
+        },
+        {
+          "sourceVariantId": "42658457256026",
+          "targetVariantId": "3be19515-bb9b-46d6-83f6-bc366774102a",
+          "sourceMerchantSku": "SHI1237",
+          "targetMerchantSku": "SHI1237",
+          "options": {
+            "Size": "XL"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "37248317882458",
+          "targetMediaId": "55f3ce0f-acb1-4f1a-9a8a-e21ccac1c503",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/4_93369876-724f-40f7-87a8-46faf5f58cae.jpg?v=1763795298"
+        },
+        {
+          "sourceImageId": "37248317784154",
+          "targetMediaId": "22c64d36-d29a-4509-a1a2-0675c1ba59d6",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/1.jpg?v=1763795299"
+        },
+        {
+          "sourceImageId": "37248317816922",
+          "targetMediaId": "21d7058b-17e7-4989-a8f2-bc2458ce3ceb",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/2.jpg?v=1763795298"
+        },
+        {
+          "sourceImageId": "37248317849690",
+          "targetMediaId": "83228f46-009d-40d5-94e4-51e48b0d94de",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/3.jpg?v=1763795299"
+        },
+        {
+          "sourceImageId": "37248317915226",
+          "targetMediaId": "a1ff2279-b5d0-42c5-ba8c-f7fc2c00c84b",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/5_f1cfe398-7c22-444d-9061-fe3a5e6904aa.jpg?v=1763795298"
+        },
+        {
+          "sourceImageId": "37248317947994",
+          "targetMediaId": "3eaa6504-e5c0-4388-be91-7bc717d55777",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/7_7c28da6a-1ed1-4ea1-8b39-0802a2a272e4.jpg?v=1763795299"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7676183314522",
+      "targetProductId": "258315b8-830f-474f-bce8-eef34b5ded88",
+      "title": "46 White Addition Cap",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42577725292634",
+          "targetVariantId": "c1232857-417c-4cee-a331-aeebb385aee7",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {}
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "37206101983322",
+          "targetMediaId": "ffb04e6a-90a9-4ff3-8aa1-50b69e0dd299",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5953-scaled.webp?v=1763616987"
+        },
+        {
+          "sourceImageId": "37206102016090",
+          "targetMediaId": "36c5f105-3c63-44fa-adc9-bfb9aad13a6f",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5954-scaled.webp?v=1763616987"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7676183281754",
+      "targetProductId": "d502b9ce-f9e3-450e-b5f1-46b683524380",
+      "title": "46 Digit Cap",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42577725259866",
+          "targetVariantId": "15dabd04-840e-4bba-b4f8-c6312df095c0",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {}
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "37206101622874",
+          "targetMediaId": "d5d829a0-d407-4c08-917c-6e7fc3084020",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5944-1-scaled.webp?v=1763616986"
+        },
+        {
+          "sourceImageId": "37206101655642",
+          "targetMediaId": "f727bb09-6255-4741-ab6b-ec37fc82fce5",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5945-scaled.webp?v=1763616985"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7676183445594",
+      "targetProductId": "bb8388c3-3fd9-4dad-b91e-9c8afdb7e5bb",
+      "title": "Basic Knitted Navy Blue Trouser",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42577725423706",
+          "targetVariantId": "294e9db8-3c78-40ec-a480-dadad645f470",
+          "sourceMerchantSku": "TR2511-00S-CMW-1",
+          "targetMerchantSku": "TR2511-00S-CMW-1",
+          "options": {
+            "Color": "NAVY BLUE",
+            "Size": "Medium",
+            "GENDER": "MEN"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "37206103916634",
+          "targetMediaId": "f69a675e-2107-4ec8-a01a-28682757af17",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5604-scaled.jpg?v=1763616993"
+        },
+        {
+          "sourceImageId": "37206103949402",
+          "targetMediaId": "5f99228b-ed26-407a-8edb-21fb060ba68b",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5607-scaled.jpg?v=1763616994"
+        },
+        {
+          "sourceImageId": "37206103982170",
+          "targetMediaId": "b016a033-e888-4fec-8cab-d82fbb62f912",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5605-scaled.jpg?v=1763616993"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7676183412826",
+      "targetProductId": "16b24778-29fb-4579-8a60-6972826f2c5e",
+      "title": "Basic Knitted Grey Trouser",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42577725390938",
+          "targetVariantId": "b510b39a-eb52-4d52-b0a9-efaf8eb4e2f4",
+          "sourceMerchantSku": "TR2511-00S-CMW-1-1",
+          "targetMerchantSku": "TR2511-00S-CMW-1-1",
+          "options": {
+            "Color": "grey",
+            "Size": "Medium",
+            "GENDER": "MEN"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "37206103523418",
+          "targetMediaId": "b5080ca2-6945-43fb-8e3c-3bd005c4fdac",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5615-scaled.jpg?v=1763616992"
+        },
+        {
+          "sourceImageId": "37206103556186",
+          "targetMediaId": "6e8c8d91-0546-4b26-ae08-7e622fd9fab9",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5614-scaled.jpg?v=1763616992"
+        },
+        {
+          "sourceImageId": "37206103588954",
+          "targetMediaId": "d292d75c-ed52-45ec-8827-4663d5799a8c",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5613-scaled.jpg?v=1763616992"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7676183380058",
+      "targetProductId": "843bb70e-5194-4abb-a39a-e633cc48e6d7",
+      "title": "Basic Knitted Black Trouser",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42577725358170",
+          "targetVariantId": "49c5b688-c69b-43e2-bdc1-b3d988dc84b8",
+          "sourceMerchantSku": "TR2511-00S-CMW-1-1-1",
+          "targetMerchantSku": "TR2511-00S-CMW-1-1-1",
+          "options": {
+            "Color": "Black",
+            "Size": "Medium",
+            "GENDER": "MEN"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "37206102769754",
+          "targetMediaId": "16cef598-5f41-4ebc-a9e6-0b837d59c9f7",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5620-scaled.jpg?v=1763616989"
+        },
+        {
+          "sourceImageId": "37206102802522",
+          "targetMediaId": "5dbdbf27-6164-4689-bc17-06de1c1d7be9",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5619-scaled.jpg?v=1763616989"
+        },
+        {
+          "sourceImageId": "37206102835290",
+          "targetMediaId": "f9b4b030-e578-4175-882d-b8cd9c9fa557",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5621-scaled.jpg?v=1763616990"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7676183347290",
+      "targetProductId": "6bd0bc4c-e857-4620-8746-2064e4e88cb9",
+      "title": "804 Number Cap",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42577725325402",
+          "targetVariantId": "1a664482-10e7-4eb5-8031-08cf9ea3e4d6",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {}
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "37206102376538",
+          "targetMediaId": "7a9759c6-5a38-452a-ad4d-b35c04523b00",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5961-scaled.webp?v=1763616989"
+        },
+        {
+          "sourceImageId": "37206102409306",
+          "targetMediaId": "8fea2b8a-1ded-4157-8983-29190944e6fe",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5960-scaled.webp?v=1763616989"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7676183543898",
+      "targetProductId": "9c9cc4a3-70e8-4acb-969b-9c1ed4dbaf9b",
+      "title": "Basic Olive T-Shirt with logo",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42577725522010",
+          "targetVariantId": "b71db32b-5995-44a3-af1f-9d499564e1a4",
+          "sourceMerchantSku": "TRS2585-043-OLV",
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "S",
+            "Color": "Olive Green",
+            "Gender": "Men"
+          }
+        },
+        {
+          "sourceVariantId": "42577725554778",
+          "targetVariantId": "497ed3ce-0b8f-4b7c-a524-41eaac8abecf",
+          "sourceMerchantSku": "TRS2585-043-OLV",
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "M",
+            "Color": "Olive Green",
+            "Gender": "Men"
+          }
+        },
+        {
+          "sourceVariantId": "42577725587546",
+          "targetVariantId": "bb690400-a08f-4418-870d-85544e642aa7",
+          "sourceMerchantSku": "TRS2585-043-OLV",
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "L",
+            "Color": "Olive Green",
+            "Gender": "Men"
+          }
+        },
+        {
+          "sourceVariantId": "42577725620314",
+          "targetVariantId": "e402f053-dce9-4457-9b88-85117090512a",
+          "sourceMerchantSku": "TRS2585-043-OLV",
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "XL",
+            "Color": "Olive Green",
+            "Gender": "Men"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "39265360511066",
+          "targetMediaId": "6c0fcd97-cde3-41c1-92a0-b401cc4bb253",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5041_JPG.jpg?v=1772797602"
+        },
+        {
+          "sourceImageId": "39265364607066",
+          "targetMediaId": "c20ea7cd-b2d4-404c-a015-21c08b3275b8",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5044_JPG.jpg?v=1772797619"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7676183478362",
+      "targetProductId": "a4dac0da-1e3a-447b-8dd2-fbd78faf671d",
+      "title": "Basic Knitted Silver Trouser",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42577725456474",
+          "targetVariantId": "f3047582-e644-4746-8dc2-4fb181b9315e",
+          "sourceMerchantSku": "TR2511-00S-CMW-1-1-1-1",
+          "targetMerchantSku": "TR2511-00S-CMW-1-1-1-1",
+          "options": {
+            "Color": "Silver",
+            "Size": "Medium",
+            "GENDER": "MEN"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "37206104277082",
+          "targetMediaId": "90ef9c26-f66d-478e-a261-993ead6c37e7",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5627-scaled.jpg?v=1763616994"
+        },
+        {
+          "sourceImageId": "37206104309850",
+          "targetMediaId": "10299d21-e984-4800-8ff3-4cacc39ffcaf",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5625-1-scaled.jpg?v=1763616995"
+        },
+        {
+          "sourceImageId": "37206104342618",
+          "targetMediaId": "10d6eb22-60d8-4893-982d-d9142ee67d24",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5626-scaled.jpg?v=1763616995"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7676183707738",
+      "targetProductId": "12785a78-7bda-4250-994a-f5014db9c4d4",
+      "title": "Breathable Charcoal T-Shirt with Logo",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42577725849690",
+          "targetVariantId": "928b67e7-44e2-48e7-8d79-f86e4ebd095a",
+          "sourceMerchantSku": "TRS2584-033-CHAR",
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "S",
+            "Color": "Charcoal",
+            "GENDER": "Men"
+          }
+        },
+        {
+          "sourceVariantId": "42577725882458",
+          "targetVariantId": "2b28b555-e865-415a-bc98-d523fdfd64e1",
+          "sourceMerchantSku": "TRS2584-033-CHAR",
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "M",
+            "Color": "Charcoal",
+            "GENDER": "Men"
+          }
+        },
+        {
+          "sourceVariantId": "42577725915226",
+          "targetVariantId": "cdb00675-8e20-43e4-b30a-e1b7204fbcd7",
+          "sourceMerchantSku": "TRS2584-033-CHAR",
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "L",
+            "Color": "Charcoal",
+            "GENDER": "Men"
+          }
+        },
+        {
+          "sourceVariantId": "42577725947994",
+          "targetVariantId": "f6eac258-3c5b-44d0-943b-8d8fb7471820",
+          "sourceMerchantSku": "TRS2584-033-CHAR",
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "XL",
+            "Color": "Charcoal",
+            "GENDER": "Men"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "39265428373594",
+          "targetMediaId": "01eadd4b-0caf-4359-8823-d7293fc7f9db",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5046_JPG.jpg?v=1772829745"
+        },
+        {
+          "sourceImageId": "39265428340826",
+          "targetMediaId": "86a0c694-1a99-455d-b667-e875a0efd1de",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5040_JPG.jpg?v=1772829745"
+        },
+        {
+          "sourceImageId": "39265431650394",
+          "targetMediaId": "f78669ca-9bfb-45eb-aeef-6c9084b3845c",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5045_JPG.jpg?v=1772797903"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7676183674970",
+      "targetProductId": "f7065e93-664e-4f3e-b1db-3a2db727c2cb",
+      "title": "Black Net Cap",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42577725816922",
+          "targetVariantId": "b01e174e-201a-451b-a06b-a8eb4c30d797",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {}
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "37206106243162",
+          "targetMediaId": "6c48227d-ed92-45d0-9f9d-8dd4bc579118",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5973-scaled.webp?v=1763617003"
+        },
+        {
+          "sourceImageId": "37206106275930",
+          "targetMediaId": "e64a5791-db30-4d30-93d9-388f91346fa1",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5974-scaled.webp?v=1763617003"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7676183642202",
+      "targetProductId": "62c50d0a-812d-4e09-a490-ddcae4cb2175",
+      "title": "Black Leather Cap",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42577725784154",
+          "targetVariantId": "693ef281-2edb-49c0-85c8-e006bdb20e42",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {}
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "37206105751642",
+          "targetMediaId": "8e5b5482-5b94-438a-8b43-f67e700b0023",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5963-scaled.webp?v=1763617002"
+        },
+        {
+          "sourceImageId": "37206105784410",
+          "targetMediaId": "22d6e8ee-a761-405b-8c38-418b24a847a0",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/WhatsApp-Image-2025-04-29-at-12.43.01-PM-1-scaled-1.webp?v=1763617002"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7676183576666",
+      "targetProductId": "9a1904b4-966d-4eb8-b484-7a1d38f65af1",
+      "title": "BASIC SKY POLO",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42577725653082",
+          "targetVariantId": "c1971676-311c-4dc0-8727-4475e17de9f4",
+          "sourceMerchantSku": "POLO-2342-SKY",
+          "targetMerchantSku": null,
+          "options": {
+            "Color": "Sky Blue",
+            "Size": "Large",
+            "GENDER": "MEN"
+          }
+        },
+        {
+          "sourceVariantId": "42577725685850",
+          "targetVariantId": "43d71883-042d-40a3-85e3-aec0548f4dd3",
+          "sourceMerchantSku": "POLO-2342-SKY",
+          "targetMerchantSku": null,
+          "options": {
+            "Color": "Sky Blue",
+            "Size": "Medium",
+            "GENDER": "MEN"
+          }
+        },
+        {
+          "sourceVariantId": "42577725718618",
+          "targetVariantId": "9c59df2b-e0fd-4fdd-a04f-76b73a04435e",
+          "sourceMerchantSku": "POLO-2342-SKY",
+          "targetMerchantSku": null,
+          "options": {
+            "Color": "Sky Blue",
+            "Size": "XL",
+            "GENDER": "MEN"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "37206104965210",
+          "targetMediaId": "1ffc76e9-83b3-4c76-91da-38456c51d4a6",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_4193-scaled.jpg?v=1763616998"
+        },
+        {
+          "sourceImageId": "37206104997978",
+          "targetMediaId": "d88de6c9-98b5-4376-a99a-a35daa6d0e6c",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_4196-scaled.jpg?v=1763616998"
+        },
+        {
+          "sourceImageId": "37206105030746",
+          "targetMediaId": "5a4a35ec-ba17-44d7-9bf3-4314c8bda6ca",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_4194-scaled.jpg?v=1763616998"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7676183871578",
+      "targetProductId": "c11fb297-861d-4d4f-9fa3-7c5aeb2b8117",
+      "title": "Limited Addition Graphic Tees",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42577726144602",
+          "targetVariantId": "2e262a42-b028-4e69-8e79-1212fc9f920e",
+          "sourceMerchantSku": "TRS2583-023-GRPH",
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "S",
+            "Color": "Black",
+            "Gender": "Men"
+          }
+        },
+        {
+          "sourceVariantId": "42577726177370",
+          "targetVariantId": "27c493df-2073-40f2-9249-56f02264528f",
+          "sourceMerchantSku": "TRS2583-023-GRPH",
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "M",
+            "Color": "Black",
+            "Gender": "Men"
+          }
+        },
+        {
+          "sourceVariantId": "42577726210138",
+          "targetVariantId": "5aca9e7a-71e9-4e8a-b681-f85141a4891c",
+          "sourceMerchantSku": "TRS2583-023-GRPH",
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "L",
+            "Color": "Black",
+            "Gender": "Men"
+          }
+        },
+        {
+          "sourceVariantId": "42577726242906",
+          "targetVariantId": "7921cbd2-7be9-4c61-8899-3a2a49576bf8",
+          "sourceMerchantSku": "TRS2583-023-GRPH",
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "XL",
+            "Color": "Black",
+            "Gender": "Men"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "39265334984794",
+          "targetMediaId": "98f8ca20-c9e8-4eb4-9cde-01b3ee544224",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5034_JPG.jpg?v=1772797539"
+        },
+        {
+          "sourceImageId": "39265334919258",
+          "targetMediaId": "fae05cd6-b3ab-44d4-92be-6d88d992ab97",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5035_JPG.jpg?v=1772797539"
+        },
+        {
+          "sourceImageId": "39265334952026",
+          "targetMediaId": "e1986015-80a6-41a1-9d8d-31e897d3c779",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5043_JPG.jpg?v=1772797539"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7676183838810",
+      "targetProductId": "cad5c70e-b90b-4220-89d2-fd521221cd65",
+      "title": "GREY PANEL POLO",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42577726111834",
+          "targetVariantId": "b5d50da2-15ca-43fa-a0cf-73df3ea3afc7",
+          "sourceMerchantSku": "POLO-2331-GREY",
+          "targetMerchantSku": "POLO-2331-GREY",
+          "options": {
+            "Color": "grey",
+            "Size": "XL",
+            "GENDER": "MEN"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "37206108373082",
+          "targetMediaId": "0dcd64aa-2c70-40c4-8377-3224997fb240",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_4172-scaled.jpg?v=1763617011"
+        },
+        {
+          "sourceImageId": "37206108405850",
+          "targetMediaId": "7edd7d74-a5a2-47f8-a336-8db4bc842a58",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_4188-scaled.jpg?v=1763617011"
+        },
+        {
+          "sourceImageId": "37206108438618",
+          "targetMediaId": "58e7897a-fdd7-4c22-bfdf-8c5f94005a71",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_4174-scaled.jpg?v=1763617011"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7676183806042",
+      "targetProductId": "f261072c-28f7-4f53-9853-220e1a128e91",
+      "title": "FC Barcelona Baseball Cap",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42577726079066",
+          "targetVariantId": "121aa5bf-7966-4840-a443-02eff1bb1309",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {}
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "37206107390042",
+          "targetMediaId": "00d178c2-0ec0-4071-932a-9aad3d416cf3",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5972-scaled.webp?v=1763617009"
+        },
+        {
+          "sourceImageId": "37206107422810",
+          "targetMediaId": "61f129e4-cad4-445f-8bdc-2d87fbe75bdd",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5969-scaled.webp?v=1763617008"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7676183773274",
+      "targetProductId": "eaefd984-d29c-4478-b828-5e882772119a",
+      "title": "Embroidery Love Africa Cap",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42577726046298",
+          "targetVariantId": "d7a9a426-60a3-4fcf-ba5e-29744b660251",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {}
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "37206107127898",
+          "targetMediaId": "404bdd6b-0257-460d-b0a5-237091b7c611",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/WhatsApp-Image-2025-04-29-at-12.43.09-PM-2-scaled.jpg?v=1763617007"
+        },
+        {
+          "sourceImageId": "37206107160666",
+          "targetMediaId": "0038b105-63ac-4e72-b9c5-c070f4b02d5e",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/WhatsApp-Image-2025-04-29-at-12.43.09-PM-1-scaled.jpg?v=1763617007"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7676184002650",
+      "targetProductId": "c8072558-e941-4b01-9492-3e6c5fda9720",
+      "title": "New York Baseball Cap",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42577726373978",
+          "targetVariantId": "cba20692-d4eb-4552-9d6a-8a0816d79656",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {}
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "37206110044250",
+          "targetMediaId": "a6e75379-b219-49da-a0d8-b19abb4edb60",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5958-1-scaled.webp?v=1763617017"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7676183937114",
+      "targetProductId": "482e4ff4-4788-44d3-aa54-e5e0275a2802",
+      "title": "LY Limited Addition Cap",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42577726308442",
+          "targetVariantId": "638ab9e7-024a-4593-905e-d1c4d6d7b976",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {}
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "37206109749338",
+          "targetMediaId": "6248b719-74e8-4943-8350-e24c8688d20c",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5977-scaled.webp?v=1763617016"
+        },
+        {
+          "sourceImageId": "37206109782106",
+          "targetMediaId": "37c45945-403c-4663-af0a-5dd30d48f6be",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5978-2-scaled.webp?v=1763617017"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7676183904346",
+      "targetProductId": "c850f64c-f050-445e-9fd8-953717f9a8f5",
+      "title": "LY BaseBall Cap",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42577726275674",
+          "targetVariantId": "5f4ed35b-2827-4b8d-b6bc-83bb292089b7",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {}
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "37206109388890",
+          "targetMediaId": "ebb73631-0e62-40fe-9e5f-4be0575f0085",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5979-scaled.webp?v=1763617015"
+        },
+        {
+          "sourceImageId": "37206109421658",
+          "targetMediaId": "7e31a223-7783-4e28-ba18-12c64ff5167c",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5980-scaled.webp?v=1763617015"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7676184133722",
+      "targetProductId": "c981f07c-db44-487b-b7dc-4d1f28f57507",
+      "title": "Premium Bump Cap",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42577726701658",
+          "targetVariantId": "214eea51-5a25-4860-bfe8-a23821c78ef2",
+          "sourceMerchantSku": "CAP-3425-SS25",
+          "targetMerchantSku": "CAP-3425-SS25",
+          "options": {}
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "37206112862298",
+          "targetMediaId": "362e8d55-91c9-451b-bc50-2c1845a268d3",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5949-scaled.webp?v=1763617027"
+        },
+        {
+          "sourceImageId": "37206112895066",
+          "targetMediaId": "d7512b96-46c6-487b-bfff-fab214c89752",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5952-scaled.webp?v=1763617027"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7676184100954",
+      "targetProductId": "49f4e001-1683-4e7c-ac6c-ea22185fd8ec",
+      "title": "Premium Black Basic T-Shirt",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42577726570586",
+          "targetVariantId": "80006190-8517-48ba-91fd-beee4d97a383",
+          "sourceMerchantSku": "TRS2581-0095-BLK",
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "S",
+            "Color": "Black",
+            "Gender": "Men"
+          }
+        },
+        {
+          "sourceVariantId": "42577726603354",
+          "targetVariantId": "86dcc7cb-d382-4d57-a3d4-fc9bd7cef7d7",
+          "sourceMerchantSku": "TRS2581-0095-BLK",
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "M",
+            "Color": "Black",
+            "Gender": "Men"
+          }
+        },
+        {
+          "sourceVariantId": "42577726636122",
+          "targetVariantId": "bf734619-cbc6-4c10-8de3-23bd160057ba",
+          "sourceMerchantSku": "TRS2581-0095-BLK",
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "L",
+            "Color": "Black",
+            "Gender": "Men"
+          }
+        },
+        {
+          "sourceVariantId": "42577726668890",
+          "targetVariantId": "28b43d27-6405-4638-bf24-7a283ac93168",
+          "sourceMerchantSku": "TRS2581-0095-BLK",
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "Xl",
+            "Color": "Black",
+            "Gender": "Men"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "39264907165786",
+          "targetMediaId": "11ef0a9d-3588-4efa-a2ae-247e82dfb98b",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5032_JPG.jpg?v=1772796150"
+        },
+        {
+          "sourceImageId": "39264916045914",
+          "targetMediaId": "df679de7-4e19-4346-9043-6ffa9ab9a882",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5047_JPG.jpg?v=1772796167"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7676184068186",
+      "targetProductId": "9b65f032-6046-409d-bcbc-e16838d0b91a",
+      "title": "Paneled Pique Polo",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42577726439514",
+          "targetVariantId": "fdc66c83-b140-40c3-b2ae-63358afeb792",
+          "sourceMerchantSku": "TRS2534-00T-PNL",
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "S",
+            "Gender": "Men",
+            "Color": "Sky Blue"
+          }
+        },
+        {
+          "sourceVariantId": "42577726472282",
+          "targetVariantId": "65e1650d-c260-4a4d-b487-05721c3a4561",
+          "sourceMerchantSku": "TRS2534-00T-PNL",
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "M",
+            "Gender": "Men",
+            "Color": "Sky Blue"
+          }
+        },
+        {
+          "sourceVariantId": "42577726505050",
+          "targetVariantId": "b2540b39-1b1f-4c70-b65c-6380a17a8d3c",
+          "sourceMerchantSku": "TRS2534-00T-PNL",
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "L",
+            "Gender": "Men",
+            "Color": "Sky Blue"
+          }
+        },
+        {
+          "sourceVariantId": "42577726537818",
+          "targetVariantId": "e222b38d-6a1a-4001-b51a-47e9dd3fff5c",
+          "sourceMerchantSku": "TRS2534-00T-PNL",
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "XL",
+            "Gender": "Men",
+            "Color": "Sky Blue"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "37206111191130",
+          "targetMediaId": "4007eee3-965a-49d7-9e3e-2a921a96e144",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_4257re-scaled.jpg?v=1763617021"
+        },
+        {
+          "sourceImageId": "37206111223898",
+          "targetMediaId": "f06ab874-6db8-49ee-b139-f5bb737092d0",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_4263re-scaled.jpg?v=1763617021"
+        },
+        {
+          "sourceImageId": "37206111256666",
+          "targetMediaId": "e5291aa2-9779-4334-a05b-03e6c606b056",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_4262re-scaled.jpg?v=1763617021"
+        },
+        {
+          "sourceImageId": "37206111289434",
+          "targetMediaId": "c668ab04-23d5-4f5e-a885-0d6e6664e2a5",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_4260re-scaled.jpg?v=1763617021"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7676184035418",
+      "targetProductId": "68804eda-7a20-4586-b886-969728fa7851",
+      "title": "No Fun Baseball Cap",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42577726406746",
+          "targetVariantId": "9a81c2e9-895b-4d85-a2e0-a5d58480c358",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {}
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "37206110863450",
+          "targetMediaId": "c9d423b6-f50e-4683-be7b-e383b7a3a80c",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5955-scaled.webp?v=1763617021"
+        },
+        {
+          "sourceImageId": "37206110896218",
+          "targetMediaId": "a24976d2-b517-4c23-9c55-f5e1d4f14d3e",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5956-scaled.webp?v=1763617020"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7676184264794",
+      "targetProductId": "c6e6a2ac-13fc-4c24-901c-f0100e05f264",
+      "title": "USA Eagle Cap",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42577727029338",
+          "targetVariantId": "d4acf695-2169-4e8d-b6ee-2f981f00f485",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {}
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "37206115450970",
+          "targetMediaId": "f7614868-ea5b-42be-8556-95229b3c1249",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5975-scaled.webp?v=1763617037"
+        },
+        {
+          "sourceImageId": "37206115483738",
+          "targetMediaId": "d588c317-e039-4c5f-a485-52067398d71d",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5976-scaled.webp?v=1763617037"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7676184232026",
+      "targetProductId": "a798fea7-d577-4905-be2c-ff51dcdf3b76",
+      "title": "Sky Bump Cap",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42577726996570",
+          "targetVariantId": "0296265e-c2b0-46c1-ab4b-d3ee6de53ae2",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {}
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "37206115090522",
+          "targetMediaId": "e048e1b2-f2c1-4e09-a303-4a1273ef8cc2",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5981-scaled.webp?v=1763617036"
+        },
+        {
+          "sourceImageId": "37206115123290",
+          "targetMediaId": "5b887048-c241-4a98-b9c3-c19e93e1f314",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5982-scaled.webp?v=1763617035"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7676184199258",
+      "targetProductId": "5782e5e4-0366-4e1d-a745-08fcad75c4ff",
+      "title": "Premium White T-Shirt with Logo",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42577726865498",
+          "targetVariantId": "922e5d3b-2df1-44dd-9183-b0320cbf8717",
+          "sourceMerchantSku": "TRS2581-0095-WHT",
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "S",
+            "Color": "White",
+            "Gender": "Men"
+          }
+        },
+        {
+          "sourceVariantId": "42577726898266",
+          "targetVariantId": "de1f1e30-d94c-48d3-a934-ace841f8c40d",
+          "sourceMerchantSku": "TRS2581-0095-WHT",
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "M",
+            "Color": "White",
+            "Gender": "Men"
+          }
+        },
+        {
+          "sourceVariantId": "42577726931034",
+          "targetVariantId": "5f795261-901b-4db1-b155-2e5b6298138a",
+          "sourceMerchantSku": "TRS2581-0095-WHT",
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "L",
+            "Color": "White",
+            "Gender": "Men"
+          }
+        },
+        {
+          "sourceVariantId": "42577726963802",
+          "targetVariantId": "f956eddb-a0ee-4559-8e1e-b99c41e7f76e",
+          "sourceMerchantSku": "TRS2581-0095-WHT",
+          "targetMerchantSku": null,
+          "options": {
+            "Size": "XL",
+            "Color": "White",
+            "Gender": "Men"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "39260355297370",
+          "targetMediaId": "117e6916-31ee-4255-9e9e-8e6305060b31",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5036_JPG.jpg?v=1772740535"
+        },
+        {
+          "sourceImageId": "39271105888346",
+          "targetMediaId": "082b74cc-35ce-42cf-b532-151f24f87426",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5037_JPG.jpg?v=1772829666"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7676184166490",
+      "targetProductId": "85a6b3a3-36ce-4930-ba0b-9b97ac399c56",
+      "title": "PREMIUM WHITE POLO",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42577726734426",
+          "targetVariantId": "535b7895-d09b-42e6-a8d6-561b354b082d",
+          "sourceMerchantSku": "POLO-2341-WHT",
+          "targetMerchantSku": null,
+          "options": {
+            "Color": "White",
+            "Size": "Large",
+            "GENDER": "MEN"
+          }
+        },
+        {
+          "sourceVariantId": "42577726767194",
+          "targetVariantId": "32acacd8-d214-4185-8484-42d8bdb5a129",
+          "sourceMerchantSku": "POLO-2341-WHT",
+          "targetMerchantSku": null,
+          "options": {
+            "Color": "White",
+            "Size": "Medium",
+            "GENDER": "MEN"
+          }
+        },
+        {
+          "sourceVariantId": "42577726799962",
+          "targetVariantId": "3216cde9-3452-461c-a84b-1d2c64eea692",
+          "sourceMerchantSku": "POLO-2341-WHT",
+          "targetMerchantSku": null,
+          "options": {
+            "Color": "White",
+            "Size": "Small",
+            "GENDER": "MEN"
+          }
+        },
+        {
+          "sourceVariantId": "42577726832730",
+          "targetVariantId": "eefa8b3a-2172-4ff3-b5ce-bb1b0b2952d0",
+          "sourceMerchantSku": "POLO-2341-WHT",
+          "targetMerchantSku": null,
+          "options": {
+            "Color": "White",
+            "Size": "XL",
+            "GENDER": "MEN"
+          }
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "37206113222746",
+          "targetMediaId": "f4c8e60f-91c7-451f-b2ac-2e850c58f76a",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_4155-1-scaled.jpg?v=1763617028"
+        },
+        {
+          "sourceImageId": "37206113255514",
+          "targetMediaId": "143f473f-d00f-454b-9cde-53a812d26867",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_4163-scaled.jpg?v=1763617028"
+        },
+        {
+          "sourceImageId": "37206113288282",
+          "targetMediaId": "df216eb5-ab80-4128-a6e9-baf72ce63680",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_4159-scaled.jpg?v=1763617028"
+        }
+      ]
+    },
+    {
+      "sourceProductId": "7676184297562",
+      "targetProductId": "54c3b93d-8e99-4824-8085-da71f7f71267",
+      "title": "Vogue Baseball Cap",
+      "status": "Draft",
+      "variants": [
+        {
+          "sourceVariantId": "42577727062106",
+          "targetVariantId": "951798e6-b6c7-40af-a8ce-84ce29f5b080",
+          "sourceMerchantSku": null,
+          "targetMerchantSku": null,
+          "options": {}
+        }
+      ],
+      "images": [
+        {
+          "sourceImageId": "37206115909722",
+          "targetMediaId": "7ed31a98-74e4-4a4f-b316-6aaea3080eda",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5965-scaled.webp?v=1763617039"
+        },
+        {
+          "sourceImageId": "37206115942490",
+          "targetMediaId": "de6c873d-fe56-48e0-94bf-00ca4ce0226c",
+          "sourceUrl": "https://cdn.shopify.com/s/files/1/0695/4208/4698/files/IMG_5966-scaled.webp?v=1763617038"
+        }
+      ]
+    }
+  ],
+  "collections": [
+    {
+      "sourceId": "309685092442",
+      "targetId": "4f2a2359-aa93-4553-be42-e104e8f40e9c"
+    },
+    {
+      "sourceId": "298813816922",
+      "targetId": "9ac91e88-77fb-4180-bf91-88aebfb8fae9"
+    },
+    {
+      "sourceId": "299183505498",
+      "targetId": "fd965867-72e8-47c9-9cce-7f597cca4a37"
+    },
+    {
+      "sourceId": "299180687450",
+      "targetId": "0f603dcc-b84f-41f6-85ac-dc77764eb2a3"
+    },
+    {
+      "sourceId": "298953343066",
+      "targetId": "32415a67-53ab-41e4-9c7e-648b075cd527"
+    },
+    {
+      "sourceId": "309684764762",
+      "targetId": "44817aec-62ee-4e5e-b75c-b3a3b8b14fee"
+    },
+    {
+      "sourceId": "299180720218",
+      "targetId": "526525e6-bddb-4c8e-afc6-53fa6df3ed47"
+    },
+    {
+      "sourceId": "304421044314",
+      "targetId": "9e347d97-2de0-4020-92ae-eadbe9cac210"
+    },
+    {
+      "sourceId": "298953637978",
+      "targetId": "43c348b8-8e97-46d7-9a91-4e1c6cf3918b"
+    },
+    {
+      "sourceId": "298814505050",
+      "targetId": "f6a47ebc-d4ef-4d4f-b001-a0e202506ab6"
+    },
+    {
+      "sourceId": "298952589402",
+      "targetId": "b3796d09-bffd-4701-94fe-d1038d30571a"
+    },
+    {
+      "sourceId": "298952917082",
+      "targetId": "53accf3f-0860-402d-9682-7b2bf4260f1e"
+    },
+    {
+      "sourceId": "298968645722",
+      "targetId": "bfad4532-e500-4efb-9b84-9b40c83de778"
+    },
+    {
+      "sourceId": "309685551194",
+      "targetId": "13be5dc2-6add-4c5b-bd9e-1760be946ae6"
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "verifiedAt": "2026-11-16T18:38:51.315Z",
+  "origin": "https://localhost:7080",
+  "pages": [
+    {
+      "viewport": "desktop",
+      "name": "home",
+      "path": "/",
+      "overflow": false,
+      "broken": [],
+      "background": "rgb(255, 255, 255)",
+      "accessibility": {
+        "violations": [],
+        "passes": 23,
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "viewport": "desktop",
+      "name": "listing",
+      "path": "/products",
+      "overflow": false,
+      "broken": [],
+      "background": "rgb(255, 255, 255)",
+      "accessibility": {
+        "violations": [],
+        "passes": 26,
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "viewport": "desktop",
+      "name": "product",
+      "path": "/products/premium-grey-trouser",
+      "overflow": false,
+      "broken": [],
+      "background": "rgb(255, 255, 255)",
+      "accessibility": {
+        "violations": [],
+        "passes": 25,
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "viewport": "tablet",
+      "name": "home",
+      "path": "/",
+      "overflow": false,
+      "broken": [],
+      "background": "rgb(255, 255, 255)",
+      "accessibility": {
+        "violations": [],
+        "passes": 23,
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "viewport": "tablet",
+      "name": "listing",
+      "path": "/products",
+      "overflow": false,
+      "broken": [],
+      "background": "rgb(255, 255, 255)",
+      "accessibility": {
+        "violations": [],
+        "passes": 26,
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "viewport": "tablet",
+      "name": "product",
+      "path": "/products/premium-grey-trouser",
+      "overflow": false,
+      "broken": [],
+      "background": "rgb(255, 255, 255)",
+      "accessibility": {
+        "violations": [],
+        "passes": 25,
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "viewport": "mobile",
+      "name": "home",
+      "path": "/",
+      "overflow": false,
+      "broken": [],
+      "background": "rgb(255, 255, 255)",
+      "accessibility": {
+        "violations": [],
+        "passes": 23,
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "viewport": "mobile",
+      "name": "listing",
+      "path": "/products",
+      "overflow": false,
+      "broken": [],
+      "background": "rgb(255, 255, 255)",
+      "accessibility": {
+        "violations": [],
+        "passes": 23,
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "viewport": "mobile",
+      "name": "product",
+      "path": "/products/premium-grey-trouser",
+      "overflow": false,
+      "broken": [],
+      "background": "rgb(255, 255, 255)",
+      "accessibility": {
+        "violations": [],
+        "passes": 25,
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "viewport": "mobile",
+      "name": "cart",
+      "path": "/cart",
+      "status": 200
+    },
+    {
+      "viewport": "mobile",
+      "name": "checkout",
+      "path": "/checkout",
+      "status": 200
+    },
+    {
+      "viewport": "mobile",
+      "name": "account",
+      "path": "/account/login",
+      "status": 200
+    },
+    {
+      "viewport": "mobile",
+      "name": "collections",
+      "path": "/collections",
+      "status": 200
+    },
+    {
+      "viewport": "mobile",
+      "name": "search",
+      "path": "/search?q=hoodie",
+      "status": 200
+    }
+  ],
+  "consoleErrors": [],
+  "pageErrors": [],
+  "checkoutEnabled": false
+}

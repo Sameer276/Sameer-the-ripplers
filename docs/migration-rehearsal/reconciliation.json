@@ -1,0 +1,8 @@
+{
+  "officialExportReconciled": false,
+  "status": "blocked",
+  "reason": "Official Shopify CSV not supplied in migration-input",
+  "finalProductCount": null,
+  "finalVariantCount": null,
+  "realImportApproved": false
+}

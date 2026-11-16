@@ -1,0 +1,9 @@
+{
+  "measuredAt": "2026-11-16T19:14:53.764Z",
+  "performance": 98,
+  "accessibility": 100,
+  "lcpMs": 2403.241,
+  "cls": 0,
+  "tbtMs": 9.5,
+  "note": "Single mobile smoke audit after the final deferred-menu hydration fixes; does not replace the three-trial measurements."
+}

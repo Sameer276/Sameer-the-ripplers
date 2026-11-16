@@ -1,0 +1,20 @@
+{
+  "verifiedAt": "2026-11-16T19:19:40.831Z",
+  "unchanged": [
+    "products",
+    "variants",
+    "collections",
+    "media",
+    "inventory",
+    "users",
+    "orders",
+    "checkout"
+  ],
+  "changes": [],
+  "importedActiveProducts": 58,
+  "importedVariants": 175,
+  "activeCollections": 14,
+  "checkoutEnabled": false,
+  "realOrdersCreated": 0,
+  "finalReadBackUnchanged": true
+}

@@ -29,11 +29,12 @@ public sealed class AdminCatalogService(RipplersDbContext db, InventoryService i
         if (touch) db.Entry(product).Property(p => p.UpdatedAt).IsModified = true;
         return product;
     }
-    public async Task<object> ListAsync(string? q, string? status, Guid? category, string? availability, int page, int pageSize, CancellationToken ct)
+    public async Task<object> ListAsync(string? q, string? status, Guid? category, string? availability, int page, int pageSize, CancellationToken ct, bool? needsReview=null)
     {
         Page(page, pageSize);
         if (q?.Length > 100 || status is not (null or "" or "Draft" or "Active" or "Archived") || availability is not (null or "" or "in-stock" or "out-of-stock")) throw new DomainException(400, "Invalid product filters.");
         var query = db.Products.AsNoTracking();
+        if(needsReview==true)query=query.Where(p=>db.ProductTags.Any(t=>t.ProductId==p.Id&&t.Tag.Name=="migration-needs-review"));
         if (!string.IsNullOrWhiteSpace(q)) query = query.Where(p => p.Title.ToLower().Contains(q.Trim().ToLower()) || p.Slug.Contains(q.Trim().ToLower()));
         if (!string.IsNullOrEmpty(status)) { var state = Enum.Parse<PublicationStatus>(status); query = query.Where(p => p.Status == state); }
         if (category.HasValue) query = query.Where(p => db.ProductCategories.Any(c => c.ProductId == p.Id && c.CategoryId == category));
@@ -46,6 +47,8 @@ public sealed class AdminCatalogService(RipplersDbContext db, InventoryService i
         var items = await query.OrderByDescending(p => p.CreatedAt).ThenBy(p => p.Id).Skip((page - 1) * pageSize).Take(pageSize).Select(p => new
         {
             p.Id, p.Version, p.Title, p.Slug, Status = p.Status.ToString(), p.CreatedAt,
+            NeedsReview=db.ProductTags.Any(t=>t.ProductId==p.Id&&t.Tag.Name=="migration-needs-review"),
+            StockConfigured=db.InventoryBalances.Any(b=>b.Variant.ProductId==p.Id),
             Price = p.Variants.Where(v => v.ArchivedAt == null).Min(v => (decimal?)v.Price),
             Inventory = db.InventoryBalances.Where(b => b.Variant.ProductId == p.Id && b.Variant.ArchivedAt == null && b.Location.Enabled).Sum(b => (long?)(b.OnHand - b.Reserved)) ?? 0,
             Untracked = p.Variants.Any(v => v.ArchivedAt == null && !v.TrackInventory),
@@ -173,6 +176,7 @@ public sealed class AdminCatalogService(RipplersDbContext db, InventoryService i
                 if (delta != 0) await inventory.AdjustAsync(Guid.NewGuid(), variant.Id, stock.LocationId, delta, "Availability changed in product editor.", actor, ct);
             }
         }
+        if(input.Status==PublicationStatus.Active)await EnsurePublishableAsync(product.Id,ct);
         Audit(actor, id.HasValue ? "Updated" : "Created", product.Id);
         await db.SaveChangesAsync(ct); if (transaction is not null) await transaction.CommitAsync(ct);
         db.ChangeTracker.Clear(); return await GetAsync(product.Id, ct);
@@ -181,7 +185,13 @@ public sealed class AdminCatalogService(RipplersDbContext db, InventoryService i
     {
         await using var tx = await db.Database.BeginTransactionAsync(ct); var p = await LockAsync(id, request, ct);
         if (status == PublicationStatus.Active && (!await db.ProductVariants.AnyAsync(v => v.ProductId == id && v.ArchivedAt == null, ct) || await db.ProductVariants.AnyAsync(v => v.ProductId == id && v.ArchivedAt == null && v.Price <= 0, ct))) throw new DomainException(400, "Publishing requires at least one variant with a positive PKR price.");
+        if(status==PublicationStatus.Active)await EnsurePublishableAsync(id,ct);
         p.Status = status; Audit(actor, status.ToString(), id); await db.SaveChangesAsync(ct); await tx.CommitAsync(ct);
+    }
+    private async Task EnsurePublishableAsync(Guid id,CancellationToken ct)
+    {
+        // Publication controls display. Inventory and shipping readiness control purchase.
+        if(!await db.ProductVariants.AnyAsync(v=>v.ProductId==id&&v.ArchivedAt==null,ct)||await db.ProductVariants.AnyAsync(v=>v.ProductId==id&&v.ArchivedAt==null&&v.Price<=0,ct))throw new DomainException(400,"Publishing requires variants with positive PKR prices.");
     }
     public async Task DeleteAsync(Guid id, string confirmation, HttpRequest request, Guid actor, CancellationToken ct)
     {
@@ -224,7 +234,7 @@ public sealed class AdminCatalogService(RipplersDbContext db, InventoryService i
         if (skus.Distinct().Count() != skus.Length) throw new DomainException(400, "Each SKU must be unique.");
         foreach (var v in p.Variants)
         {
-            var amounts = new[] { v.Price, v.CompareAtPrice ?? 0, v.Cost ?? 0, v.WeightKg, v.LengthCm, v.WidthCm, v.HeightCm };
+            var amounts = new[] { v.Price, v.CompareAtPrice ?? 0, v.Cost ?? 0, v.WeightKg ?? 0, v.LengthCm, v.WidthCm, v.HeightCm };
             if (amounts.Any(a => a < 0 || a > 9999999999999999.99m || decimal.Round(a, 2) != a) || v.CompareAtPrice.HasValue && v.CompareAtPrice < v.Price || v.LowStockThreshold is < 0 or > 1000000 || v.Stock is null || v.Stock.Length > 30 || v.Stock.Any(s => s is null || s.Available is < 0 or > 1000000) || v.Stock.Select(s => s.LocationId).Distinct().Count() != v.Stock.Length) throw new DomainException(400, "Check prices, dimensions, thresholds and available stock (0–1,000,000). Prices support two decimal places; compare-at must be at least the selling price.");
             if (p.Status == PublicationStatus.Active && v.Price <= 0) throw new DomainException(400, "Publishing requires positive variant prices.");
             if (Clean(v.CountryOfOrigin) is { } country && (country.Length != 2 || !country.All(char.IsAsciiLetter))) throw new DomainException(400, "Country of origin must be a two-letter ISO code.");

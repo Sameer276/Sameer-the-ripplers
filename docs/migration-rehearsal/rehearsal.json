@@ -1,0 +1,18 @@
+{
+  "verifiedAt": "2026-11-15T21:43:27.080Z",
+  "isolated": true,
+  "realDatabaseWrites": 0,
+  "creation": true,
+  "variants": true,
+  "taxonomyMappings": true,
+  "originalImageHashVerified": true,
+  "rerunPreventsDuplicates": true,
+  "adminEditPreserved": true,
+  "publicApiDraftHidden": true,
+  "storefrontDraftHidden": true,
+  "missingAssetBlocked": true,
+  "partialFailureRetained": true,
+  "partialRerunDoesNotDuplicate": true,
+  "limitation": "No all-or-nothing transaction across PostgreSQL and Garage; partial drafts require reviewed repair.",
+  "officialCsvUsed": false
+}

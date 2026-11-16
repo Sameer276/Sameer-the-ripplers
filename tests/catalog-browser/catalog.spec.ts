@@ -4,6 +4,15 @@ async function openFilters(page: Page, mobile: boolean): Promise<void> {
   if (mobile) await page.getByRole('button', { name: /^Filters/ }).click();
 }
 
+test('incremental menu keeps SSR catalog links when late catalog reads are unavailable',async({page,isMobile})=>{
+ await page.goto('/',{waitUntil:'networkidle'});
+ await page.route('**/api/v1/catalog/categories*',route=>route.abort());
+ await page.route('**/api/v1/catalog/collections*',route=>route.abort());
+ await page.route('**/api/v1/catalog/home',route=>route.abort());
+ if(isMobile){await page.getByRole('button',{name:'Open menu',exact:true}).click();await page.getByRole('dialog').getByText('Explore the catalog',{exact:true}).click();await expect(page.getByRole('dialog')).toContainText('Test parent');await expect(page.getByRole('dialog')).toContainText('Test collection');}
+ else{await page.getByRole('button',{name:'Shop the catalog',exact:true}).hover();await expect(page.locator('#shop-mega')).toContainText('Test parent');await expect(page.locator('#shop-mega')).toContainText('Test collection');}
+});
+
 test('product purchasing waits for hydration and preserves entered quantity',async({page})=>{
  let release!:()=>void;const gate=new Promise<void>(resolve=>release=resolve);
  let releaseBootstrap!:()=>void;const bootstrapGate=new Promise<void>(resolve=>releaseBootstrap=resolve);

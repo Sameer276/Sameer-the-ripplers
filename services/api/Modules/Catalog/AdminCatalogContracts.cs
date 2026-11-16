@@ -11,7 +11,7 @@ public sealed record ProductAttributeInput(string Name,string Value);
 public sealed record AdminOptionInput(string Name, string[] Values);
 public sealed record AdminVariantInput(Guid? Id, Dictionary<string, string> Options, string? Sku, string? Barcode,
     decimal Price, decimal? CompareAtPrice, decimal? Cost, bool Taxable, bool TrackInventory, bool Physical,
-    decimal WeightKg, decimal LengthCm, decimal WidthCm, decimal HeightCm, string? CountryOfOrigin, string? HsCode,
+    decimal? WeightKg, decimal LengthCm, decimal WidthCm, decimal HeightCm, string? CountryOfOrigin, string? HsCode,
     int LowStockThreshold, bool ContinueSellingWhenOutOfStock, Guid? MediaId, AdminStockInput[] Stock);
 public sealed record AdminStockInput(Guid LocationId, uint Version, int Available);
 public sealed record AdminMediaInput(Guid Id, string AltText, int SortOrder);

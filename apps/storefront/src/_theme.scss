@@ -1,0 +1,13 @@
+// Storefront-only tokens; administration keeps its existing design system.
+$ink: #111111;
+$muted: #666666;
+$paper: #ffffff;
+$line: #e8e8e8;
+$surface: #f7f7f7;
+@mixin variables {
+  --sf-ink: #{$ink}; --sf-muted: #{$muted}; --sf-paper: #{$paper};
+  --sf-white: #{$paper}; --sf-line: #{$line}; --sf-surface: #{$surface};
+  --sf-accent: #eeeeee; --sf-max: 1440px;
+  --color-ink: #{$ink}; --color-muted: #{$muted}; --color-canvas: #{$paper};
+  --color-line: #{$line}; --color-focus: #111111;
+}

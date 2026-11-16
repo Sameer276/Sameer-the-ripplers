@@ -4,12 +4,12 @@ import { firstValueFrom } from 'rxjs';
 
 export interface OptionInput {name:string;values:string[];}
 export interface Stock {locationId:string;version:number;available:number;}
-export interface Variant {id:string|null;options:Record<string,string>;sku:string|null;barcode:string|null;price:number;compareAtPrice:number|null;cost:number|null;taxable:boolean;trackInventory:boolean;physical:boolean;weightKg:number;lengthCm:number;widthCm:number;heightCm:number;countryOfOrigin:string|null;hsCode:string|null;lowStockThreshold:number;continueSellingWhenOutOfStock:boolean;mediaId:string|null;stock:Stock[];}
+export interface Variant {id:string|null;options:Record<string,string>;sku:string|null;barcode:string|null;price:number;compareAtPrice:number|null;cost:number|null;taxable:boolean;trackInventory:boolean;physical:boolean;weightKg:number|null;lengthCm:number;widthCm:number;heightCm:number;countryOfOrigin:string|null;hsCode:string|null;lowStockThreshold:number;continueSellingWhenOutOfStock:boolean;mediaId:string|null;stock:Stock[];}
 export interface ProductAttribute {name:string;value:string;}
 export interface ProductInput {media?:{id:string;altText:string;sortOrder:number}[];title:string;slug:string;descriptionDocument:string|null;description:string;status:number;isFeatured:boolean;sizeGuide:string|null;vendor:string|null;productType:string|null;seoTitle:string|null;seoDescription:string|null;categoryIds:string[];collectionIds:string[];tags:string[];options:OptionInput[];variants:Variant[];attributes?:ProductAttribute[];}
 export interface Media {id:string;altText:string;sortOrder:number;width:number;height:number;url:string|null;originalAvailable?:boolean;}
 export interface ProductView {id:string;version:number;data:ProductInput;media:Media[];}
-export interface ProductRow {id:string;version:number;title:string;slug:string;status:string;price:number|null;inventory:number;untracked:boolean;categories:string[];imageId:string|null;createdAt:string;}
+export interface ProductRow {id:string;version:number;title:string;slug:string;status:string;price:number|null;inventory:number;untracked:boolean;categories:string[];imageId:string|null;createdAt:string;needsReview?:boolean;stockConfigured?:boolean;}
 export interface Page<T> {items:T[];page:number;totalPages:number;totalItems:number;}
 export interface Taxonomy {id:string;version:number;name:string;slug:string;parentId?:string|null;status?:string;description?:string;isFeatured?:boolean;}
 export interface Location {id:string;name:string;}

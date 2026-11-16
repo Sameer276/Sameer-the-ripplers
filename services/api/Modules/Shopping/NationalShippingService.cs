@@ -45,8 +45,8 @@ public sealed class NationalShippingService(RipplersDbContext db,TimeProvider cl
     {
         if(profile.PackagingWeightGrams is null)throw new DomainException(422,"Shipping packaging weight has not been approved.");
         var rows=await db.CartItems.AsNoTracking().Where(i=>i.CartId==cartId).Select(i=>new{i.Quantity,i.Variant.WeightKg,i.Variant.Physical}).ToArrayAsync(ct);
-        if(rows.Length==0||rows.Any(i=>!i.Physical||i.WeightKg<=0))throw new DomainException(422,"Every item needs a verified physical shipping weight before checkout.");
-        var weight=decimal.Ceiling(rows.Sum(i=>i.WeightKg*i.Quantity)*1000)+profile.PackagingWeightGrams.Value;
+        if(rows.Length==0||rows.Any(i=>!i.Physical||i.WeightKg is null or <=0))throw new DomainException(422,"Every item needs a verified physical shipping weight before checkout.");
+        var weight=decimal.Ceiling(rows.Sum(i=>i.WeightKg!.Value*i.Quantity)*1000)+profile.PackagingWeightGrams.Value;
         if(weight<=0||weight>100000000)throw new DomainException(422,"The parcel exceeds the configured weight range.");
         return(long)weight;
     }

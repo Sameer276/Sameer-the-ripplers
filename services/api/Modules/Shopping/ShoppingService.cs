@@ -38,7 +38,7 @@ public sealed class ShoppingService(RipplersDbContext db,ShoppingSession session
         var imageMap=images.GroupBy(i=>i.ProductId).ToDictionary(g=>g.Key,g=>g.Select(i=>media.Public(i.Image)).OfType<CatalogMediaDto>().FirstOrDefault());
         var items=lines.Select(i=>
         {
-            var v=i.Variant;var stock=available.GetValueOrDefault(v.Id);var unavailable=v.Product.Status!=PublicationStatus.Active||v.ArchivedAt!=null?"This product is no longer available.":!v.TrackInventory?"Stock tracking must be configured before this item can be ordered.":v.Price<=0?"This item has no valid selling price.":stock<i.Quantity?"Not enough stock for the requested quantity.":null;
+            var v=i.Variant;var stock=available.GetValueOrDefault(v.Id);var unavailable=v.Product.Status!=PublicationStatus.Active||v.ArchivedAt!=null?"This product is no longer available.":!v.TrackInventory?"Stock tracking must be configured before this item can be ordered.":v.Price<=0?"This item has no valid selling price.":v.Physical&&v.WeightKg==null?"Shipping weight is not configured for this item.":stock<i.Quantity?"Not enough stock for the requested quantity.":null;
             var image=imageMap.GetValueOrDefault(v.ProductId);var thumbnail=image?.Sources.OrderBy(s=>Math.Abs(s.Width-320)).FirstOrDefault()?.Url;
             var options=string.Join(" / ",v.OptionValues.OrderBy(l=>l.OptionValue.Option.SortOrder).Select(l=>l.OptionValue.Option.Name+": "+l.OptionValue.Label));if(options.Length==0)options="Default variant";
             return new CartLineDto(v.Id,v.Product.Title,v.Product.Slug,options,i.Quantity,v.Price,ShoppingValidation.Money(v.Price*i.Quantity),i.SeenPrice!=v.Price,stock,unavailable,thumbnail);
@@ -54,7 +54,7 @@ public sealed class ShoppingService(RipplersDbContext db,ShoppingSession session
         if(quantity==0){if(item is not null)db.CartItems.Remove(item);}
         else
         {
-            var variant=await db.ProductVariants.AsNoTracking().Where(v=>v.Id==variantId&&v.ArchivedAt==null&&v.Product.Status==PublicationStatus.Active&&v.TrackInventory&&v.Price>0).SingleOrDefaultAsync(ct)??throw new DomainException(409,"This variant is not available for purchase.");
+            var variant=await db.ProductVariants.AsNoTracking().Where(v=>v.Id==variantId&&v.ArchivedAt==null&&v.Product.Status==PublicationStatus.Active&&v.TrackInventory&&v.Price>0&&(!v.Physical||v.WeightKg!=null)).SingleOrDefaultAsync(ct)??throw new DomainException(409,"This variant is not available for purchase.");
             var stock=await db.InventoryBalances.Where(b=>b.VariantId==variantId&&b.Location.Enabled).SumAsync(b=>(long?)(b.OnHand-b.Reserved),ct)??0;
             if(stock<quantity)throw new DomainException(409,"Not enough stock for that quantity. Review current availability.");
             if(item is null){if(await db.CartItems.CountAsync(i=>i.CartId==cart.Id,ct)>=50)throw new DomainException(400,"A cart supports up to 50 different variants.");item=new CartItem{CartId=cart.Id,VariantId=variantId,SeenPrice=variant.Price};db.CartItems.Add(item);}item.Quantity=quantity;

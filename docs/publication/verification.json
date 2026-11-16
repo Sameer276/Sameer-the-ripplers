@@ -1,0 +1,108 @@
+{
+  "verifiedAt": "2026-11-15T22:45:09.274Z",
+  "origin": "https://localhost:7080",
+  "products": 58,
+  "variants": 175,
+  "collections": 14,
+  "publicImages": 169,
+  "screens": [
+    {
+      "viewport": "desktop",
+      "page": "home",
+      "path": "/",
+      "status": 200,
+      "overflow": false,
+      "broken": []
+    },
+    {
+      "viewport": "desktop",
+      "page": "listing",
+      "path": "/products",
+      "status": 200,
+      "overflow": false,
+      "broken": []
+    },
+    {
+      "viewport": "desktop",
+      "page": "category",
+      "path": "/categories/shop-all",
+      "status": 200,
+      "overflow": false,
+      "broken": []
+    },
+    {
+      "viewport": "desktop",
+      "page": "collections",
+      "path": "/collections",
+      "status": 200,
+      "overflow": false,
+      "broken": []
+    },
+    {
+      "viewport": "desktop",
+      "page": "collection",
+      "path": "/collections/baggy-trousers",
+      "status": 200,
+      "overflow": false,
+      "broken": []
+    },
+    {
+      "viewport": "desktop",
+      "page": "product",
+      "path": "/products/premium-grey-trouser",
+      "status": 200,
+      "overflow": false,
+      "broken": []
+    },
+    {
+      "viewport": "mobile",
+      "page": "home",
+      "path": "/",
+      "status": 200,
+      "overflow": false,
+      "broken": []
+    },
+    {
+      "viewport": "mobile",
+      "page": "listing",
+      "path": "/products",
+      "status": 200,
+      "overflow": false,
+      "broken": []
+    },
+    {
+      "viewport": "mobile",
+      "page": "category",
+      "path": "/categories/shop-all",
+      "status": 200,
+      "overflow": false,
+      "broken": []
+    },
+    {
+      "viewport": "mobile",
+      "page": "collections",
+      "path": "/collections",
+      "status": 200,
+      "overflow": false,
+      "broken": []
+    },
+    {
+      "viewport": "mobile",
+      "page": "collection",
+      "path": "/collections/baggy-trousers",
+      "status": 200,
+      "overflow": false,
+      "broken": []
+    },
+    {
+      "viewport": "mobile",
+      "page": "product",
+      "path": "/products/premium-grey-trouser",
+      "status": 200,
+      "overflow": false,
+      "broken": []
+    }
+  ],
+  "browserErrors": [],
+  "checkoutEnabled": false
+}

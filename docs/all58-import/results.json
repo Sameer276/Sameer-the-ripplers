@@ -1,0 +1,34 @@
+{
+  "verifiedAt": "2026-11-15T22:15:49.9176308+00:00",
+  "database": "ripplers",
+  "importedProducts": 58,
+  "variants": 175,
+  "collections": 14,
+  "imageReferences": 169,
+  "uniqueSourceImageUrls": 168,
+  "originalChecksumsVerified": 169,
+  "derivativesAccessible": 169,
+  "unconfiguredWeights": 53,
+  "nullMerchantSkus": 85,
+  "allDraft": true,
+  "inventoryWrites": 0,
+  "needsReview": 58,
+  "existingRecordsUnchanged": true,
+  "preservationDifferences": [],
+  "missingProducts": [],
+  "importErrors": [],
+  "tests": {
+    "backendPassed": 166,
+    "adminDesktopMobilePassed": 12,
+    "full58RehearsalPassed": 1
+  },
+  "backup": {
+    "path": "C:\\Projects\\the-ripplers\\.local\\catalog-backups\\before-all58-9c601f53ea2e4b8984e1d784d06e34e2.dump",
+    "sha256": "e8a4438f38d4321b93d3e95d77baa8b7f822d62d049dad873ba78f48b1c28973",
+    "bytes": 208318,
+    "restoredSuccessfully": true,
+    "database": "ripplers"
+  },
+  "planSha256": "560d8096e55639a394f60c096508ac642b80b8de931b511191c335718e35425a",
+  "safeRetryJournalEvents": 130
+}
