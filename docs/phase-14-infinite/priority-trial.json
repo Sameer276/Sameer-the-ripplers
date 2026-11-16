@@ -1,0 +1,8 @@
+{
+  "method": "Same default simulated mobile Lighthouse settings as baseline; one diagnostic trial, requiring repeated confirmation.",
+  "performance": 89,
+  "lcpMs": 3731.2505999999994,
+  "cls": 0,
+  "tbtMs": 63.5,
+  "raw": ".local/infinite-priority-trial.json"
+}

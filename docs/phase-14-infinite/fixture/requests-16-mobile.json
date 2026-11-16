@@ -1,0 +1,12 @@
+{
+  "initialSSR": 12,
+  "requests": [
+    {
+      "page": 2,
+      "size": 12
+    }
+  ],
+  "loaded": 16,
+  "unique": 16,
+  "errors": []
+}

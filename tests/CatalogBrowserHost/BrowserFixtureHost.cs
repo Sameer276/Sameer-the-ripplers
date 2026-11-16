@@ -31,7 +31,8 @@ internal static class BrowserFixtureHost
         var seed = await CatalogFixture.SeedAsync(fixture);
         await using (var db = fixture.OpenDb())
         {
-            db.Products.AddRange(Enumerable.Range(1, 14).Select(index => new Product
+            var count=Environment.GetEnvironmentVariable("RIPPLERS_LARGE_CATALOG_BROWSER")=="1"?498:14;
+            db.Products.AddRange(Enumerable.Range(1, count).Select(index => new Product
             {
                 Title = $"Test pagination record {index:00}", Slug = $"test-pagination-{index}", Status = PublicationStatus.Active,
                 Variants = [new ProductVariant { Price = 3000 + index, TrackInventory = false }]

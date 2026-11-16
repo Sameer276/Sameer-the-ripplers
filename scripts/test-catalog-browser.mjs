@@ -4,11 +4,12 @@ import { resolve } from 'node:path';
 
 // Test data lives only in a guarded ripplers_test_<uuid> PostgreSQL database.
 const preview = process.argv.includes('--preview');
+const largeCatalog=process.argv.includes('--large-catalog');
 const foundation = process.argv.includes('--foundation');
 const stopFile = resolve('.local/catalog-preview.stop');
 if (preview) rmSync(stopFile, { force: true });
 const dotnet = process.platform === 'win32' && existsSync('.tools/dotnet/dotnet.exe') ? resolve('.tools/dotnet/dotnet.exe') : 'dotnet';
-const environment = { ...process.env, STOREFRONT_IMAGE_ORIGINS: 'http://127.0.0.1:5085', DOTNET_CLI_HOME: resolve('.tools/dotnet-home'), NUGET_PACKAGES: resolve('.tools/nuget'), DOTNET_CLI_TELEMETRY_OPTOUT: '1', ...(foundation ? {RIPPLERS_EMPTY_BROWSER:'1',RIPPLERS_FOUNDATION_STORE_ORIGIN:'http://127.0.0.1:4300'} : {}) };
+const environment = { ...process.env, ...(largeCatalog?{RIPPLERS_LARGE_CATALOG_BROWSER:"1"}:{}), STOREFRONT_IMAGE_ORIGINS: 'http://127.0.0.1:5085', DOTNET_CLI_HOME: resolve('.tools/dotnet-home'), NUGET_PACKAGES: resolve('.tools/nuget'), DOTNET_CLI_TELEMETRY_OPTOUT: '1', ...(foundation ? {RIPPLERS_EMPTY_BROWSER:'1',RIPPLERS_FOUNDATION_STORE_ORIGIN:'http://127.0.0.1:4300'} : {}) };
 let finishPreview, runner;
 const previewDone = new Promise(resolve => { finishPreview = resolve; });
 const interrupt = () => { runner?.kill(); finishPreview(); };
@@ -51,7 +52,7 @@ try {
     await previewDone;
     clearInterval(watcher); rmSync(stopFile, { force: true });
   } else {
-    runner = spawnNode('node_modules/@playwright/test/cli.js', ['test', foundation ? '--config=playwright.config.ts' : '--config=playwright.catalog.config.ts', ...process.argv.slice(2).filter(arg=>arg!=='--foundation')], environment);
+    runner = spawnNode('node_modules/@playwright/test/cli.js', ['test', foundation ? '--config=playwright.config.ts' : '--config=playwright.catalog.config.ts', ...process.argv.slice(2).filter(arg=>!['--foundation','--large-catalog'].includes(arg))], environment);
     runner.stdout.pipe(process.stdout); runner.stderr.pipe(process.stderr);
     const result = await exitOf(runner); process.exitCode = result.code ?? 1;
   }

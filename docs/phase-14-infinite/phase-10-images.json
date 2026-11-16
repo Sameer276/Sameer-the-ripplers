@@ -1,0 +1,33 @@
+{
+  "testOnly": true,
+  "productionComposeDeployed": false,
+  "images": [
+    {
+      "service": "api",
+      "user": "1654",
+      "readOnly": true,
+      "network": "none",
+      "publishedPorts": 0,
+      "liveness": true,
+      "sizeBytes": 278038386
+    },
+    {
+      "service": "storefront",
+      "user": "node",
+      "readOnly": true,
+      "network": "none",
+      "publishedPorts": 0,
+      "liveness": true,
+      "sizeBytes": 248258491
+    },
+    {
+      "service": "admin",
+      "user": "101",
+      "readOnly": true,
+      "network": "none",
+      "publishedPorts": 0,
+      "liveness": true,
+      "sizeBytes": 31930412
+    }
+  ]
+}

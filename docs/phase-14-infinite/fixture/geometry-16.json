@@ -1,0 +1,44 @@
+[
+  {
+    "viewport": 375,
+    "columns": 2,
+    "width": 185.5,
+    "height": 278.25,
+    "overflow": false
+  },
+  {
+    "viewport": 768,
+    "columns": 2,
+    "width": 381,
+    "height": 571.5,
+    "overflow": false
+  },
+  {
+    "viewport": 1024,
+    "columns": 3,
+    "width": 337.328125,
+    "height": 505.984375,
+    "overflow": false
+  },
+  {
+    "viewport": 1440,
+    "columns": 4,
+    "width": 355.5,
+    "height": 533.25,
+    "overflow": false
+  },
+  {
+    "viewport": 1920,
+    "columns": 4,
+    "width": 475.5,
+    "height": 713.25,
+    "overflow": false
+  },
+  {
+    "viewport": 2560,
+    "columns": 4,
+    "width": 635.5,
+    "height": 953.25,
+    "overflow": false
+  }
+]

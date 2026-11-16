@@ -1,0 +1,16 @@
+{
+  "testOnly": true,
+  "tool": "PostgreSQL 18 pg_dump/pg_restore and restic",
+  "encryptedAuthenticatedRepository": true,
+  "plaintextDumpOnDisk": false,
+  "backupAndIntegrityCheckSeconds": 12.0791305,
+  "restoreAndVerificationSeconds": 4.979297,
+  "migrations": 12,
+  "onHand": 10,
+  "reserved": 2,
+  "activeReservations": 1,
+  "movements": 1,
+  "realDatabaseOverwriteRefused": true,
+  "nonemptyTargetRefused": true,
+  "objectStorageFullDisasterRestoreVerified": false
+}

@@ -106,6 +106,7 @@ test('LCP images are discovered by SSR without duplicate hero requests or eager 
   // The same imaged product is fourth on the second descending-price page.
   await page.goto('/products?sort=price-desc&page=2');
   await expect(page.locator('rip-product-card').nth(3).locator('img')).toHaveAttribute('loading','lazy');
+  await expect(page.locator('rip-product-card').nth(3).locator('img')).toHaveAttribute('fetchpriority','low');
 });
 
 test('published listing hydrates without repeating catalog reads or browser errors', async ({ page }) => {
@@ -181,8 +182,8 @@ test('cross-variant combinations do not falsely match, and empty results can be 
 test('pagination and price sorting are URL backed', async ({ page, isMobile }) => {
   await page.goto('/products?sort=price-asc');
   await expect(page.locator('rip-product-card h3').first()).toHaveText('Test cotton study');
-  await page.getByRole('link', { name: 'Next page', exact: true }).click();
-  await expect(page).toHaveURL(/page=2/); await expect(page.locator('rip-product-card')).toHaveCount(4);
+  await page.locator('rip-load-more').scrollIntoViewIfNeeded();
+  await expect(page.locator('rip-product-card')).toHaveCount(16); await expect(page).not.toHaveURL(/page=2/);
   await page.goto('/products'); await openFilters(page, isMobile);
   await page.locator('#catalog-filters').getByRole('combobox', { name: 'Sort by', exact: true }).selectOption('price-desc');
   await page.getByRole('button', { name: 'Apply filters' }).click();

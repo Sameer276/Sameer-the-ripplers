@@ -1,0 +1,15 @@
+{
+  "width": 768,
+  "geometry": {
+    "width": 381,
+    "height": 571.5,
+    "columns": "381px 381px",
+    "overflow": false
+  },
+  "listingAudit": [],
+  "drawerAudit": [],
+  "errors": [],
+  "initialSSR": 12,
+  "appendRequests": [],
+  "loaded": 12
+}

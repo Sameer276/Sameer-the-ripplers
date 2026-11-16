@@ -1,0 +1,73 @@
+{
+  "backend": {
+    "passed": 166,
+    "failed": 0
+  },
+  "normalCatalog": {
+    "passed": 56,
+    "skippedLargeOnly": 4,
+    "failed": 0
+  },
+  "large500Catalog": {
+    "passed": 16,
+    "failed": 0
+  },
+  "shopping": {
+    "passed": 6,
+    "failed": 0
+  },
+  "engagement": {
+    "passed": 4,
+    "failed": 0
+  },
+  "totalBrowserPassed": 82,
+  "builds": {
+    "storefront": "passed",
+    "admin": "passed"
+  },
+  "realCatalogCount": 59,
+  "realCatalogBatches": [
+    12,
+    12,
+    12,
+    12,
+    11
+  ],
+  "largeFixture": {
+    "products": 500,
+    "totalPages": 42,
+    "appendPages": 41,
+    "lastBatch": 8
+  },
+  "initialRawKB": {
+    "storefront": 336.13,
+    "admin": 305.28
+  },
+  "deployed": false,
+  "checkoutEnabled": false,
+  "realOrders": 0,
+  "performance": {
+    "mobile": {
+      "performance": 89,
+      "lcpMs": 3729.6980000000003,
+      "tbtMs": 58.5,
+      "cls": 0
+    },
+    "desktop": {
+      "mode": "desktop",
+      "performance": 100,
+      "accessibility": 100,
+      "lcpMs": 697.7875,
+      "cls": 0,
+      "tbtMs": 0,
+      "ttfbMs": 165
+    }
+  },
+  "mobilePerformanceTargetMet": false,
+  "fieldCoreWebVitals": "Not measured",
+  "finalPriorityCatalogRegression": {
+    "passed": 56,
+    "failed": 0,
+    "skippedLargeOnly": 4
+  }
+}

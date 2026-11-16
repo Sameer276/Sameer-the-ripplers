@@ -1,0 +1,52 @@
+{
+  "change": "Low fetch priority on nonpriority catalog images; first two LCP candidates remain eager/high priority. Original photos and image URLs unchanged.",
+  "baseline": {
+    "mobile": {
+      "performance": 88,
+      "lcpMs": 3903.656,
+      "tbtMs": 28,
+      "cls": 0
+    },
+    "desktop": {
+      "mode": "desktop",
+      "performance": 100,
+      "accessibility": 100,
+      "lcpMs": 723.2405,
+      "cls": 0,
+      "tbtMs": 0,
+      "ttfbMs": 163
+    }
+  },
+  "final": {
+    "mobile": {
+      "performance": 89,
+      "lcpMs": 3729.6980000000003,
+      "tbtMs": 58.5,
+      "cls": 0
+    },
+    "desktop": {
+      "mode": "desktop",
+      "performance": 100,
+      "accessibility": 100,
+      "lcpMs": 697.7875,
+      "cls": 0,
+      "tbtMs": 0,
+      "ttfbMs": 165
+    }
+  },
+  "mobileLcpReductionMs": 173.95799999999963,
+  "mobileLcpReductionPercent": 4.456284057816561,
+  "targets": {
+    "mobile95": false,
+    "desktop98": true,
+    "mobileLabLcp2500": false,
+    "cls01": true,
+    "fieldP75Lcp": "Not available for local store",
+    "fieldINP": "Not measured"
+  },
+  "limitations": [
+    "Only the image-priority experiment has a same-environment before/after comparison.",
+    "TBT varies between trials and is not field INP.",
+    "The first existing 640px WebP is approximately 108kB; no original images were changed."
+  ]
+}

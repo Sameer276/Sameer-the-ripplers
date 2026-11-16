@@ -1,0 +1,53 @@
+{
+  "readOnly": true,
+  "total": 59,
+  "unique": 59,
+  "pages": [
+    {
+      "page": 1,
+      "requested": 12,
+      "returned": 12,
+      "totalItems": 59,
+      "headersMs": 78.5,
+      "elapsedMs": 80.06,
+      "bodyBytes": 20654
+    },
+    {
+      "page": 2,
+      "requested": 12,
+      "returned": 12,
+      "totalItems": 59,
+      "headersMs": 28.83,
+      "elapsedMs": 29.33,
+      "bodyBytes": 20670
+    },
+    {
+      "page": 3,
+      "requested": 12,
+      "returned": 12,
+      "totalItems": 59,
+      "headersMs": 25.02,
+      "elapsedMs": 25.38,
+      "bodyBytes": 20523
+    },
+    {
+      "page": 4,
+      "requested": 12,
+      "returned": 12,
+      "totalItems": 59,
+      "headersMs": 31.69,
+      "elapsedMs": 31.95,
+      "bodyBytes": 18251
+    },
+    {
+      "page": 5,
+      "requested": 12,
+      "returned": 11,
+      "totalItems": 59,
+      "headersMs": 26.03,
+      "elapsedMs": 26.31,
+      "bodyBytes": 14363
+    }
+  ],
+  "method": "Sequential local HTTP reads including TLS, API processing and transport; not isolated SQL timings."
+}

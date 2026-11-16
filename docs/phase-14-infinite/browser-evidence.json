@@ -1,0 +1,101 @@
+{
+  "browser": "Edge 157 / Playwright 1.65",
+  "height": 1000,
+  "results": [
+    {
+      "width": 375,
+      "geometry": {
+        "width": 185.5,
+        "height": 278.25,
+        "columns": "185.5px 185.5px",
+        "overflow": false
+      },
+      "listingAudit": [],
+      "drawerAudit": [],
+      "errors": [],
+      "initialSSR": 12,
+      "appendRequests": [],
+      "loaded": 12
+    },
+    {
+      "width": 768,
+      "geometry": {
+        "width": 381,
+        "height": 571.5,
+        "columns": "381px 381px",
+        "overflow": false
+      },
+      "listingAudit": [],
+      "drawerAudit": [],
+      "errors": [],
+      "initialSSR": 12,
+      "appendRequests": [],
+      "loaded": 12
+    },
+    {
+      "width": 1024,
+      "geometry": {
+        "width": 337.328125,
+        "height": 505.984375,
+        "columns": "337.328px 337.328px 337.344px",
+        "overflow": false
+      },
+      "listingAudit": [],
+      "drawerAudit": [],
+      "errors": [],
+      "initialSSR": 12,
+      "appendRequests": [],
+      "loaded": 12
+    },
+    {
+      "width": 1440,
+      "geometry": {
+        "width": 355.5,
+        "height": 533.25,
+        "columns": "355.5px 355.5px 355.5px 355.5px",
+        "overflow": false
+      },
+      "listingAudit": [],
+      "drawerAudit": [],
+      "errors": [],
+      "initialSSR": 12,
+      "appendRequests": [],
+      "loaded": 12
+    },
+    {
+      "width": 1920,
+      "geometry": {
+        "width": 475.5,
+        "height": 713.25,
+        "columns": "475.5px 475.5px 475.5px 475.5px",
+        "overflow": false
+      },
+      "listingAudit": [],
+      "drawerAudit": [],
+      "errors": [],
+      "initialSSR": 12,
+      "appendRequests": [
+        {
+          "page": "2",
+          "size": "12"
+        }
+      ],
+      "loaded": 24
+    },
+    {
+      "width": 2560,
+      "geometry": {
+        "width": 635.5,
+        "height": 953.25,
+        "columns": "635.5px 635.5px 635.5px 635.5px",
+        "overflow": false
+      },
+      "listingAudit": [],
+      "drawerAudit": [],
+      "errors": [],
+      "initialSSR": 12,
+      "appendRequests": [],
+      "loaded": 12
+    }
+  ]
+}
