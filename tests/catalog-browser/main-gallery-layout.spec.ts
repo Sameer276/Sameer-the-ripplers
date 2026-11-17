@@ -5,7 +5,7 @@ test('main gallery fills its portrait frame for every image and viewport',async(
  for(const width of [1920,1440,1024,768,390]){
   await page.setViewportSize({width,height:1000});
   for(const index of [1,2]){
-   await page.getByRole('button',{name:`View product image ${index}`,exact:true}).click();const image=page.locator('.main-image img');await image.evaluate((img:HTMLImageElement)=>img.decode());
+   await page.getByRole('button',{name:`View product image ${index}`,exact:true}).click();const image=page.locator('.main-image img');await expect.poll(()=>image.evaluate((img:HTMLImageElement)=>img.complete&&img.naturalWidth>0)).toBe(true);await image.evaluate((img:HTMLImageElement)=>img.decode());
    const geometry=await image.evaluate((img:HTMLImageElement)=>{const frame=img.parentElement!.getBoundingClientRect(),r=img.getBoundingClientRect();return {width:frame.width,height:frame.height,imageWidth:r.width,imageHeight:r.height,fit:getComputedStyle(img).objectFit,position:getComputedStyle(img).objectPosition};});
    expect(geometry.fit).toBe('cover');expect(geometry.position).toBe('50% 50%');expect(geometry.height/geometry.width).toBeCloseTo(4/3,2);expect(Math.abs(geometry.imageHeight-geometry.height)).toBeLessThan(.5);expect(Math.abs(geometry.imageWidth-geometry.width)).toBeLessThan(.5);await expect(image).toHaveAttribute('loading','eager');await expect(image).toHaveAttribute('fetchpriority','high');
   }

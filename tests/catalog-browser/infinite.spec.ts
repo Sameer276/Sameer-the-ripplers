@@ -4,7 +4,7 @@ import {mkdirSync,writeFileSync} from 'node:fs';
 const large=process.env['RIPPLERS_LARGE_CATALOG_BROWSER']==='1';
 test('requested viewport widths retain fitting columns and proportional images',async({page})=>{
  await page.goto('/products?sort=price-asc');const measurements=[];
- for(const [width,columns] of [[375,2],[768,2],[1024,3],[1440,4],[1920,4],[2560,4]]){await page.setViewportSize({width,height:1000});await expect(page.locator('rip-catalog-grid')).toHaveAttribute('data-columns',String(columns));const geometry=await page.locator('rip-product-card').first().evaluate(card=>{const r=card.querySelector('rip-image-frame')!.getBoundingClientRect();return {width:r.width,height:r.height,overflow:document.documentElement.scrollWidth>innerWidth};});expect(geometry.height/geometry.width).toBeCloseTo(1.5,2);expect(geometry.overflow).toBe(false);measurements.push({viewport:width,columns,...geometry});}
+ for(const [width,columns] of [[375,2],[768,2],[1024,3],[1440,4],[1920,4],[2560,4]]){await page.setViewportSize({width,height:1000});await expect(page.locator('rip-catalog-grid')).toHaveAttribute('data-columns',String(columns));const geometry=await page.locator('rip-product-card').first().evaluate(card=>{const r=card.querySelector('rip-image-frame')!.getBoundingClientRect();return {width:r.width,height:r.height,overflow:document.documentElement.scrollWidth>innerWidth};});expect(geometry.height/geometry.width).toBeCloseTo(width<768?4/3:1.5,2);expect(geometry.overflow).toBe(false);measurements.push({viewport:width,columns,...geometry});}
  mkdirSync('docs/phase-14-infinite/fixture',{recursive:true});writeFileSync(`docs/phase-14-infinite/fixture/geometry-${large?'500':'16'}.json`,JSON.stringify(measurements,null,2));
 });
 test('SSR batches, automatic append, deduplication and end-of-results use real pagination',async({page,request},info)=>{
@@ -16,7 +16,7 @@ test('SSR batches, automatic append, deduplication and end-of-results use real p
  expect(reads).toEqual([{page:2,size:12}]);
  if(!large)await expect(page.locator('rip-load-more')).toContainText('All products in this selection are shown.');
  const ids=await page.locator('rip-product-card h3 a').evaluateAll(links=>links.map(a=>a.getAttribute('href')));expect(new Set(ids).size).toBe(ids.length);
- await page.getByRole('button',{name:'2 columns',exact:true}).click();await expect(page.locator('rip-product-card')).toHaveCount(large?24:16);expect(reads).toEqual([{page:2,size:12}]);
+ if(!info.project.name.includes('mobile'))await page.getByRole('button',{name:'2 columns',exact:true}).click();await expect(page.locator('rip-product-card')).toHaveCount(large?24:16);expect(reads).toEqual([{page:2,size:12}]);
  mkdirSync('docs/phase-14-infinite/fixture',{recursive:true});await page.locator('rip-product-card').nth(12).scrollIntoViewIfNeeded();await page.screenshot({path:`docs/phase-14-infinite/fixture/append-${large?'500':'16'}-${info.project.name}.png`});
  writeFileSync(`docs/phase-14-infinite/fixture/requests-${large?'500':'16'}-${info.project.name}.json`,JSON.stringify({initialSSR:12,requests:reads,loaded:ids.length,unique:new Set(ids).size,errors},null,2));expect(errors).toEqual([]);
 });

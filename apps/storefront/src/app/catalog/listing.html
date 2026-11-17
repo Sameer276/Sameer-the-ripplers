@@ -1,5 +1,5 @@
 ﻿<section class="listing-heading">
-<div class="heading-row"><nav class="breadcrumb" aria-label="Breadcrumb"><a routerLink="/">Home</a><span aria-hidden="true">/</span><a routerLink="/products">Shop</a><span aria-hidden="true">/</span><h1>{{heading()}}</h1></nav><div class="listing-controls"><rip-grid-density/><rip-filter-drawer [count]="activeCount()">
+<div class="heading-row"><nav class="breadcrumb" aria-label="Breadcrumb"><a routerLink="/">Home</a><span aria-hidden="true">/</span><a routerLink="/products">Shop</a><span aria-hidden="true">/</span><h1>{{heading()}}</h1></nav><div class="mobile-catalog-title" aria-hidden="true">{{heading()}} @if(state().data;as data){<span>({{data.page.totalItems}})</span>}</div><div class="listing-controls"><rip-grid-density/><rip-filter-drawer [count]="activeCount()">
 @for(key of [filterKey()];track key){<form id="catalog-filters" method="get" (submit)="apply($event)"><div class="filter-fields">
 <rip-filter-accordion label="Search"><label class="field">Search<input type="search" name="q" maxlength="100" [attr.value]="value('q')" placeholder="Search the catalog"></label></rip-filter-accordion>
 @if(state().data;as data){

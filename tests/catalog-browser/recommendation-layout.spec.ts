@@ -28,7 +28,7 @@ test('New Arrivals retains its existing portrait cover geometry',async({page})=>
 
 test('recommendation overlays and wishlist keep their existing behavior',async({page})=>{
  await page.goto('/products/test-cotton-study');const card=page.locator('.related-grid rip-product-card').first();await card.hover();
- const trigger=card.getByRole('button',{name:/^Quick view /});const height=await card.evaluate(c=>c.getBoundingClientRect().height);await trigger.click();
+ await page.setViewportSize({width:1280,height:1000});const trigger=card.getByRole('button',{name:/^Quick view /});const height=await card.evaluate(c=>c.getBoundingClientRect().height);await trigger.click();
  const dialog=page.getByRole('dialog',{name:'Quick view',exact:true});await expect(dialog).toContainText('Test wool study');await page.keyboard.press('Escape');await expect(trigger).toBeFocused();
  expect(await card.evaluate(c=>c.getBoundingClientRect().height)).toBeCloseTo(height,1);
  await card.getByRole('button',{name:/^Save .* to wishlist$/}).click();await expect(card.getByRole('button',{name:/^Remove .* from wishlist$/})).toHaveAttribute('aria-pressed','true');

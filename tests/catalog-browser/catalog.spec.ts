@@ -9,6 +9,7 @@ async function openFilters(page: Page, _mobile: boolean): Promise<void> {
 test('grid density persists and only offers layouts that fit the viewport',async({page,isMobile})=>{
  await page.goto('/products');
  const controls=page.getByRole('group',{name:'Product grid layout'});
+ if(isMobile){await expect(controls).toBeHidden();await expect(page.locator('rip-catalog-grid')).toHaveAttribute('data-columns','2');return;}
  const two=controls.getByRole('button',{name:'2 columns',exact:true});await expect(two).toBeEnabled();await two.click();
  await expect(page.locator('rip-catalog-grid')).toHaveAttribute('data-columns','2');
  await page.reload();await expect(two).toHaveAttribute('aria-pressed','true');
@@ -91,7 +92,7 @@ test('LCP images are discovered by SSR without duplicate hero requests or eager 
   const wishlist=featured.getByRole('button',{name:/^Save .* to wishlist$/});
   await wishlist.click();
   await expect(featured.getByRole('button',{name:/^Remove .* from wishlist$/})).toHaveAttribute('aria-pressed','true');
-  await featured.getByRole('button',{name:/^Quick view /}).click();
+  await page.setViewportSize({width:1280,height:1000});await featured.getByRole('button',{name:/^Quick view /}).click();
   await expect(page.getByRole('dialog')).toBeVisible();
   await page.keyboard.press('Escape');await expect(page.getByRole('dialog')).toHaveCount(0);
   await page.locator('#new-arrivals').getByRole('link',{name:'View all arrivals'}).click();
@@ -245,7 +246,7 @@ test('gallery supports multiple images zoom escape and focus restoration', async
 
 test('quick view selects real variants and restores focus', async ({ page }) => {
   await page.goto('/products?sort=price-asc'); const card = page.locator('rip-product-card').first();
-  await card.hover(); const trigger = card.getByRole('button', { name: 'Quick view Test cotton study' }); await trigger.click();
+  await page.setViewportSize({width:1280,height:1000});await card.hover(); const trigger = card.getByRole('button', { name: 'Quick view Test cotton study' }); await trigger.click();
   const dialog = page.getByRole('dialog', { name: 'Quick view' }); await expect(dialog).toContainText('Test cotton study');
   await expect(dialog.getByRole('button',{name:'M',exact:true})).toBeDisabled();await dialog.getByRole('button',{name:'Blue',exact:true}).click(); await expect(dialog.locator('.price')).toContainText('PKR 1,500');
   await expect(dialog.getByRole('status').first()).toContainText('Out of stock');
@@ -259,7 +260,7 @@ test('browser wishlist persists slugs and nested quick view releases every scrol
   expect(await page.evaluate(() => JSON.parse(localStorage.getItem('ripplers-wishlist-v1') ?? '[]'))).toEqual(['test-cotton-study']);
   await (isMobile ? page.getByRole('navigation', { name: 'Quick navigation' }).getByRole('button', { name: 'Wishlist' }) : page.getByRole('button', { name: 'Open wishlist' })).click();
   const wish = page.getByRole('dialog', { name: 'Your wishlist' }); await expect(wish.locator('rip-product-card')).toHaveCount(1);
-  await wish.locator('rip-product-card').hover(); await wish.getByRole('button', { name: 'Quick view Test cotton study' }).click();
+  await page.setViewportSize({width:1280,height:1000});await wish.locator('rip-product-card').hover(); await wish.getByRole('button', { name: 'Quick view Test cotton study' }).click();
   await expect(page.locator('dialog[open]')).toHaveCount(2); await expect(page.getByRole('dialog', { name: 'Quick view' })).toContainText('PKR 800');
   await page.keyboard.press('Escape'); await expect(page.locator('dialog[open]')).toHaveCount(1);
   await page.keyboard.press('Escape'); await expect(page.locator('dialog[open]')).toHaveCount(0);

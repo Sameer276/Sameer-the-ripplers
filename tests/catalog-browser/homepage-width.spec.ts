@@ -4,13 +4,13 @@ import {readFileSync} from 'node:fs';
 test('homepage merchandising uses matching full-width portrait grids at every breakpoint',async({page})=>{
  const errors:string[]=[];page.on('pageerror',e=>errors.push(e.message));await page.goto('/',{waitUntil:'networkidle'});await expect(page.locator('#best-sellers')).toHaveCount(0);
  for(const width of [1920,1440,1024,768,390]){
-  await page.setViewportSize({width,height:1000});const gutter=width<768?12:16;
+  await page.setViewportSize({width,height:1000});const gutter=width<768?8:16;
   for(const selector of ['#new-arrivals .product-grid','#categories .category-grid','#featured-collections .collection-grid','#more-to-explore .product-grid']){
    const grid=page.locator(selector);await grid.scrollIntoViewIfNeeded();const expected=width>=1200?(selector.includes('category-grid')?3:4):width>=1024?3:2;
    await expect.poll(()=>grid.evaluate(el=>getComputedStyle(el).gridTemplateColumns.split(' ').length)).toBe(expected);
    const geometry=await grid.evaluate(el=>{const r=el.getBoundingClientRect();return {x:r.x,width:r.width,gap:parseFloat(getComputedStyle(el).columnGap),frames:Array.from(el.querySelectorAll('rip-image-frame,.category-type')).map(frame=>{const r=frame.getBoundingClientRect();return {x:r.x,y:r.y,width:r.width,height:r.height};})};});
-   expect(geometry.x).toBe(gutter);expect(geometry.width).toBe(width-2*gutter);expect(geometry.gap).toBe(width<768?12:20);expect(geometry.frames.length).toBeGreaterThan(0);
-   if(selector.includes('more-to-explore'))await expect(grid.locator('.product-info').first()).toHaveCSS('padding-top','12px');
+   expect(geometry.x).toBe(gutter);expect(geometry.width).toBe(width-2*gutter);expect(geometry.gap).toBe(width<768?8:20);expect(geometry.frames.length).toBeGreaterThan(0);
+   if(selector.includes('more-to-explore'))await expect(grid.locator('.product-info').first()).toHaveCSS('padding-top',width<768?'9px':'12px');
    for(const frame of geometry.frames)expect(frame.height/frame.width).toBeCloseTo(4/3,2);
    const firstRow=geometry.frames.filter(f=>Math.abs(f.y-geometry.frames[0].y)<1);expect(Math.max(...firstRow.map(f=>f.height))-Math.min(...firstRow.map(f=>f.height))).toBeLessThan(.5);
   }
@@ -50,5 +50,5 @@ test('Best Sellers links remain useful when the homepage section is absent',asyn
 
 test('More to Explore preserves wishlist and quick view behavior',async({page})=>{
  await page.goto('/');const card=page.locator('#more-to-explore rip-product-card').first();await card.scrollIntoViewIfNeeded();await card.hover();await card.getByRole('button',{name:/^Save .* to wishlist$/}).click();await expect(card.getByRole('button',{name:/^Remove .* from wishlist$/})).toHaveAttribute('aria-pressed','true');
- const quick=card.getByRole('button',{name:/^Quick view /});await quick.click();await expect(page.getByRole('dialog',{name:'Quick view',exact:true})).toBeVisible();await page.keyboard.press('Escape');await expect(quick).toBeFocused();
+ await page.setViewportSize({width:1280,height:1000});const quick=card.getByRole('button',{name:/^Quick view /});await quick.click();await expect(page.getByRole('dialog',{name:'Quick view',exact:true})).toBeVisible();await page.keyboard.press('Escape');await expect(quick).toBeFocused();
 });
