@@ -1,0 +1,52 @@
+[
+  {
+    "width": 1920,
+    "arrivals": [
+      {
+        "width": 457,
+        "frameWidth": 457,
+        "frameHeight": 609.328125
+      },
+      {
+        "width": 457,
+        "frameWidth": 457,
+        "frameHeight": 609.328125
+      },
+      {
+        "width": 457,
+        "frameWidth": 457,
+        "frameHeight": 609.328125
+      },
+      {
+        "width": 457,
+        "frameWidth": 457,
+        "frameHeight": 609.328125
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "arrivals": [
+      {
+        "width": 177,
+        "frameWidth": 177,
+        "frameHeight": 236
+      },
+      {
+        "width": 177,
+        "frameWidth": 177,
+        "frameHeight": 236
+      },
+      {
+        "width": 177,
+        "frameWidth": 177,
+        "frameHeight": 236
+      },
+      {
+        "width": 177,
+        "frameWidth": 177,
+        "frameHeight": 236
+      }
+    ]
+  }
+]

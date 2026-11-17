@@ -306,6 +306,6 @@ test('homepage sections read published catalog data without invented popularity'
   await expect(page.locator('#featured-collections')).toContainText('Test collection');
   await expect(page.locator('#categories')).toContainText('Test parent');
   await expect(page.locator('#best-sellers rip-product-card')).toHaveCount(0);
-  await expect(page.locator('#best-sellers')).toContainText('real order data');
+  await expect(page.locator('#best-sellers')).toHaveCount(0);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBeTruthy();
 });

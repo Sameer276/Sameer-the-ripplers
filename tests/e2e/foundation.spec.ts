@@ -38,12 +38,12 @@ test('admin requires sign-in before showing private workspace', async ({ page })
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBeTruthy();
 });
 
-test('API failures produce a recoverable storefront message', async ({ page, isMobile }) => {
+test('API failures produce a recoverable storefront message', async ({ page }) => {
   // Fault injection applies to browser fetches. Wait for client bootstrap so a
   // native pre-hydration form submission cannot bypass the browser route mock.
   await page.goto(storefrontOrigin + '/products', { waitUntil: 'networkidle' });
   await page.route('**/api/v1/catalog/products?*', route => route.fulfill({ status: 503, json: { status: 503 } }));
-  if (isMobile) await page.getByRole('button', { name: /^Filters/ }).click();
+  await page.getByRole('button', { name: /^Filters/ }).click();
   await page.locator('#catalog-filters').getByLabel('Search', { exact: true }).fill('unavailable');
   const failure = page.waitForResponse(r => r.url().includes('/api/v1/catalog/products?') && r.status() === 503);
   await page.getByRole('button', { name: 'Apply filters' }).click();

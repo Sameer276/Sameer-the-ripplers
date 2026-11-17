@@ -12,14 +12,17 @@ import { CatalogSeo } from '../catalog/catalog.seo';
 import { loaded, loading } from '../catalog/catalog.models';
 import type { CatalogCard, CatalogHome, LoadState } from '../catalog/catalog.models';
 import { ContentStore } from '../content/content.store';
+import {NewsletterSignup} from '../customer/newsletter-signup';
 import { Skeleton } from '../ui/skeleton';
 import { DOCUMENT } from '@angular/common';
 
-@Component({ selector: 'rip-home', imports: [RouterLink, Button, Icon, CategoryCard, CollectionCard, ProductCard, ImageFrame, EmptyState, Skeleton], changeDetection: ChangeDetectionStrategy.OnPush, templateUrl: './home.html', styleUrl: './home.scss' })
+@Component({ selector: 'rip-home', imports: [RouterLink, Button, Icon, CategoryCard, CollectionCard, ProductCard, ImageFrame, EmptyState, Skeleton, NewsletterSignup], changeDetection: ChangeDetectionStrategy.OnPush, templateUrl: './home.html', styleUrl: './home.scss' })
 export class Home {
   readonly content=inject(ContentStore);readonly hero=computed(()=>this.content.data()?.banners.find(b=>b.content.placement==='Hero'));readonly promotions=computed(()=>this.content.data()?.banners.filter(b=>b.content.placement==='Promotion')||[]);
   readonly shell = inject(OverlayState); readonly catalog = signal<LoadState<CatalogHome>>(loading()); private readonly api = inject(CatalogApi); private readonly destroy = inject(DestroyRef);
   readonly more = signal<CatalogCard[]>([]);
+  readonly merchandisingSizes='(max-width:767px) calc((100vw - 36px)/2), (max-width:1023px) calc((100vw - 52px)/2), (max-width:1199px) calc((100vw - 72px)/3), calc((100vw - 92px)/4)';
+  readonly categorySizes=computed(()=>(this.catalog().data?.categories?.length||0)>=4?this.merchandisingSizes:'(max-width:767px) calc((100vw - 36px)/2), (max-width:1023px) calc((100vw - 52px)/2), calc((100vw - 72px)/3)');
   constructor() {
     const document=inject(DOCUMENT);
     // Discover the same responsive LCP image in the SSR head, before the body

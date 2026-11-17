@@ -1,0 +1,652 @@
+[
+  {
+    "width": 1920,
+    "sections": {
+      "arrivals": {
+        "x": 16,
+        "width": 1888,
+        "columns": 4,
+        "gap": "20px",
+        "frames": [
+          {
+            "width": 457,
+            "height": 609.328125,
+            "y": 281.609375,
+            "loaded": true
+          },
+          {
+            "width": 457,
+            "height": 609.328125,
+            "y": 281.609375,
+            "loaded": true
+          },
+          {
+            "width": 457,
+            "height": 609.328125,
+            "y": 281.609375,
+            "loaded": true
+          },
+          {
+            "width": 457,
+            "height": 609.328125,
+            "y": 281.609375,
+            "loaded": true
+          }
+        ]
+      },
+      "categories": {
+        "x": 16,
+        "width": 1888,
+        "columns": 3,
+        "gap": "20px",
+        "frames": [
+          {
+            "width": 616,
+            "height": 821.328125,
+            "y": 165.4375,
+            "loaded": true
+          },
+          {
+            "width": 616,
+            "height": 821.328125,
+            "y": 165.4375,
+            "loaded": true
+          },
+          {
+            "width": 616,
+            "height": 821.328125,
+            "y": 165.4375,
+            "loaded": true
+          }
+        ]
+      },
+      "collections": {
+        "x": 16,
+        "width": 1888,
+        "columns": 4,
+        "gap": "20px",
+        "frames": [
+          {
+            "width": 457,
+            "height": 609.328125,
+            "y": 325.203125,
+            "loaded": true
+          },
+          {
+            "width": 457,
+            "height": 609.328125,
+            "y": 325.203125,
+            "loaded": true
+          },
+          {
+            "width": 457,
+            "height": 609.328125,
+            "y": 325.203125,
+            "loaded": true
+          },
+          {
+            "width": 457,
+            "height": 609.328125,
+            "y": 325.203125,
+            "loaded": true
+          }
+        ]
+      },
+      "more": {
+        "x": 16,
+        "width": 1888,
+        "columns": 4,
+        "gap": "20px",
+        "frames": [
+          {
+            "width": 457,
+            "height": 609.328125,
+            "y": 298.796875,
+            "loaded": true
+          },
+          {
+            "width": 457,
+            "height": 609.328125,
+            "y": 298.796875,
+            "loaded": true
+          },
+          {
+            "width": 457,
+            "height": 609.328125,
+            "y": 298.796875,
+            "loaded": true
+          },
+          {
+            "width": 457,
+            "height": 609.328125,
+            "y": 298.796875,
+            "loaded": true
+          }
+        ]
+      }
+    },
+    "consoleErrors": [],
+    "bestSellersHidden": true,
+    "arrivalsUnchanged": true
+  },
+  {
+    "width": 1440,
+    "sections": {
+      "arrivals": {
+        "x": 16,
+        "width": 1408,
+        "columns": 4,
+        "gap": "20px",
+        "frames": [
+          {
+            "width": 337,
+            "height": 449.328125,
+            "y": 453.609375,
+            "loaded": true
+          },
+          {
+            "width": 337,
+            "height": 449.328125,
+            "y": 453.609375,
+            "loaded": true
+          },
+          {
+            "width": 337,
+            "height": 449.328125,
+            "y": 453.609375,
+            "loaded": true
+          },
+          {
+            "width": 337,
+            "height": 449.328125,
+            "y": 453.609375,
+            "loaded": true
+          }
+        ]
+      },
+      "categories": {
+        "x": 16,
+        "width": 1408,
+        "columns": 3,
+        "gap": "20px",
+        "frames": [
+          {
+            "width": 456,
+            "height": 608,
+            "y": 271.4375,
+            "loaded": true
+          },
+          {
+            "width": 456,
+            "height": 608,
+            "y": 271.4375,
+            "loaded": true
+          },
+          {
+            "width": 456,
+            "height": 608,
+            "y": 271.4375,
+            "loaded": true
+          }
+        ]
+      },
+      "collections": {
+        "x": 16,
+        "width": 1408,
+        "columns": 4,
+        "gap": "20px",
+        "frames": [
+          {
+            "width": 337,
+            "height": 449.328125,
+            "y": 419.875,
+            "loaded": true
+          },
+          {
+            "width": 337,
+            "height": 449.328125,
+            "y": 419.875,
+            "loaded": true
+          },
+          {
+            "width": 337,
+            "height": 449.328125,
+            "y": 419.875,
+            "loaded": true
+          },
+          {
+            "width": 337,
+            "height": 449.328125,
+            "y": 419.875,
+            "loaded": true
+          }
+        ]
+      },
+      "more": {
+        "x": 16,
+        "width": 1408,
+        "columns": 4,
+        "gap": "20px",
+        "frames": [
+          {
+            "width": 337,
+            "height": 449.328125,
+            "y": 378.46875,
+            "loaded": true
+          },
+          {
+            "width": 337,
+            "height": 449.328125,
+            "y": 378.46875,
+            "loaded": true
+          },
+          {
+            "width": 337,
+            "height": 449.328125,
+            "y": 378.46875,
+            "loaded": true
+          },
+          {
+            "width": 337,
+            "height": 449.328125,
+            "y": 378.46875,
+            "loaded": true
+          }
+        ]
+      }
+    },
+    "consoleErrors": [],
+    "bestSellersHidden": true,
+    "arrivalsUnchanged": false
+  },
+  {
+    "width": 1024,
+    "sections": {
+      "arrivals": {
+        "x": 16,
+        "width": 992,
+        "columns": 3,
+        "gap": "20px",
+        "frames": [
+          {
+            "width": 317.328125,
+            "height": 423.09375,
+            "y": 445.921875,
+            "loaded": true
+          },
+          {
+            "width": 317.328125,
+            "height": 423.09375,
+            "y": 445.921875,
+            "loaded": true
+          },
+          {
+            "width": 317.34375,
+            "height": 423.125,
+            "y": 445.921875,
+            "loaded": true
+          },
+          {
+            "width": 317.328125,
+            "height": 423.09375,
+            "y": 1024.5,
+            "loaded": true
+          }
+        ]
+      },
+      "categories": {
+        "x": 16,
+        "width": 992,
+        "columns": 3,
+        "gap": "20px",
+        "frames": [
+          {
+            "width": 317.328125,
+            "height": 423.09375,
+            "y": 363.109375,
+            "loaded": true
+          },
+          {
+            "width": 317.328125,
+            "height": 423.09375,
+            "y": 363.109375,
+            "loaded": true
+          },
+          {
+            "width": 317.34375,
+            "height": 423.125,
+            "y": 363.109375,
+            "loaded": true
+          }
+        ]
+      },
+      "collections": {
+        "x": 16,
+        "width": 992,
+        "columns": 3,
+        "gap": "20px",
+        "frames": [
+          {
+            "width": 317.328125,
+            "height": 423.09375,
+            "y": 388.28125,
+            "loaded": true
+          },
+          {
+            "width": 317.328125,
+            "height": 423.09375,
+            "y": 388.28125,
+            "loaded": true
+          },
+          {
+            "width": 317.34375,
+            "height": 423.125,
+            "y": 388.28125,
+            "loaded": true
+          },
+          {
+            "width": 317.328125,
+            "height": 423.09375,
+            "y": 914.28125,
+            "loaded": true
+          }
+        ]
+      },
+      "more": {
+        "x": 16,
+        "width": 992,
+        "columns": 3,
+        "gap": "20px",
+        "frames": [
+          {
+            "width": 317.328125,
+            "height": 423.09375,
+            "y": 101.25,
+            "loaded": true
+          },
+          {
+            "width": 317.328125,
+            "height": 423.09375,
+            "y": 101.25,
+            "loaded": true
+          },
+          {
+            "width": 317.34375,
+            "height": 423.125,
+            "y": 101.25,
+            "loaded": true
+          },
+          {
+            "width": 317.328125,
+            "height": 423.09375,
+            "y": 679.609375,
+            "loaded": true
+          }
+        ]
+      }
+    },
+    "consoleErrors": [],
+    "bestSellersHidden": true,
+    "arrivalsUnchanged": false
+  },
+  {
+    "width": 768,
+    "sections": {
+      "arrivals": {
+        "x": 16,
+        "width": 736,
+        "columns": 2,
+        "gap": "20px",
+        "frames": [
+          {
+            "width": 358,
+            "height": 477.328125,
+            "y": 444.015625,
+            "loaded": true
+          },
+          {
+            "width": 358,
+            "height": 477.328125,
+            "y": 444.015625,
+            "loaded": true
+          },
+          {
+            "width": 358,
+            "height": 477.328125,
+            "y": 1076.796875,
+            "loaded": true
+          },
+          {
+            "width": 358,
+            "height": 477.328125,
+            "y": 1076.796875,
+            "loaded": true
+          }
+        ]
+      },
+      "categories": {
+        "x": 16,
+        "width": 736,
+        "columns": 2,
+        "gap": "20px",
+        "frames": [
+          {
+            "width": 358,
+            "height": 477.328125,
+            "y": 59.234375,
+            "loaded": true
+          },
+          {
+            "width": 358,
+            "height": 477.328125,
+            "y": 59.234375,
+            "loaded": true
+          },
+          {
+            "width": 358,
+            "height": 477.328125,
+            "y": 611.609375,
+            "loaded": true
+          }
+        ]
+      },
+      "collections": {
+        "x": 16,
+        "width": 736,
+        "columns": 2,
+        "gap": "20px",
+        "frames": [
+          {
+            "width": 358,
+            "height": 477.328125,
+            "y": 99.984375,
+            "loaded": true
+          },
+          {
+            "width": 358,
+            "height": 477.328125,
+            "y": 99.984375,
+            "loaded": true
+          },
+          {
+            "width": 358,
+            "height": 477.328125,
+            "y": 680.1875,
+            "loaded": true
+          },
+          {
+            "width": 358,
+            "height": 477.328125,
+            "y": 680.1875,
+            "loaded": true
+          }
+        ]
+      },
+      "more": {
+        "x": 16,
+        "width": 736,
+        "columns": 2,
+        "gap": "20px",
+        "frames": [
+          {
+            "width": 358,
+            "height": 477.328125,
+            "y": 59.390625,
+            "loaded": true
+          },
+          {
+            "width": 358,
+            "height": 477.328125,
+            "y": 59.390625,
+            "loaded": true
+          },
+          {
+            "width": 358,
+            "height": 477.328125,
+            "y": 668.578125,
+            "loaded": true
+          },
+          {
+            "width": 358,
+            "height": 477.328125,
+            "y": 668.578125,
+            "loaded": true
+          }
+        ]
+      }
+    },
+    "consoleErrors": [],
+    "bestSellersHidden": true,
+    "arrivalsUnchanged": false
+  },
+  {
+    "width": 390,
+    "sections": {
+      "arrivals": {
+        "x": 12,
+        "width": 366,
+        "columns": 2,
+        "gap": "12px",
+        "frames": [
+          {
+            "width": 177,
+            "height": 236,
+            "y": 336.859375,
+            "loaded": true
+          },
+          {
+            "width": 177,
+            "height": 236,
+            "y": 336.859375,
+            "loaded": true
+          },
+          {
+            "width": 177,
+            "height": 236,
+            "y": 732.703125,
+            "loaded": true
+          },
+          {
+            "width": 177,
+            "height": 236,
+            "y": 732.703125,
+            "loaded": true
+          }
+        ]
+      },
+      "categories": {
+        "x": 12,
+        "width": 366,
+        "columns": 2,
+        "gap": "12px",
+        "frames": [
+          {
+            "width": 177,
+            "height": 236,
+            "y": 287.203125,
+            "loaded": true
+          },
+          {
+            "width": 177,
+            "height": 236,
+            "y": 287.203125,
+            "loaded": true
+          },
+          {
+            "width": 177,
+            "height": 236,
+            "y": 590.25,
+            "loaded": true
+          }
+        ]
+      },
+      "collections": {
+        "x": 12,
+        "width": 366,
+        "columns": 2,
+        "gap": "12px",
+        "frames": [
+          {
+            "width": 177,
+            "height": 236,
+            "y": 347.96875,
+            "loaded": true
+          },
+          {
+            "width": 177,
+            "height": 236,
+            "y": 347.96875,
+            "loaded": true
+          },
+          {
+            "width": 177,
+            "height": 236,
+            "y": 678.84375,
+            "loaded": true
+          },
+          {
+            "width": 177,
+            "height": 236,
+            "y": 678.84375,
+            "loaded": true
+          }
+        ]
+      },
+      "more": {
+        "x": 12,
+        "width": 366,
+        "columns": 2,
+        "gap": "12px",
+        "frames": [
+          {
+            "width": 177,
+            "height": 236,
+            "y": 255.71875,
+            "loaded": true
+          },
+          {
+            "width": 177,
+            "height": 236,
+            "y": 255.71875,
+            "loaded": true
+          },
+          {
+            "width": 177,
+            "height": 236,
+            "y": 627.96875,
+            "loaded": true
+          },
+          {
+            "width": 177,
+            "height": 236,
+            "y": 627.96875,
+            "loaded": true
+          }
+        ]
+      }
+    },
+    "consoleErrors": [],
+    "bestSellersHidden": true,
+    "arrivalsUnchanged": true
+  }
+]

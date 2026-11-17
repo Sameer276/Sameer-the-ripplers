@@ -7,7 +7,7 @@ test('all homepage sections render as an honest preview without invented prices'
   await connect(page);
   const errors: string[] = []; page.on('pageerror', error => errors.push(error.message));
   await page.goto(storefrontOrigin);
-  for (const name of ['Shop by category', 'New arrivals', 'Featured collections', 'Best sellers'])
+  for (const name of ['Shop by category', 'New arrivals', 'Featured collections'])
     await expect(page.getByRole('heading', { name, exact: true })).toBeVisible();
   await expect(page.getByText('No published products are available yet.', { exact: false })).toBeVisible();
   await expect(page.locator('rip-product-card')).toHaveCount(0);
@@ -82,7 +82,7 @@ test('wishlist and bag keep empty states while accounts offer a secure entry poi
 
 test('newsletter and policy controls are explicit about missing business content', async ({ page }) => {
   await connect(page); await page.goto(storefrontOrigin, { waitUntil: 'networkidle' });
-  await page.getByRole('button', { name: 'Newsletter preferences' }).click();
+  await page.getByRole('link', { name: 'Newsletter preferences', exact:true }).click();
   await expect(page.getByRole('heading',{name:'Newsletter preferences',exact:true})).toBeVisible();
   await expect(page.getByRole('link',{name:'Open secure newsletter preferences',exact:true})).toHaveAttribute('href',/^https:/);
   expect(await page.locator('input[type=email]').count()).toBe(0);
