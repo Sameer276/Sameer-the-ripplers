@@ -1,0 +1,20 @@
+[
+  {
+    "width": 1440,
+    "source": "/media/ripplers-campaign-wide-v2.mp4",
+    "height": 630,
+    "controls": false,
+    "buttons": 0,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "source": "/media/ripplers-campaign-mobile-v1.mp4",
+    "height": 693.328125,
+    "controls": false,
+    "buttons": 0,
+    "overflow": false,
+    "errors": []
+  }
+]

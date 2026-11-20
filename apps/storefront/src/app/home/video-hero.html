@@ -1,0 +1,14 @@
+<div class="campaign" [class.has-played]="started()&&!failed()">
+ <h1 id="hero-heading" class="sr-only">The Ripplers Winter Collection</h1>
+ <div class="campaign-media">
+ <picture class="poster">
+  <source media="(max-width:767px)" [srcset]="media.mobile.srcset" sizes="100vw" width="720" height="1280">
+  <img #poster [src]="media.desktop.poster" [srcset]="media.desktop.srcset" sizes="100vw" [width]="media.desktop.width" [height]="media.desktop.height" alt="The Ripplers winter campaign featuring black and green outfits." loading="eager" fetchpriority="high">
+ </picture>
+ <video #video autoplay muted loop playsinline preload="none" aria-hidden="true" disablepictureinpicture (playing)="onPlaying()" (error)="onError()"></video>
+ </div>
+ <div class="campaign-actions">
+  <a routerLink="/products" class="shop-now">Shop now <span aria-hidden="true">↗</span></a>
+ </div>
+ @if(failed()){<p class="sr-only" role="status">Video unavailable. The campaign poster and shopping link remain available.</p>}
+</div>

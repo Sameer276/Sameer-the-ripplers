@@ -1,0 +1,380 @@
+[
+  {
+    "width": 1920,
+    "autoplayVerified": true,
+    "frames": [
+      {
+        "time": 0.8,
+        "actualTime": 0.8,
+        "source": "/media/ripplers-campaign-wide-v1.mp4",
+        "sourceWidth": 1920,
+        "sourceHeight": 840,
+        "fit": "contain",
+        "width": 1920,
+        "height": 840,
+        "transform": "none"
+      },
+      {
+        "time": 4,
+        "actualTime": 4,
+        "source": "/media/ripplers-campaign-wide-v1.mp4",
+        "sourceWidth": 1920,
+        "sourceHeight": 840,
+        "fit": "contain",
+        "width": 1920,
+        "height": 840,
+        "transform": "none"
+      },
+      {
+        "time": 8,
+        "actualTime": 8,
+        "source": "/media/ripplers-campaign-wide-v1.mp4",
+        "sourceWidth": 1920,
+        "sourceHeight": 840,
+        "fit": "contain",
+        "width": 1920,
+        "height": 840,
+        "transform": "none"
+      },
+      {
+        "time": 12,
+        "actualTime": 12,
+        "source": "/media/ripplers-campaign-wide-v1.mp4",
+        "sourceWidth": 1920,
+        "sourceHeight": 840,
+        "fit": "contain",
+        "width": 1920,
+        "height": 840,
+        "transform": "none"
+      },
+      {
+        "time": 15.2,
+        "actualTime": 15.2,
+        "source": "/media/ripplers-campaign-wide-v1.mp4",
+        "sourceWidth": 1920,
+        "sourceHeight": 840,
+        "fit": "contain",
+        "width": 1920,
+        "height": 840,
+        "transform": "none"
+      }
+    ],
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "autoplayVerified": true,
+    "frames": [
+      {
+        "time": 0.8,
+        "actualTime": 0.8,
+        "source": "/media/ripplers-campaign-wide-v1.mp4",
+        "sourceWidth": 1920,
+        "sourceHeight": 840,
+        "fit": "contain",
+        "width": 1440,
+        "height": 630,
+        "transform": "none"
+      },
+      {
+        "time": 4,
+        "actualTime": 4,
+        "source": "/media/ripplers-campaign-wide-v1.mp4",
+        "sourceWidth": 1920,
+        "sourceHeight": 840,
+        "fit": "contain",
+        "width": 1440,
+        "height": 630,
+        "transform": "none"
+      },
+      {
+        "time": 8,
+        "actualTime": 8,
+        "source": "/media/ripplers-campaign-wide-v1.mp4",
+        "sourceWidth": 1920,
+        "sourceHeight": 840,
+        "fit": "contain",
+        "width": 1440,
+        "height": 630,
+        "transform": "none"
+      },
+      {
+        "time": 12,
+        "actualTime": 12,
+        "source": "/media/ripplers-campaign-wide-v1.mp4",
+        "sourceWidth": 1920,
+        "sourceHeight": 840,
+        "fit": "contain",
+        "width": 1440,
+        "height": 630,
+        "transform": "none"
+      },
+      {
+        "time": 15.2,
+        "actualTime": 15.2,
+        "source": "/media/ripplers-campaign-wide-v1.mp4",
+        "sourceWidth": 1920,
+        "sourceHeight": 840,
+        "fit": "contain",
+        "width": 1440,
+        "height": 630,
+        "transform": "none"
+      }
+    ],
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "width": 1366,
+    "autoplayVerified": true,
+    "frames": [
+      {
+        "time": 0.8,
+        "actualTime": 0.8,
+        "source": "/media/ripplers-campaign-wide-v1.mp4",
+        "sourceWidth": 1920,
+        "sourceHeight": 840,
+        "fit": "contain",
+        "width": 1366,
+        "height": 597.625,
+        "transform": "none"
+      },
+      {
+        "time": 4,
+        "actualTime": 4,
+        "source": "/media/ripplers-campaign-wide-v1.mp4",
+        "sourceWidth": 1920,
+        "sourceHeight": 840,
+        "fit": "contain",
+        "width": 1366,
+        "height": 597.625,
+        "transform": "none"
+      },
+      {
+        "time": 8,
+        "actualTime": 8,
+        "source": "/media/ripplers-campaign-wide-v1.mp4",
+        "sourceWidth": 1920,
+        "sourceHeight": 840,
+        "fit": "contain",
+        "width": 1366,
+        "height": 597.625,
+        "transform": "none"
+      },
+      {
+        "time": 12,
+        "actualTime": 12,
+        "source": "/media/ripplers-campaign-wide-v1.mp4",
+        "sourceWidth": 1920,
+        "sourceHeight": 840,
+        "fit": "contain",
+        "width": 1366,
+        "height": 597.625,
+        "transform": "none"
+      },
+      {
+        "time": 15.2,
+        "actualTime": 15.2,
+        "source": "/media/ripplers-campaign-wide-v1.mp4",
+        "sourceWidth": 1920,
+        "sourceHeight": 840,
+        "fit": "contain",
+        "width": 1366,
+        "height": 597.625,
+        "transform": "none"
+      }
+    ],
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "autoplayVerified": true,
+    "frames": [
+      {
+        "time": 0.8,
+        "actualTime": 0.8,
+        "source": "/media/ripplers-campaign-wide-v1.mp4",
+        "sourceWidth": 1920,
+        "sourceHeight": 840,
+        "fit": "contain",
+        "width": 768,
+        "height": 336,
+        "transform": "none"
+      },
+      {
+        "time": 4,
+        "actualTime": 4,
+        "source": "/media/ripplers-campaign-wide-v1.mp4",
+        "sourceWidth": 1920,
+        "sourceHeight": 840,
+        "fit": "contain",
+        "width": 768,
+        "height": 336,
+        "transform": "none"
+      },
+      {
+        "time": 8,
+        "actualTime": 8,
+        "source": "/media/ripplers-campaign-wide-v1.mp4",
+        "sourceWidth": 1920,
+        "sourceHeight": 840,
+        "fit": "contain",
+        "width": 768,
+        "height": 336,
+        "transform": "none"
+      },
+      {
+        "time": 12,
+        "actualTime": 12,
+        "source": "/media/ripplers-campaign-wide-v1.mp4",
+        "sourceWidth": 1920,
+        "sourceHeight": 840,
+        "fit": "contain",
+        "width": 768,
+        "height": 336,
+        "transform": "none"
+      },
+      {
+        "time": 15.2,
+        "actualTime": 15.2,
+        "source": "/media/ripplers-campaign-wide-v1.mp4",
+        "sourceWidth": 1920,
+        "sourceHeight": 840,
+        "fit": "contain",
+        "width": 768,
+        "height": 336,
+        "transform": "none"
+      }
+    ],
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "autoplayVerified": true,
+    "frames": [
+      {
+        "time": 0.8,
+        "actualTime": 0.8,
+        "source": "/media/ripplers-campaign-mobile-v1.mp4",
+        "sourceWidth": 720,
+        "sourceHeight": 1280,
+        "fit": "contain",
+        "width": 390,
+        "height": 693.328125,
+        "transform": "none"
+      },
+      {
+        "time": 4,
+        "actualTime": 4,
+        "source": "/media/ripplers-campaign-mobile-v1.mp4",
+        "sourceWidth": 720,
+        "sourceHeight": 1280,
+        "fit": "contain",
+        "width": 390,
+        "height": 693.328125,
+        "transform": "none"
+      },
+      {
+        "time": 8,
+        "actualTime": 8,
+        "source": "/media/ripplers-campaign-mobile-v1.mp4",
+        "sourceWidth": 720,
+        "sourceHeight": 1280,
+        "fit": "contain",
+        "width": 390,
+        "height": 693.328125,
+        "transform": "none"
+      },
+      {
+        "time": 12,
+        "actualTime": 12,
+        "source": "/media/ripplers-campaign-mobile-v1.mp4",
+        "sourceWidth": 720,
+        "sourceHeight": 1280,
+        "fit": "contain",
+        "width": 390,
+        "height": 693.328125,
+        "transform": "none"
+      },
+      {
+        "time": 15.2,
+        "actualTime": 15.2,
+        "source": "/media/ripplers-campaign-mobile-v1.mp4",
+        "sourceWidth": 720,
+        "sourceHeight": 1280,
+        "fit": "contain",
+        "width": 390,
+        "height": 693.328125,
+        "transform": "none"
+      }
+    ],
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "width": 360,
+    "autoplayVerified": true,
+    "frames": [
+      {
+        "time": 0.8,
+        "actualTime": 0.8,
+        "source": "/media/ripplers-campaign-mobile-v1.mp4",
+        "sourceWidth": 720,
+        "sourceHeight": 1280,
+        "fit": "contain",
+        "width": 360,
+        "height": 640,
+        "transform": "none"
+      },
+      {
+        "time": 4,
+        "actualTime": 4,
+        "source": "/media/ripplers-campaign-mobile-v1.mp4",
+        "sourceWidth": 720,
+        "sourceHeight": 1280,
+        "fit": "contain",
+        "width": 360,
+        "height": 640,
+        "transform": "none"
+      },
+      {
+        "time": 8,
+        "actualTime": 8,
+        "source": "/media/ripplers-campaign-mobile-v1.mp4",
+        "sourceWidth": 720,
+        "sourceHeight": 1280,
+        "fit": "contain",
+        "width": 360,
+        "height": 640,
+        "transform": "none"
+      },
+      {
+        "time": 12,
+        "actualTime": 12,
+        "source": "/media/ripplers-campaign-mobile-v1.mp4",
+        "sourceWidth": 720,
+        "sourceHeight": 1280,
+        "fit": "contain",
+        "width": 360,
+        "height": 640,
+        "transform": "none"
+      },
+      {
+        "time": 15.2,
+        "actualTime": 15.2,
+        "source": "/media/ripplers-campaign-mobile-v1.mp4",
+        "sourceWidth": 720,
+        "sourceHeight": 1280,
+        "fit": "contain",
+        "width": 360,
+        "height": 640,
+        "transform": "none"
+      }
+    ],
+    "overflow": false,
+    "errors": []
+  }
+]

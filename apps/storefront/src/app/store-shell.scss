@@ -3,3 +3,23 @@
 @media(max-width:767px){.announcement{display:none}.announcement>span{display:none}.announcement>a{font-size:.65rem}.masthead{height:56px;width:100%;padding-inline:8px;gap:0;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}.wordmark{font-size:clamp(1rem,4.6vw,1.35rem)}.wordmark img{max-width:150px!important;max-height:38px}.search-button,.desktop-tool,.desktop-navigation{display:none}.menu-button,.mobile-search{display:flex}.right-tools,.left-tools{gap:0}.icon-button{width:40px}.bag-button{width:40px;gap:0}.bag-button span{font-size:.6rem}.mobile-bottom{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--sf-line);z-index:25;display:grid;grid-template-columns:repeat(4,1fr);min-height:52px;padding-bottom:env(safe-area-inset-bottom)}.mobile-bottom a,.mobile-bottom button{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:3px;min-height:52px;border:0;background:none;color:var(--sf-ink);text-decoration:none;padding:6px;font-size:.6rem}.mobile-bottom rip-icon{width:1.2rem;height:1.2rem}.storefront{padding-bottom:calc(52px + env(safe-area-inset-bottom))}}
 
 @media(max-width:767px){.mobile-bottom a.active span{font-weight:700;text-decoration:underline;text-underline-offset:4px}.store-header{scroll-margin-top:56px}.icon-button{height:44px}.wordmark img{max-width:128px!important}}
+
+/* Homepage-only overlap keeps the existing sticky header and route layouts intact. */
+.home-hero { --hero-header-overlap: 125px; }
+.home-hero .store-header { margin-bottom: calc(-1 * var(--hero-header-overlap)); }
+.home-hero .masthead { width: 100%; max-width: none; padding-inline: 32px; }
+.home-hero .store-header.over-hero { background: transparent; border-color: transparent; color: #fff; }
+.home-hero .store-header.over-hero:focus-within { background: #fff; border-color: var(--sf-line); color: var(--sf-ink); }
+.home-hero .over-hero .icon-button:hover { background: #ffffff20; }
+@media (hover:hover) {
+ .home-hero .store-header.over-hero:hover { background: #fff; border-color: var(--sf-line); color: var(--sf-ink); }
+ .home-hero .over-hero:hover .icon-button:hover { background: var(--sf-surface); }
+}
+@media(max-width:1000px) { .home-hero { --hero-header-overlap: 121px; } }
+@media(max-width:767px) { .home-hero { --hero-header-overlap: 57px; } .home-hero .masthead { padding-inline: 8px; } }
+
+/* Keep the contrast scrim with the sticky menu, including without JavaScript. */
+.home-hero .store-header.over-hero::before { content: ''; position: absolute; inset: 0 0 auto; height: 260px; background: linear-gradient(to bottom, #000a 0, #000a 130px, transparent); pointer-events: none; z-index: -1; }
+.home-hero .store-header.over-hero:focus-within::before { display: none; }
+@media(hover:hover) { .home-hero .store-header.over-hero:hover::before { display: none; } }
+@media(max-width:767px) { .home-hero .store-header.over-hero::before { height: 160px; background: linear-gradient(to bottom, #000a 0, #000a 57px, transparent); } }

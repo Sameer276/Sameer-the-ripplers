@@ -1,0 +1,430 @@
+[
+  {
+    "width": 1440,
+    "videos": [
+      {
+        "width": 1440,
+        "height": 900,
+        "intrinsicWidth": 1422,
+        "intrinsicHeight": 720,
+        "fit": "cover",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "inline": true
+      },
+      {
+        "width": 0,
+        "height": 0,
+        "intrinsicWidth": 648,
+        "intrinsicHeight": 1080,
+        "fit": "cover",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "inline": true
+      },
+      {
+        "width": 1440,
+        "height": 900,
+        "intrinsicWidth": 2134,
+        "intrinsicHeight": 1080,
+        "fit": "cover",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "inline": true
+      },
+      {
+        "width": 0,
+        "height": 0,
+        "intrinsicWidth": 648,
+        "intrinsicHeight": 1080,
+        "fit": "cover",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "inline": true
+      },
+      {
+        "width": 1440,
+        "height": 900,
+        "intrinsicWidth": 2136,
+        "intrinsicHeight": 1080,
+        "fit": "cover",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "inline": true
+      },
+      {
+        "width": 0,
+        "height": 0,
+        "intrinsicWidth": 648,
+        "intrinsicHeight": 1080,
+        "fit": "cover",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "inline": true
+      },
+      {
+        "width": 0,
+        "height": 0,
+        "intrinsicWidth": 1422,
+        "intrinsicHeight": 720,
+        "fit": "cover",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "inline": true
+      },
+      {
+        "width": 0,
+        "height": 0,
+        "intrinsicWidth": 648,
+        "intrinsicHeight": 1080,
+        "fit": "cover",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "inline": true
+      },
+      {
+        "width": 0,
+        "height": 0,
+        "intrinsicWidth": 2134,
+        "intrinsicHeight": 1080,
+        "fit": "cover",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "inline": true
+      },
+      {
+        "width": 0,
+        "height": 0,
+        "intrinsicWidth": 648,
+        "intrinsicHeight": 1080,
+        "fit": "cover",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "inline": true
+      },
+      {
+        "width": 0,
+        "height": 0,
+        "intrinsicWidth": 2136,
+        "intrinsicHeight": 1080,
+        "fit": "cover",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "inline": true
+      },
+      {
+        "width": 0,
+        "height": 0,
+        "intrinsicWidth": 648,
+        "intrinsicHeight": 1080,
+        "fit": "cover",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "inline": true
+      },
+      {
+        "width": 0,
+        "height": 0,
+        "intrinsicWidth": 1424,
+        "intrinsicHeight": 720,
+        "fit": "cover",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "inline": true
+      },
+      {
+        "width": 0,
+        "height": 0,
+        "intrinsicWidth": 648,
+        "intrinsicHeight": 1080,
+        "fit": "cover",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "inline": true
+      },
+      {
+        "width": 264.859375,
+        "height": 397.078125,
+        "intrinsicWidth": 720,
+        "intrinsicHeight": 1080,
+        "fit": "cover",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "inline": true
+      },
+      {
+        "width": 0,
+        "height": 0,
+        "intrinsicWidth": 0,
+        "intrinsicHeight": 0,
+        "fit": "cover",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "inline": true
+      },
+      {
+        "width": 0,
+        "height": 0,
+        "intrinsicWidth": 0,
+        "intrinsicHeight": 0,
+        "fit": "cover",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "inline": true
+      },
+      {
+        "width": 0,
+        "height": 0,
+        "intrinsicWidth": 0,
+        "intrinsicHeight": 0,
+        "fit": "contain",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "inline": true
+      },
+      {
+        "width": 0,
+        "height": 0,
+        "intrinsicWidth": 0,
+        "intrinsicHeight": 0,
+        "fit": "contain",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "inline": true
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "videos": [
+      {
+        "width": 390,
+        "height": 650,
+        "intrinsicWidth": 1422,
+        "intrinsicHeight": 720,
+        "fit": "cover",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "inline": true
+      },
+      {
+        "width": 390,
+        "height": 650,
+        "intrinsicWidth": 648,
+        "intrinsicHeight": 1080,
+        "fit": "cover",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "inline": true
+      },
+      {
+        "width": 390,
+        "height": 650,
+        "intrinsicWidth": 2134,
+        "intrinsicHeight": 1080,
+        "fit": "cover",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "inline": true
+      },
+      {
+        "width": 390,
+        "height": 650,
+        "intrinsicWidth": 648,
+        "intrinsicHeight": 1080,
+        "fit": "cover",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "inline": true
+      },
+      {
+        "width": 390,
+        "height": 650,
+        "intrinsicWidth": 2136,
+        "intrinsicHeight": 1080,
+        "fit": "cover",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "inline": true
+      },
+      {
+        "width": 390,
+        "height": 650,
+        "intrinsicWidth": 648,
+        "intrinsicHeight": 1080,
+        "fit": "cover",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "inline": true
+      },
+      {
+        "width": 0,
+        "height": 0,
+        "intrinsicWidth": 1422,
+        "intrinsicHeight": 720,
+        "fit": "cover",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "inline": true
+      },
+      {
+        "width": 0,
+        "height": 0,
+        "intrinsicWidth": 648,
+        "intrinsicHeight": 1080,
+        "fit": "cover",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "inline": true
+      },
+      {
+        "width": 0,
+        "height": 0,
+        "intrinsicWidth": 2134,
+        "intrinsicHeight": 1080,
+        "fit": "cover",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "inline": true
+      },
+      {
+        "width": 0,
+        "height": 0,
+        "intrinsicWidth": 648,
+        "intrinsicHeight": 1080,
+        "fit": "cover",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "inline": true
+      },
+      {
+        "width": 0,
+        "height": 0,
+        "intrinsicWidth": 2136,
+        "intrinsicHeight": 1080,
+        "fit": "cover",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "inline": true
+      },
+      {
+        "width": 0,
+        "height": 0,
+        "intrinsicWidth": 648,
+        "intrinsicHeight": 1080,
+        "fit": "cover",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "inline": true
+      },
+      {
+        "width": 0,
+        "height": 0,
+        "intrinsicWidth": 1424,
+        "intrinsicHeight": 720,
+        "fit": "cover",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "inline": true
+      },
+      {
+        "width": 0,
+        "height": 0,
+        "intrinsicWidth": 648,
+        "intrinsicHeight": 1080,
+        "fit": "cover",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "inline": true
+      },
+      {
+        "width": 292.5,
+        "height": 438.515625,
+        "intrinsicWidth": 720,
+        "intrinsicHeight": 1080,
+        "fit": "cover",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "inline": true
+      },
+      {
+        "width": 0,
+        "height": 0,
+        "intrinsicWidth": 0,
+        "intrinsicHeight": 0,
+        "fit": "cover",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "inline": true
+      },
+      {
+        "width": 0,
+        "height": 0,
+        "intrinsicWidth": 0,
+        "intrinsicHeight": 0,
+        "fit": "cover",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "inline": true
+      },
+      {
+        "width": 0,
+        "height": 0,
+        "intrinsicWidth": 0,
+        "intrinsicHeight": 0,
+        "fit": "contain",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "inline": true
+      },
+      {
+        "width": 0,
+        "height": 0,
+        "intrinsicWidth": 0,
+        "intrinsicHeight": 0,
+        "fit": "contain",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "inline": true
+      }
+    ]
+  }
+]

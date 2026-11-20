@@ -1,0 +1,72 @@
+[
+  {
+    "name": "cap",
+    "title": "Vogue Baseball Cap",
+    "frameWidth": 174,
+    "frameHeight": 261,
+    "sourceWidth": 174,
+    "sourceHeight": 174,
+    "paintedWidth": 174,
+    "paintedHeight": 174,
+    "fit": "contain",
+    "position": "50% 50%",
+    "cls": 0,
+    "errors": []
+  },
+  {
+    "name": "t-shirt",
+    "title": "Premium White T-Shirt with Logo",
+    "frameWidth": 174,
+    "frameHeight": 261,
+    "sourceWidth": 174,
+    "sourceHeight": 237,
+    "paintedWidth": 174,
+    "paintedHeight": 237,
+    "fit": "contain",
+    "position": "50% 50%",
+    "cls": 0,
+    "errors": []
+  },
+  {
+    "name": "polo",
+    "title": "PREMIUM WHITE POLO",
+    "frameWidth": 174,
+    "frameHeight": 261,
+    "sourceWidth": 174,
+    "sourceHeight": 201,
+    "paintedWidth": 174,
+    "paintedHeight": 201,
+    "fit": "contain",
+    "position": "50% 50%",
+    "cls": 0,
+    "errors": []
+  },
+  {
+    "name": "trousers",
+    "title": "Basic Knitted Silver Trouser",
+    "frameWidth": 174,
+    "frameHeight": 261,
+    "sourceWidth": 174,
+    "sourceHeight": 174,
+    "paintedWidth": 174,
+    "paintedHeight": 174,
+    "fit": "contain",
+    "position": "50% 50%",
+    "cls": 0,
+    "errors": []
+  },
+  {
+    "name": "full-body",
+    "title": "ShiningHeart Flame Twinset – Black",
+    "frameWidth": 174,
+    "frameHeight": 261,
+    "sourceWidth": 174,
+    "sourceHeight": 261,
+    "paintedWidth": 174,
+    "paintedHeight": 261,
+    "fit": "contain",
+    "position": "50% 50%",
+    "cls": 0,
+    "errors": []
+  }
+]

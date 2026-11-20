@@ -1,0 +1,162 @@
+[
+  {
+    "width": 1920,
+    "status": "Temporary static campaign image; landscape video missing",
+    "videoRequests": [],
+    "video": {
+      "src": null,
+      "paused": true,
+      "muted": true,
+      "loop": true,
+      "playsInline": true
+    },
+    "media": {
+      "x": 0,
+      "y": 157,
+      "width": 1920,
+      "height": 1080
+    },
+    "shop": {
+      "x": 879.6875,
+      "y": 1167,
+      "width": 160.609375,
+      "height": 46
+    },
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "status": "Temporary static campaign image; landscape video missing",
+    "videoRequests": [],
+    "video": {
+      "src": null,
+      "paused": true,
+      "muted": true,
+      "loop": true,
+      "playsInline": true
+    },
+    "media": {
+      "x": 0,
+      "y": 157,
+      "width": 1440,
+      "height": 810
+    },
+    "shop": {
+      "x": 639.6875,
+      "y": 897,
+      "width": 160.609375,
+      "height": 46
+    },
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "width": 1366,
+    "status": "Temporary static campaign image; landscape video missing",
+    "videoRequests": [],
+    "video": {
+      "src": null,
+      "paused": true,
+      "muted": true,
+      "loop": true,
+      "playsInline": true
+    },
+    "media": {
+      "x": 0,
+      "y": 157,
+      "width": 1366,
+      "height": 768.375
+    },
+    "shop": {
+      "x": 602.6875,
+      "y": 855.375,
+      "width": 160.609375,
+      "height": 46
+    },
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "status": "Temporary static campaign image; landscape video missing",
+    "videoRequests": [],
+    "video": {
+      "src": null,
+      "paused": true,
+      "muted": true,
+      "loop": true,
+      "playsInline": true
+    },
+    "media": {
+      "x": 0,
+      "y": 153,
+      "width": 768,
+      "height": 432
+    },
+    "shop": {
+      "x": 303.6875,
+      "y": 515,
+      "width": 160.609375,
+      "height": 46
+    },
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "status": "Portrait mobile video",
+    "videoRequests": [
+      "ripplers-campaign-mobile-v1.mp4"
+    ],
+    "video": {
+      "src": "/media/ripplers-campaign-mobile-v1.mp4",
+      "paused": false,
+      "muted": true,
+      "loop": true,
+      "playsInline": true
+    },
+    "media": {
+      "x": 0,
+      "y": 57,
+      "width": 390,
+      "height": 693.328125
+    },
+    "shop": {
+      "x": 118.6875,
+      "y": 680.328125,
+      "width": 152.609375,
+      "height": 46
+    },
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "width": 360,
+    "status": "Portrait mobile video",
+    "videoRequests": [
+      "ripplers-campaign-mobile-v1.mp4"
+    ],
+    "video": {
+      "src": "/media/ripplers-campaign-mobile-v1.mp4",
+      "paused": false,
+      "muted": true,
+      "loop": true,
+      "playsInline": true
+    },
+    "media": {
+      "x": 0,
+      "y": 57,
+      "width": 360,
+      "height": 640
+    },
+    "shop": {
+      "x": 103.6875,
+      "y": 627,
+      "width": 152.609375,
+      "height": 46
+    },
+    "overflow": false,
+    "errors": []
+  }
+]

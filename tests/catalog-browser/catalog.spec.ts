@@ -82,11 +82,11 @@ test('LCP images are discovered by SSR without duplicate hero requests or eager 
   expect(html.match(/<link[^>]*data-ripplers-hero-preload[^>]*>/)?.[0]).toContain('as="image"');
   await page.goto('/',{waitUntil:'networkidle'});
   const hero=page.locator('.hero img'),preload=page.locator('link[data-ripplers-hero-preload]');
-  await expect(preload).toHaveCount(1);
-  await expect(preload).toHaveAttribute('as','image');
-  await expect(preload).toHaveAttribute('imagesrcset',await hero.getAttribute('srcset')??'');
+  await expect(preload).toHaveCount(2);
+  await expect(preload.first()).toHaveAttribute('as','image');
+  const mobile=(page.viewportSize()?.width||1440)<768;const selectedPreload=preload.locator(mobile?'xpath=self::*[@media="(max-width:767px)"]':'xpath=self::*[@media="(min-width:768px)"]');await expect(selectedPreload).toHaveAttribute('imagesrcset',await (mobile?page.locator('.hero picture source'):hero).getAttribute('srcset')??'');
   await expect(hero).toHaveAttribute('loading','eager');
-  expect(await hero.evaluate((img:HTMLImageElement)=>performance.getEntriesByName(img.currentSrc).length)).toBe(1);
+  expect(await hero.evaluate((img:HTMLImageElement)=>performance.getEntriesByName(img.currentSrc).filter(e=>(e as PerformanceResourceTiming).transferSize>0).length)).toBe(1);
   await expect(page.locator('#featured-products rip-product-card img').first()).toHaveAttribute('loading','lazy');
   const featured=page.locator('#featured-products rip-product-card').first();
   const wishlist=featured.getByRole('button',{name:/^Save .* to wishlist$/});

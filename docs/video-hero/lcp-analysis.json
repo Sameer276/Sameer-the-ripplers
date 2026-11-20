@@ -1,0 +1,235 @@
+{
+  "before": {
+    "lcp-breakdown-insight": {
+      "type": "list",
+      "items": [
+        {
+          "type": "table",
+          "headings": [
+            {
+              "key": "label",
+              "valueType": "text",
+              "label": "Subpart"
+            },
+            {
+              "key": "duration",
+              "valueType": "ms",
+              "label": "Duration"
+            }
+          ],
+          "items": [
+            {
+              "subpart": "timeToFirstByte",
+              "label": "Time to first byte",
+              "duration": 112.151
+            },
+            {
+              "subpart": "resourceLoadDelay",
+              "label": "Resource load delay",
+              "duration": 13.249
+            },
+            {
+              "subpart": "resourceLoadDuration",
+              "label": "Resource load duration",
+              "duration": 14.989
+            },
+            {
+              "subpart": "elementRenderDelay",
+              "label": "Element render delay",
+              "duration": 36.056
+            }
+          ]
+        },
+        {
+          "type": "node",
+          "lhId": "page-0-IMG",
+          "path": "1,HTML,1,BODY,3,RIP-ROOT,1,DIV,2,MAIN,1,RIP-HOME,0,SECTION,2,A,0,RIP-IMAGE-FRAME,0,IMG",
+          "selector": "section.hero > a.campaign-link > rip-image-frame > img",
+          "boundingRect": {
+            "top": 57,
+            "bottom": 289,
+            "left": 0,
+            "right": 412,
+            "width": 412,
+            "height": 232
+          },
+          "snippet": "<img _ngcontent-ng-c3476212227=\"\" decoding=\"async\" style=\"--image-fit: cover; --mobile-image-fit: cover;\" src=\"https://localhost:7080/images/winter-collection-1024.webp\" alt=\"The Ripplers Winter Collection: brown, black, green and sky-blue winter ou\u2026\" width=\"1600\" height=\"900\" srcset=\"/images/winter-collection-640.webp 640w, /images/winter-collection-1024.we\u2026\" sizes=\"100vw\" loading=\"eager\" fetchpriority=\"high\">",
+          "nodeLabel": "The Ripplers Winter Collection: brown, black, green and sky-blue winter outfits\u2026"
+        }
+      ]
+    },
+    "lcp-discovery-insight": {
+      "type": "list",
+      "items": [
+        {
+          "type": "checklist",
+          "items": {
+            "priorityHinted": {
+              "label": "fetchpriority=high applied",
+              "value": true
+            },
+            "requestDiscoverable": {
+              "label": "Request is discoverable in initial document",
+              "value": true
+            },
+            "eagerlyLoaded": {
+              "label": "LCP resources shouldn\u2019t use loading=lazy",
+              "value": true
+            }
+          }
+        },
+        {
+          "type": "node",
+          "lhId": "page-0-IMG",
+          "path": "1,HTML,1,BODY,3,RIP-ROOT,1,DIV,2,MAIN,1,RIP-HOME,0,SECTION,2,A,0,RIP-IMAGE-FRAME,0,IMG",
+          "selector": "section.hero > a.campaign-link > rip-image-frame > img",
+          "boundingRect": {
+            "top": 57,
+            "bottom": 289,
+            "left": 0,
+            "right": 412,
+            "width": 412,
+            "height": 232
+          },
+          "snippet": "<img _ngcontent-ng-c3476212227=\"\" decoding=\"async\" style=\"--image-fit: cover; --mobile-image-fit: cover;\" src=\"https://localhost:7080/images/winter-collection-1024.webp\" alt=\"The Ripplers Winter Collection: brown, black, green and sky-blue winter ou\u2026\" width=\"1600\" height=\"900\" srcset=\"/images/winter-collection-640.webp 640w, /images/winter-collection-1024.we\u2026\" sizes=\"100vw\" loading=\"eager\" fetchpriority=\"high\">",
+          "nodeLabel": "The Ripplers Winter Collection: brown, black, green and sky-blue winter outfits\u2026"
+        }
+      ]
+    },
+    "mediaRequests": [
+      {
+        "url": "https://localhost:7080/images/winter-collection-1024.webp",
+        "resourceType": "Image",
+        "resourceSize": 67300,
+        "transferSize": 67487,
+        "rendererStartTime": 123.86799997091293,
+        "networkEndTime": 138.85699999332428,
+        "statusCode": 200,
+        "priority": "High",
+        "isLinkPreload": true
+      }
+    ]
+  },
+  "after": {
+    "lcp-breakdown-insight": {
+      "type": "list",
+      "items": [
+        {
+          "type": "table",
+          "headings": [
+            {
+              "key": "label",
+              "valueType": "text",
+              "label": "Subpart"
+            },
+            {
+              "key": "duration",
+              "valueType": "ms",
+              "label": "Duration"
+            }
+          ],
+          "items": [
+            {
+              "subpart": "timeToFirstByte",
+              "label": "Time to first byte",
+              "duration": 387.784
+            },
+            {
+              "subpart": "resourceLoadDelay",
+              "label": "Resource load delay",
+              "duration": 538.193
+            },
+            {
+              "subpart": "resourceLoadDuration",
+              "label": "Resource load duration",
+              "duration": 19.559
+            },
+            {
+              "subpart": "elementRenderDelay",
+              "label": "Element render delay",
+              "duration": 59.125
+            }
+          ]
+        },
+        {
+          "type": "node",
+          "lhId": "page-0-VIDEO",
+          "path": "1,HTML,1,BODY,3,RIP-ROOT,1,DIV,2,MAIN,1,RIP-HOME,0,SECTION,1,RIP-VIDEO-HERO,0,DIV,2,VIDEO",
+          "selector": "section.hero > rip-video-hero > div.campaign > video",
+          "boundingRect": {
+            "top": 57,
+            "bottom": 789,
+            "left": 0,
+            "right": 412,
+            "width": 412,
+            "height": 732
+          },
+          "snippet": "<video _ngcontent-ng-c239149442=\"\" autoplay=\"\" muted=\"\" loop=\"\" playsinline=\"\" preload=\"none\" aria-hidden=\"true\" disablepictureinpicture=\"\" poster=\"https://localhost:7080/media/ripplers-poster-mobile-720-v1.webp\" src=\"/media/ripplers-campaign-mobile-v1.mp4\">",
+          "nodeLabel": "section.hero > rip-video-hero > div.campaign > video"
+        }
+      ]
+    },
+    "lcp-discovery-insight": {
+      "type": "list",
+      "items": [
+        {
+          "type": "checklist",
+          "items": {
+            "priorityHinted": {
+              "label": "fetchpriority=high should be applied",
+              "value": false
+            },
+            "requestDiscoverable": {
+              "label": "Request is discoverable in initial document",
+              "value": false
+            },
+            "eagerlyLoaded": {
+              "label": "LCP resources shouldn\u2019t use loading=lazy",
+              "value": true
+            }
+          }
+        },
+        {
+          "type": "node",
+          "lhId": "page-0-VIDEO",
+          "path": "1,HTML,1,BODY,3,RIP-ROOT,1,DIV,2,MAIN,1,RIP-HOME,0,SECTION,1,RIP-VIDEO-HERO,0,DIV,2,VIDEO",
+          "selector": "section.hero > rip-video-hero > div.campaign > video",
+          "boundingRect": {
+            "top": 57,
+            "bottom": 789,
+            "left": 0,
+            "right": 412,
+            "width": 412,
+            "height": 732
+          },
+          "snippet": "<video _ngcontent-ng-c239149442=\"\" autoplay=\"\" muted=\"\" loop=\"\" playsinline=\"\" preload=\"none\" aria-hidden=\"true\" disablepictureinpicture=\"\" poster=\"https://localhost:7080/media/ripplers-poster-mobile-720-v1.webp\" src=\"/media/ripplers-campaign-mobile-v1.mp4\">",
+          "nodeLabel": "section.hero > rip-video-hero > div.campaign > video"
+        }
+      ]
+    },
+    "mediaRequests": [
+      {
+        "url": "https://localhost:7080/media/ripplers-poster-mobile-720-v1.webp",
+        "resourceType": "Image",
+        "resourceSize": 21238,
+        "transferSize": 21402,
+        "rendererStartTime": 402.9949999451637,
+        "networkEndTime": 421.9249999523163,
+        "statusCode": 200,
+        "priority": "High",
+        "isLinkPreload": true
+      },
+      {
+        "url": "https://localhost:7080/media/ripplers-campaign-mobile-v1.mp4",
+        "resourceType": "Media",
+        "resourceSize": 1602783,
+        "transferSize": 1604712,
+        "rendererStartTime": 923.9189999699593,
+        "networkEndTime": 943.477999985218,
+        "statusCode": 206,
+        "priority": "Low",
+        "isLinkPreload": null
+      }
+    ]
+  }
+}

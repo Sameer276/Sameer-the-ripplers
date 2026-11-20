@@ -4,7 +4,7 @@ Verified locally on 18 November 2026. Preview: https://localhost:7080/products.
 
 ## Behavior
 
-- The shared product-card plus remains a small image-corner control. Unavailable cards retain their subtle availability text and hide the plus. The same component serves catalog/category/collection/search grids, homepage product sections, recommendations and wishlist cards.
+- The shared product-card plus remains a small image-corner control. Unavailable cards retain their subtle availability text and show a gray, disabled plus. The same component serves catalog/category/collection/search grids, homepage product sections, recommendations and wishlist cards.
 - Products with selectable options open the existing quick-view component as a bottom sheet below 768px; wider screens retain a centered dialog. The sheet shows the title, real PKR prices, configured colors, sizes, bounded quantity and Add to Bag.
 - Available colors come from variants with positive prices and known, positive available quantities. Unavailable sizes/combinations are disabled. Unknown color hex values retain their source labels instead of fabricated colors.
 - Each option group with multiple values requires an explicit customer choice. Switching an option invalidates confirmation of any other option whose value changes. A default/preselected variant cannot silently enable the purchase button.
@@ -15,7 +15,7 @@ Verified locally on 18 November 2026. Preview: https://localhost:7080/products.
 
 ## Important live-catalog status
 
-A read-only public API check found **59 visible products and 0 currently purchasable products**. Their plus buttons correctly remain hidden. Real inventory was not filled in or changed to demonstrate this feature. Configure and approve actual stock through the existing admin before those products can be purchased.
+A read-only public API check found **59 visible products and 0 currently purchasable products**. Their plus buttons are visible but disabled. Real inventory was not filled in or changed to demonstrate this feature. Configure and approve actual stock through the existing admin before those products can be purchased.
 
 All available/default/multi-variant examples below are isolated **TEST ONLY** fixtures. They were never inserted into the real development catalog.
 
@@ -47,3 +47,11 @@ All available/default/multi-variant examples below are isolated **TEST ONLY** fi
 - `tests/shopping-browser/shopping.spec.ts`: updated option-selection workflow, immediate count/confirmation assertions and retained cart/order checks.
 
 Earlier mobile-design changes in the working tree were preserved. No real products, stock quantities, customer records, administrator credentials, backend inventory/reservation rules, shipping rates or checkout activation were changed. No deployment was performed.
+
+## Visible-plus follow-up
+
+At the owner's request, unavailable mobile cards now retain a small gray disabled plus instead of hiding it. Enabled purchasing behavior and stock guards are unchanged. The title states "Currently unavailable" and the existing text remains beneath the card. [Actual development storefront screenshot](visible-disabled-plus-390.png). Storefront production build passed; targeted mobile-layout and shopping browser regressions cover the visible disabled control and confirm it cannot open a purchase panel.
+
+## Smaller mobile controls
+
+The owner requested smaller Outfitters-inspired image controls. The visible heart background is now 24px with a 14px icon; the plus background is 20px with a 12px icon. Both retain transparent 40px tap targets. Desktop controls, disabled stock guards and the quick-add sheet behavior are unchanged. [Actual mobile screenshot](small-controls-390.png).

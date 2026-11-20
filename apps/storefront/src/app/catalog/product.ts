@@ -42,7 +42,7 @@ export class ProductDetail {
     // Let srcset select enough real source pixels for that centered crop.
     const image=card.image,scale=image&&image.width>0&&image.height>0?Math.max(1,(image.width/image.height)/(3/4)):1;
     const size=(vw:number)=>(vw*scale).toFixed(4)+'vw';
-    return `(min-width:1440px) ${size(20)}, (min-width:1024px) ${size(25)}, (min-width:768px) ${size(100/3)}, ${size(50)}`;
+    return `(min-width:1440px) ${size(20)}, (min-width:1024px) ${size(25)}, (min-width:768px) ${size(100/3)}, calc((100vw - 12px)/2)`;
   }
   private pointer:{x:number;y:number;id:number}|null=null;private suppressZoom=false;
   pointerStart(event:PointerEvent):void{if(event.pointerType==='touch'&&event.isPrimary)this.pointer={x:event.clientX,y:event.clientY,id:event.pointerId};}

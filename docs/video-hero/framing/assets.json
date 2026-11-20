@@ -1,0 +1,32 @@
+﻿[
+    {
+        "name":  "ripplers-campaign-mobile-v1.mp4",
+        "bytes":  1602783,
+        "sha256":  "DCB8CE9EEF1CED76CC223983AF0394609505CC64F1B2F6246652229B39776F0A"
+    },
+    {
+        "name":  "ripplers-campaign-wide-v1.mp4",
+        "bytes":  1604882,
+        "sha256":  "7E2B6FE06746336E55FB3397ADA5F5C929F0508F0DA70F907A5D164666AB5A6F"
+    },
+    {
+        "name":  "ripplers-poster-mobile-480-v1.webp",
+        "bytes":  12888,
+        "sha256":  "2E764F9998A5899CCB1A55D6BC83E4C8461E6D7C0F76A7C94C6D9EF989CD26CA"
+    },
+    {
+        "name":  "ripplers-poster-mobile-720-v1.webp",
+        "bytes":  21238,
+        "sha256":  "C9005A703E5C1F6933B5F695A66300A9871D9BF8FAD2608160AB9CEB6E5DC119"
+    },
+    {
+        "name":  "ripplers-poster-wide-1280-v1.webp",
+        "bytes":  12602,
+        "sha256":  "0BA634A3464A4CAC56E5AC43158DCE4E30B592CDE3D7F6057C4F37075B6FDCFA"
+    },
+    {
+        "name":  "ripplers-poster-wide-1920-v1.webp",
+        "bytes":  21526,
+        "sha256":  "085C66393259CA9A32DF298562B998424825C3F93600075554B0821F4C2254FA"
+    }
+]

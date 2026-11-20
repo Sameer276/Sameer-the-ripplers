@@ -6,10 +6,10 @@ test('compact mobile shell and shared cards stay image-first at every requested 
  for(const width of[320,375,390,430,768,1024,1440]){
   await page.setViewportSize({width,height:900});await page.evaluate(()=>scrollTo(0,0));
   const mobile=width<768;const cards=page.locator('rip-catalog-grid rip-product-card');
-  const measurements=await cards.evaluateAll(cards=>cards.map(card=>{const frame=card.querySelector('rip-image-frame')!.getBoundingClientRect(),img=card.querySelector('img')!,name=card.querySelector('h3')!;return{width:frame.width,height:frame.height,top:frame.top,fit:img?getComputedStyle(img).objectFit:'cover',titleHeight:name.getBoundingClientRect().height,lineHeight:parseFloat(getComputedStyle(name).lineHeight)};}));
-  expect(measurements.length).toBeGreaterThan(0);for(const m of measurements){expect(m.height/m.width).toBeCloseTo(mobile?4/3:1.5,2);expect(m.fit).toBe('cover');if(mobile)expect(m.titleHeight).toBeLessThanOrEqual(m.lineHeight*2+.5);}
+  const measurements=await cards.evaluateAll(cards=>cards.map(card=>{const frame=card.querySelector('rip-image-frame')!.getBoundingClientRect(),img=card.querySelector('img')!,name=card.querySelector('h3')!;return{width:frame.width,height:frame.height,top:frame.top,fit:img?getComputedStyle(img).objectFit:null,titleHeight:name.getBoundingClientRect().height,lineHeight:parseFloat(getComputedStyle(name).lineHeight)};}));
+  expect(measurements.length).toBeGreaterThan(0);for(const m of measurements){expect(m.height/m.width).toBeCloseTo(1.5,2);if(m.fit)expect(m.fit).toBe(mobile?'cover':'cover');if(mobile)expect(m.titleHeight).toBeLessThanOrEqual(m.lineHeight*2+.5);}
   if(mobile){
-   await expect(page.locator('.announcement')).toBeHidden();await expect(page.locator('.store-header')).toHaveCSS('height','57px');await expect(page.getByRole('group',{name:'Product grid layout'})).toBeHidden();await expect(page.locator('rip-catalog-grid')).toHaveCSS('column-gap','8px');await expect(page.locator('.mobile-catalog-title')).toContainText('All products');
+   await expect(page.locator('.announcement')).toBeHidden();await expect(page.locator('.store-header')).toHaveCSS('height','57px');await expect(page.getByRole('group',{name:'Product grid layout'})).toBeHidden();await expect(page.locator('rip-catalog-grid')).toHaveCSS('column-gap','4px');await expect(page.locator('.mobile-catalog-title')).toContainText('All products');
    expect(measurements[0].top).toBeLessThan(200);
    for(const card of await cards.all()){await expect(card.locator('.badges')).toBeHidden();await expect(card.locator('.catalog-quick')).toBeHidden();await expect(card.locator('.wish')).toBeVisible();}
    const tabs=page.getByRole('navigation',{name:'Catalog departments'});await expect(tabs).toHaveCSS('flex-wrap','nowrap');expect(await tabs.evaluate(el=>getComputedStyle(el).overflowX)).toBe('auto');
@@ -19,13 +19,13 @@ test('compact mobile shell and shared cards stay image-first at every requested 
  expect(errors).toEqual([]);
 });
 
-test('mobile wishlist and available-only plus actions reuse actual stock flags across grids',async({page})=>{
+test('mobile wishlist and available or disabled plus actions reuse actual stock flags across grids',async({page})=>{
  await page.setViewportSize({width:390,height:844});await page.goto('/products');
  const cards=page.locator('rip-catalog-grid rip-product-card');const available=cards.filter({has:page.locator('.availability.available')}).first();
- await expect(available.locator('rip-card-quick-add button')).toBeVisible();await expect(available.locator('rip-card-quick-add .button-label')).toBeHidden();await expect(available.locator('rip-card-quick-add .mobile-icon')).toBeVisible();
+ await expect(available.locator('rip-card-quick-add button')).toBeVisible();await expect(available.locator('rip-card-quick-add .button-label')).toBeHidden();await expect(available.locator('rip-card-quick-add .mobile-icon')).toBeVisible();await expect(available.locator('.wish rip-icon')).toHaveCSS('width','14px');expect(await available.locator('.wish').evaluate(el=>getComputedStyle(el,'::before').width)).toBe('24px');expect(await available.locator('rip-card-quick-add button').evaluate(el=>getComputedStyle(el,'::before').width)).toBe('20px');await expect(available.locator('.wish')).toHaveCSS('width','40px');await expect(available.locator('rip-card-quick-add button')).toHaveCSS('width','40px');
  
  const heart=available.locator('.wish');await heart.click();await expect(heart).toHaveAttribute('aria-pressed','true');
- await page.goto('/products?size=M&color=Blue&availability=out-of-stock');const unavailable=page.locator('rip-catalog-grid rip-product-card').first();await expect(unavailable.locator('rip-card-quick-add')).toBeHidden();await expect(unavailable.locator('.availability')).toHaveText('Currently unavailable');
+ await page.goto('/products?size=M&color=Blue&availability=out-of-stock');const unavailable=page.locator('rip-catalog-grid rip-product-card').first();await expect(unavailable.locator('rip-card-quick-add button')).toBeVisible();await expect(unavailable.locator('rip-card-quick-add button')).toBeDisabled();await expect(unavailable.locator('.availability')).toHaveText('Currently unavailable');
  await page.goto('/');const arrival=page.locator('#new-arrivals rip-product-card').filter({has:page.locator('.availability.available')}).first();await arrival.scrollIntoViewIfNeeded();await expect(arrival.locator('.quick')).toBeHidden();await expect(arrival.locator('.mobile-quick-add button')).toBeVisible();await expect(arrival.locator('.badges')).toBeHidden();
  await page.goto('/products/test-cotton-study');const related=page.locator('.related-grid rip-product-card').first();await related.scrollIntoViewIfNeeded();await expect(related.locator('.badges')).toBeHidden();await expect(related.locator('.catalog-quick')).toBeHidden();
 });

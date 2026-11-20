@@ -63,6 +63,7 @@ app.use(compression());
 app.use(express.static(browserDistFolder, {
   maxAge: '1d', index: false, redirect: false,
   setHeaders: (res, path) => {
+    if (/[\\/]media[\\/]/.test(path)) res.setHeader('Cache-Control', 'public,max-age=31536000,immutable');
     if (/-[A-Z0-9]{8}\.(js|css)$/.test(path)) res.setHeader('Cache-Control', 'public,max-age=31536000,immutable');
   }
 }));

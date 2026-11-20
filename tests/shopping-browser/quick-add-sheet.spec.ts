@@ -14,7 +14,7 @@ test('mobile quick-add is a bottom sheet with explicit choices and safe stock ha
  }
  // A variant omitted from a fresh inventory response must not fall back to stale stock.
  await page.route('**/api/v1/catalog/products/test-checkout-shirt/availability',route=>route.fulfill({json:[]}));await plus.click();const sheet=page.getByRole('dialog',{name:'Choose options',exact:true});await expect(sheet.getByRole('button',{name:'S',exact:true})).toBeDisabled();await expect(sheet.getByRole('button',{name:'Out of stock',exact:true})).toBeDisabled();await sheet.getByRole('button',{name:'Close Choose options',exact:true}).click();await page.unroute('**/api/v1/catalog/products/test-checkout-shirt/availability');
- await page.goto('/products?q=TEST%20ONLY%20Checkout&size=M&availability=out-of-stock');await expect(card.locator('rip-card-quick-add')).toBeHidden();await expect(card.locator('.availability')).toContainText('Currently unavailable');expect(errors).toEqual([]);
+ await page.goto('/products?q=TEST%20ONLY%20Checkout&size=M&availability=out-of-stock');await expect(card.locator('rip-card-quick-add button')).toBeVisible();await expect(card.locator('rip-card-quick-add button')).toBeDisabled();await card.locator('rip-card-quick-add button').click({force:true});await expect(page.getByRole('dialog',{name:'Choose options',exact:true})).toHaveCount(0);await expect(card.locator('.availability')).toContainText('Currently unavailable');expect(errors).toEqual([]);
 });
 
 test('a genuine single default variant uses direct add and persists the bag',async({page,context},info)=>{

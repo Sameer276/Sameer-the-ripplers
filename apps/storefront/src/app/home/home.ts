@@ -13,16 +13,18 @@ import { loaded, loading } from '../catalog/catalog.models';
 import type { CatalogCard, CatalogHome, LoadState } from '../catalog/catalog.models';
 import { ContentStore } from '../content/content.store';
 import {NewsletterSignup} from '../customer/newsletter-signup';
+import {VideoHero} from './video-hero';
+import {CAMPAIGN_MEDIA} from './hero-media';
 import { Skeleton } from '../ui/skeleton';
 import { DOCUMENT } from '@angular/common';
 
-@Component({ selector: 'rip-home', imports: [RouterLink, Button, Icon, CategoryCard, CollectionCard, ProductCard, ImageFrame, EmptyState, Skeleton, NewsletterSignup], changeDetection: ChangeDetectionStrategy.OnPush, templateUrl: './home.html', styleUrl: './home.scss' })
+@Component({ selector: 'rip-home', imports: [RouterLink, Button, Icon, CategoryCard, CollectionCard, ProductCard, ImageFrame, EmptyState, Skeleton, NewsletterSignup, VideoHero], changeDetection: ChangeDetectionStrategy.OnPush, templateUrl: './home.html', styleUrl: './home.scss' })
 export class Home {
   readonly content=inject(ContentStore);readonly hero=computed(()=>this.content.data()?.banners.find(b=>b.content.placement==='Hero'));readonly promotions=computed(()=>this.content.data()?.banners.filter(b=>b.content.placement==='Promotion')||[]);
   readonly shell = inject(OverlayState); readonly catalog = signal<LoadState<CatalogHome>>(loading()); private readonly api = inject(CatalogApi); private readonly destroy = inject(DestroyRef);
   readonly more = signal<CatalogCard[]>([]);
-  readonly merchandisingSizes='(max-width:767px) calc((100vw - 24px)/2), (max-width:1023px) calc((100vw - 52px)/2), (max-width:1199px) calc((100vw - 72px)/3), calc((100vw - 92px)/4)';
-  readonly categorySizes=computed(()=>(this.catalog().data?.categories?.length||0)>=4?this.merchandisingSizes:'(max-width:767px) calc((100vw - 24px)/2), (max-width:1023px) calc((100vw - 52px)/2), calc((100vw - 72px)/3)');
+  readonly merchandisingSizes='(max-width:767px) calc((100vw - 12px)/2), (max-width:1023px) calc((100vw - 52px)/2), (max-width:1199px) calc((100vw - 72px)/3), calc((100vw - 92px)/4)';
+  readonly categorySizes=computed(()=>(this.catalog().data?.categories?.length||0)>=4?this.merchandisingSizes:'(max-width:767px) calc((100vw - 12px)/2), (max-width:1023px) calc((100vw - 52px)/2), calc((100vw - 72px)/3)');
   constructor() {
     const document=inject(DOCUMENT);
     // Discover the same responsive LCP image in the SSR head, before the body
@@ -30,15 +32,14 @@ export class Home {
     // identical to the rendered image; clean up when leaving the home route.
     effect(onCleanup=>{
       const hero=this.hero();
-      const preload=document.querySelector<HTMLLinkElement>('link[data-ripplers-hero-preload]')??document.createElement('link');
-      preload.setAttribute('data-ripplers-hero-preload','');preload.rel='preload';preload.setAttribute('as','image');
-      preload.href=hero?.image?.url??'/images/winter-collection-1600.webp';
-      preload.setAttribute('imagesrcset',hero?this.content.sources(hero):'/images/winter-collection-640.webp 640w, /images/winter-collection-1024.webp 1024w, /images/winter-collection-1600.webp 1600w');
-      preload.setAttribute('imagesizes','100vw');preload.setAttribute('fetchpriority','high');
-      // Keep charset/base/viewport ahead of responsive image selection. Use
-      // attributes/DOM Level 2 methods supported by Angular's server DOM.
-      document.head.insertBefore(preload,document.head.querySelector('style, link[rel="stylesheet"], script'));
-      onCleanup(()=>preload.parentNode?.removeChild(preload));
+      const sources=hero?[{href:hero.image!.url,srcset:this.content.sources(hero),media:null}]:[
+        {href:CAMPAIGN_MEDIA.desktop.poster,srcset:CAMPAIGN_MEDIA.desktop.srcset,media:'(min-width:768px)'},
+        {href:CAMPAIGN_MEDIA.mobile.poster,srcset:CAMPAIGN_MEDIA.mobile.srcset,media:'(max-width:767px)'}
+      ];
+      const existing=Array.from(document.head.querySelectorAll<HTMLLinkElement>('link[data-ripplers-hero-preload]'));
+      const links=sources.map(source=>{const preload=existing.find(link=>link.getAttribute('media')===source.media)||document.createElement('link');preload.setAttribute('data-ripplers-hero-preload','');preload.rel='preload';preload.setAttribute('as','image');preload.href=source.href;preload.setAttribute('imagesrcset',source.srcset);preload.setAttribute('imagesizes','100vw');preload.setAttribute('fetchpriority','high');if(source.media)preload.setAttribute('media',source.media);document.head.insertBefore(preload,document.head.querySelector('style, link[rel="stylesheet"], script'));return preload;});
+      existing.filter(link=>!links.includes(link)).forEach(link=>link.remove());
+      onCleanup(()=>links.forEach(link=>link.parentNode?.removeChild(link)));
     });
     const seo=inject(CatalogSeo);effect(()=>{const data=this.content.data()?.site?.content;seo.update(data?.seoTitle||'Clothing & Streetwear in Pakistan',data?.seoDescription||'Explore The Ripplers clothing and streetwear collections in Pakistan. Discover the latest pieces, with prices in PKR.','/');});
     this.api.home().pipe(takeUntilDestroyed(this.destroy)).subscribe({ next: data => this.catalog.set(loaded(data)), error: error => this.catalog.set(failure(error)) });

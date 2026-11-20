@@ -1,0 +1,122 @@
+[
+  {
+    "width": 1920,
+    "height": 1080,
+    "header": {
+      "top": 32,
+      "bottom": 157,
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)"
+    },
+    "hero": {
+      "x": 0,
+      "y": 32,
+      "width": 1920,
+      "height": 1048
+    },
+    "shop": {
+      "x": 879.6875,
+      "y": 1002,
+      "width": 160.609375,
+      "height": 46
+    },
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "header": {
+      "top": 32,
+      "bottom": 157,
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)"
+    },
+    "hero": {
+      "x": 0,
+      "y": 32,
+      "width": 1440,
+      "height": 868
+    },
+    "shop": {
+      "x": 639.6875,
+      "y": 822,
+      "width": 160.609375,
+      "height": 46
+    },
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "header": {
+      "top": 32,
+      "bottom": 153,
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)"
+    },
+    "hero": {
+      "x": 0,
+      "y": 32,
+      "width": 768,
+      "height": 992
+    },
+    "shop": {
+      "x": 303.6875,
+      "y": 946,
+      "width": 160.609375,
+      "height": 46
+    },
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "header": {
+      "top": 0,
+      "bottom": 57,
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)"
+    },
+    "hero": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 792
+    },
+    "shop": {
+      "x": 118.6875,
+      "y": 714,
+      "width": 152.609375,
+      "height": 46
+    },
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "width": 360,
+    "height": 800,
+    "header": {
+      "top": 0,
+      "bottom": 57,
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)"
+    },
+    "hero": {
+      "x": 0,
+      "y": 0,
+      "width": 360,
+      "height": 748
+    },
+    "shop": {
+      "x": 103.6875,
+      "y": 670,
+      "width": 152.609375,
+      "height": 46
+    },
+    "overflow": false,
+    "errors": []
+  }
+]

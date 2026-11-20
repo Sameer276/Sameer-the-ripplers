@@ -1,0 +1,19 @@
+:host { display: block; }
+.campaign { position: relative; width: 100%; background: #f7f7f7; }
+.campaign-media { position: relative; width: 100%; height: calc(100svh - 32px); min-height: 420px; overflow: hidden; }
+.poster, video { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+video { object-fit: cover; object-position: center; opacity: 0; }
+.has-played video { opacity: 1; }
+.campaign-actions { position: absolute; inset: auto 0 32px; z-index: 2; padding: 0 24px; display: flex; align-items: center; justify-content: center; }
+.shop-now { pointer-events: auto; display: inline-flex; align-items: center; justify-content: center; gap: 32px; min-height: 46px; min-width: 156px; padding: 12px 22px; background: #111; color: #fff; border: 1px solid #111; text-decoration: none; font-size: .72rem; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; transition: background .15s; }
+.shop-now:hover { background: #333; }
+.shop-now:focus-visible { outline: 2px solid #111; outline-offset: 4px; box-shadow: 0 0 0 6px #fff; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+@media (max-width: 767px) {
+ .campaign-media { height: calc(100svh - 52px - env(safe-area-inset-bottom)); }
+ video, img { object-fit: cover; }
+ .shop-now { min-width: 144px; gap: 24px; }
+
+}
+@media (prefers-reduced-motion: reduce) { .shop-now { transition: none; } }

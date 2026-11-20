@@ -1,0 +1,637 @@
+[
+  {
+    "width": 320,
+    "cards": [
+      {
+        "title": "Vogue Baseball Cap",
+        "width": 154,
+        "height": 231,
+        "x": 4,
+        "y": 177,
+        "fit": "contain",
+        "naturalWidth": 154,
+        "naturalHeight": 154
+      },
+      {
+        "title": "PREMIUM WHITE POLO",
+        "width": 154,
+        "height": 231,
+        "x": 162,
+        "y": 177,
+        "fit": "contain",
+        "naturalWidth": 154,
+        "naturalHeight": 178
+      },
+      {
+        "title": "Premium White T-Shirt with Logo",
+        "width": 154,
+        "height": 231,
+        "x": 4,
+        "y": 541.359375,
+        "fit": "contain",
+        "naturalWidth": 154,
+        "naturalHeight": 209
+      },
+      {
+        "title": "Sky Bump Cap",
+        "width": 154,
+        "height": 231,
+        "x": 162,
+        "y": 541.359375,
+        "fit": "contain",
+        "naturalWidth": 154,
+        "naturalHeight": 154
+      },
+      {
+        "title": "USA Eagle Cap",
+        "width": 154,
+        "height": 231,
+        "x": 4,
+        "y": 905.71875,
+        "fit": "contain",
+        "naturalWidth": 154,
+        "naturalHeight": 154
+      },
+      {
+        "title": "No Fun Baseball Cap",
+        "width": 154,
+        "height": 231,
+        "x": 162,
+        "y": 905.71875,
+        "fit": "contain",
+        "naturalWidth": 154,
+        "naturalHeight": 154
+      },
+      {
+        "title": "Paneled Pique Polo",
+        "width": 154,
+        "height": 231,
+        "x": 4,
+        "y": 1270.078125,
+        "fit": "contain",
+        "naturalWidth": 154,
+        "naturalHeight": 231
+      },
+      {
+        "title": "Premium Black Basic T-Shirt",
+        "width": 154,
+        "height": 231,
+        "x": 162,
+        "y": 1270.078125,
+        "fit": "contain",
+        "naturalWidth": 154,
+        "naturalHeight": 209
+      },
+      {
+        "title": "Premium Bump Cap",
+        "width": 154,
+        "height": 231,
+        "x": 4,
+        "y": 1634.4375,
+        "fit": "contain",
+        "naturalWidth": 154,
+        "naturalHeight": 154
+      },
+      {
+        "title": "LY BaseBall Cap",
+        "width": 154,
+        "height": 231,
+        "x": 162,
+        "y": 1634.4375,
+        "fit": "contain",
+        "naturalWidth": 154,
+        "naturalHeight": 154
+      },
+      {
+        "title": "LY Limited Addition Cap",
+        "width": 154,
+        "height": 231,
+        "x": 4,
+        "y": 1998.796875,
+        "fit": "contain",
+        "naturalWidth": 154,
+        "naturalHeight": 154
+      },
+      {
+        "title": "New York Baseball Cap",
+        "width": 154,
+        "height": 231,
+        "x": 162,
+        "y": 1998.796875,
+        "fit": "contain",
+        "naturalWidth": 154,
+        "naturalHeight": 154
+      }
+    ],
+    "errors": [],
+    "overflow": false
+  },
+  {
+    "width": 360,
+    "cards": [
+      {
+        "title": "Vogue Baseball Cap",
+        "width": 174,
+        "height": 261,
+        "x": 4,
+        "y": 177,
+        "fit": "contain",
+        "naturalWidth": 174,
+        "naturalHeight": 174
+      },
+      {
+        "title": "PREMIUM WHITE POLO",
+        "width": 174,
+        "height": 261,
+        "x": 182,
+        "y": 177,
+        "fit": "contain",
+        "naturalWidth": 174,
+        "naturalHeight": 201
+      },
+      {
+        "title": "Premium White T-Shirt with Logo",
+        "width": 174,
+        "height": 261,
+        "x": 4,
+        "y": 571.359375,
+        "fit": "contain",
+        "naturalWidth": 174,
+        "naturalHeight": 237
+      },
+      {
+        "title": "Sky Bump Cap",
+        "width": 174,
+        "height": 261,
+        "x": 182,
+        "y": 571.359375,
+        "fit": "contain",
+        "naturalWidth": 174,
+        "naturalHeight": 174
+      },
+      {
+        "title": "USA Eagle Cap",
+        "width": 174,
+        "height": 261,
+        "x": 4,
+        "y": 965.71875,
+        "fit": "contain",
+        "naturalWidth": 174,
+        "naturalHeight": 174
+      },
+      {
+        "title": "No Fun Baseball Cap",
+        "width": 174,
+        "height": 261,
+        "x": 182,
+        "y": 965.71875,
+        "fit": "contain",
+        "naturalWidth": 174,
+        "naturalHeight": 174
+      },
+      {
+        "title": "Paneled Pique Polo",
+        "width": 174,
+        "height": 261,
+        "x": 4,
+        "y": 1360.078125,
+        "fit": "contain",
+        "naturalWidth": 174,
+        "naturalHeight": 261
+      },
+      {
+        "title": "Premium Black Basic T-Shirt",
+        "width": 174,
+        "height": 261,
+        "x": 182,
+        "y": 1360.078125,
+        "fit": "contain",
+        "naturalWidth": 174,
+        "naturalHeight": 237
+      },
+      {
+        "title": "Premium Bump Cap",
+        "width": 174,
+        "height": 261,
+        "x": 4,
+        "y": 1754.4375,
+        "fit": "contain",
+        "naturalWidth": 174,
+        "naturalHeight": 174
+      },
+      {
+        "title": "LY BaseBall Cap",
+        "width": 174,
+        "height": 261,
+        "x": 182,
+        "y": 1754.4375,
+        "fit": "contain",
+        "naturalWidth": 174,
+        "naturalHeight": 174
+      },
+      {
+        "title": "LY Limited Addition Cap",
+        "width": 174,
+        "height": 261,
+        "x": 4,
+        "y": 2148.796875,
+        "fit": "contain",
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      },
+      {
+        "title": "New York Baseball Cap",
+        "width": 174,
+        "height": 261,
+        "x": 182,
+        "y": 2148.796875,
+        "fit": "contain",
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      }
+    ],
+    "errors": [],
+    "overflow": false
+  },
+  {
+    "width": 375,
+    "cards": [
+      {
+        "title": "Vogue Baseball Cap",
+        "width": 181.5,
+        "height": 272.25,
+        "x": 4,
+        "y": 177,
+        "fit": "contain",
+        "naturalWidth": 181,
+        "naturalHeight": 181
+      },
+      {
+        "title": "PREMIUM WHITE POLO",
+        "width": 181.5,
+        "height": 272.25,
+        "x": 189.5,
+        "y": 177,
+        "fit": "contain",
+        "naturalWidth": 181,
+        "naturalHeight": 209
+      },
+      {
+        "title": "Premium White T-Shirt with Logo",
+        "width": 181.5,
+        "height": 272.25,
+        "x": 4,
+        "y": 582.609375,
+        "fit": "contain",
+        "naturalWidth": 181,
+        "naturalHeight": 247
+      },
+      {
+        "title": "Sky Bump Cap",
+        "width": 181.5,
+        "height": 272.25,
+        "x": 189.5,
+        "y": 582.609375,
+        "fit": "contain",
+        "naturalWidth": 181,
+        "naturalHeight": 181
+      },
+      {
+        "title": "USA Eagle Cap",
+        "width": 181.5,
+        "height": 272.25,
+        "x": 4,
+        "y": 988.21875,
+        "fit": "contain",
+        "naturalWidth": 181,
+        "naturalHeight": 181
+      },
+      {
+        "title": "No Fun Baseball Cap",
+        "width": 181.5,
+        "height": 272.25,
+        "x": 189.5,
+        "y": 988.21875,
+        "fit": "contain",
+        "naturalWidth": 181,
+        "naturalHeight": 181
+      },
+      {
+        "title": "Paneled Pique Polo",
+        "width": 181.5,
+        "height": 272.25,
+        "x": 4,
+        "y": 1393.828125,
+        "fit": "contain",
+        "naturalWidth": 181,
+        "naturalHeight": 272
+      },
+      {
+        "title": "Premium Black Basic T-Shirt",
+        "width": 181.5,
+        "height": 272.25,
+        "x": 189.5,
+        "y": 1393.828125,
+        "fit": "contain",
+        "naturalWidth": 181,
+        "naturalHeight": 247
+      },
+      {
+        "title": "Premium Bump Cap",
+        "width": 181.5,
+        "height": 272.25,
+        "x": 4,
+        "y": 1799.4375,
+        "fit": "contain",
+        "naturalWidth": 181,
+        "naturalHeight": 181
+      },
+      {
+        "title": "LY BaseBall Cap",
+        "width": 181.5,
+        "height": 272.25,
+        "x": 189.5,
+        "y": 1799.4375,
+        "fit": "contain",
+        "naturalWidth": 181,
+        "naturalHeight": 181
+      },
+      {
+        "title": "LY Limited Addition Cap",
+        "width": 181.5,
+        "height": 272.25,
+        "x": 4,
+        "y": 2205.046875,
+        "fit": "contain",
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      },
+      {
+        "title": "New York Baseball Cap",
+        "width": 181.5,
+        "height": 272.25,
+        "x": 189.5,
+        "y": 2205.046875,
+        "fit": "contain",
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      }
+    ],
+    "errors": [],
+    "overflow": false
+  },
+  {
+    "width": 390,
+    "cards": [
+      {
+        "title": "Vogue Baseball Cap",
+        "width": 189,
+        "height": 283.5,
+        "x": 4,
+        "y": 177,
+        "fit": "contain",
+        "naturalWidth": 189,
+        "naturalHeight": 189
+      },
+      {
+        "title": "PREMIUM WHITE POLO",
+        "width": 189,
+        "height": 283.5,
+        "x": 197,
+        "y": 177,
+        "fit": "contain",
+        "naturalWidth": 189,
+        "naturalHeight": 218
+      },
+      {
+        "title": "Premium White T-Shirt with Logo",
+        "width": 189,
+        "height": 283.5,
+        "x": 4,
+        "y": 593.859375,
+        "fit": "contain",
+        "naturalWidth": 189,
+        "naturalHeight": 257
+      },
+      {
+        "title": "Sky Bump Cap",
+        "width": 189,
+        "height": 283.5,
+        "x": 197,
+        "y": 593.859375,
+        "fit": "contain",
+        "naturalWidth": 189,
+        "naturalHeight": 189
+      },
+      {
+        "title": "USA Eagle Cap",
+        "width": 189,
+        "height": 283.5,
+        "x": 4,
+        "y": 1010.71875,
+        "fit": "contain",
+        "naturalWidth": 189,
+        "naturalHeight": 189
+      },
+      {
+        "title": "No Fun Baseball Cap",
+        "width": 189,
+        "height": 283.5,
+        "x": 197,
+        "y": 1010.71875,
+        "fit": "contain",
+        "naturalWidth": 189,
+        "naturalHeight": 189
+      },
+      {
+        "title": "Paneled Pique Polo",
+        "width": 189,
+        "height": 283.5,
+        "x": 4,
+        "y": 1427.578125,
+        "fit": "contain",
+        "naturalWidth": 189,
+        "naturalHeight": 283
+      },
+      {
+        "title": "Premium Black Basic T-Shirt",
+        "width": 189,
+        "height": 283.5,
+        "x": 197,
+        "y": 1427.578125,
+        "fit": "contain",
+        "naturalWidth": 189,
+        "naturalHeight": 257
+      },
+      {
+        "title": "Premium Bump Cap",
+        "width": 189,
+        "height": 283.5,
+        "x": 4,
+        "y": 1844.4375,
+        "fit": "contain",
+        "naturalWidth": 189,
+        "naturalHeight": 189
+      },
+      {
+        "title": "LY BaseBall Cap",
+        "width": 189,
+        "height": 283.5,
+        "x": 197,
+        "y": 1844.4375,
+        "fit": "contain",
+        "naturalWidth": 189,
+        "naturalHeight": 189
+      },
+      {
+        "title": "LY Limited Addition Cap",
+        "width": 189,
+        "height": 283.5,
+        "x": 4,
+        "y": 2261.296875,
+        "fit": "contain",
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      },
+      {
+        "title": "New York Baseball Cap",
+        "width": 189,
+        "height": 283.5,
+        "x": 197,
+        "y": 2261.296875,
+        "fit": "contain",
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      }
+    ],
+    "errors": [],
+    "overflow": false
+  },
+  {
+    "width": 430,
+    "cards": [
+      {
+        "title": "Vogue Baseball Cap",
+        "width": 209,
+        "height": 313.5,
+        "x": 4,
+        "y": 177,
+        "fit": "contain",
+        "naturalWidth": 209,
+        "naturalHeight": 209
+      },
+      {
+        "title": "PREMIUM WHITE POLO",
+        "width": 209,
+        "height": 313.5,
+        "x": 217,
+        "y": 177,
+        "fit": "contain",
+        "naturalWidth": 209,
+        "naturalHeight": 241
+      },
+      {
+        "title": "Premium White T-Shirt with Logo",
+        "width": 209,
+        "height": 313.5,
+        "x": 4,
+        "y": 623.859375,
+        "fit": "contain",
+        "naturalWidth": 209,
+        "naturalHeight": 284
+      },
+      {
+        "title": "Sky Bump Cap",
+        "width": 209,
+        "height": 313.5,
+        "x": 217,
+        "y": 623.859375,
+        "fit": "contain",
+        "naturalWidth": 209,
+        "naturalHeight": 209
+      },
+      {
+        "title": "USA Eagle Cap",
+        "width": 209,
+        "height": 313.5,
+        "x": 4,
+        "y": 1070.71875,
+        "fit": "contain",
+        "naturalWidth": 209,
+        "naturalHeight": 209
+      },
+      {
+        "title": "No Fun Baseball Cap",
+        "width": 209,
+        "height": 313.5,
+        "x": 217,
+        "y": 1070.71875,
+        "fit": "contain",
+        "naturalWidth": 209,
+        "naturalHeight": 209
+      },
+      {
+        "title": "Paneled Pique Polo",
+        "width": 209,
+        "height": 313.5,
+        "x": 4,
+        "y": 1517.578125,
+        "fit": "contain",
+        "naturalWidth": 209,
+        "naturalHeight": 313
+      },
+      {
+        "title": "Premium Black Basic T-Shirt",
+        "width": 209,
+        "height": 313.5,
+        "x": 217,
+        "y": 1517.578125,
+        "fit": "contain",
+        "naturalWidth": 209,
+        "naturalHeight": 284
+      },
+      {
+        "title": "Premium Bump Cap",
+        "width": 209,
+        "height": 313.5,
+        "x": 4,
+        "y": 1964.4375,
+        "fit": "contain",
+        "naturalWidth": 209,
+        "naturalHeight": 209
+      },
+      {
+        "title": "LY BaseBall Cap",
+        "width": 209,
+        "height": 313.5,
+        "x": 217,
+        "y": 1964.4375,
+        "fit": "contain",
+        "naturalWidth": 209,
+        "naturalHeight": 209
+      },
+      {
+        "title": "LY Limited Addition Cap",
+        "width": 209,
+        "height": 313.5,
+        "x": 4,
+        "y": 2411.296875,
+        "fit": "contain",
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      },
+      {
+        "title": "New York Baseball Cap",
+        "width": 209,
+        "height": 313.5,
+        "x": 217,
+        "y": 2411.296875,
+        "fit": "contain",
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      }
+    ],
+    "errors": [],
+    "overflow": false
+  }
+]

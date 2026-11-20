@@ -8,7 +8,7 @@ test('storefront serves meaningful HTML before JavaScript', async ({ request }) 
   expect(html).toContain('id="hero-heading"');
   expect(html).toContain('fetchpriority="high"');
   expect(html).toContain('The Ripplers Winter Collection');
-  expect(html).toContain('/images/winter-collection-');
+  expect(html).toContain('/media/ripplers-poster-');expect(html).toContain('preload="none"');
 });
 
 test('storefront navigation and empty catalog work at every viewport', async ({ page, isMobile }) => {
