@@ -71,6 +71,7 @@ public sealed class RipplersDbContext(DbContextOptions<RipplersDbContext> option
     public DbSet<NewsletterSubscription> NewsletterSubscriptions => Set<NewsletterSubscription>();
     public DbSet<NotificationDelivery> NotificationDeliveries => Set<NotificationDelivery>();
     public DbSet<NotificationCampaign> NotificationCampaigns => Set<NotificationCampaign>();
+    public DbSet<TheRipplers.Api.Modules.Reviews.CustomerReview> CustomerReviews => Set<TheRipplers.Api.Modules.Reviews.CustomerReview>();
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {

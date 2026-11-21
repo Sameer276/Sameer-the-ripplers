@@ -1,0 +1,45 @@
+:host {display:block;min-width:0}
+.sr-only {position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.reviews-section {background:#f7f7f5;padding:80px 24px;color:#171717}
+.reviews-inner {max-width:1400px;margin:auto}
+.reviews-heading {display:flex;align-items:center;justify-content:space-between;gap:24px;margin-bottom:28px}
+.reviews-heading h2 {font-size:clamp(28px,2.3vw,34px);font-weight:500;line-height:1.2;letter-spacing:-.025em;margin:0}
+.subtitle {font-size:14px;line-height:1.6;color:#707070;margin:10px 0 0}
+.reviews-controls {display:flex;align-items:center;gap:8px;flex-shrink:0}
+.counter {font-size:12px;font-variant-numeric:tabular-nums;letter-spacing:.06em;white-space:nowrap;margin-right:14px;color:#666}
+.reviews-controls button {display:grid;place-items:center;width:44px;height:44px;border:1px solid #ddddd8;background:transparent;color:inherit;border-radius:50%;cursor:pointer;transition:background .2s,border-color .2s}
+.reviews-controls button:hover:not(:disabled) {background:#fff;border-color:#aaa}
+.reviews-controls button:disabled {opacity:.3;cursor:default}
+.previous {transform:rotate(180deg)}
+.reviews-rail {display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 44px)/3);align-items:start;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;padding:5px 0 14px}
+.reviews-rail::-webkit-scrollbar {display:none}
+.review-card {position:relative;box-sizing:border-box;min-width:0;min-height:260px;display:flex;flex-direction:column;gap:12px;scroll-snap-align:start;background:#fff;padding:22px;border:1px solid #eaeae7;border-radius:12px;box-shadow:0 2px 6px #17171702;transition:transform .2s,box-shadow .2s}
+.customer {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 14px}
+.name {min-width:0;max-width:100%;font-size:13px;font-weight:500;line-height:1.5;margin:0;overflow-wrap:anywhere}
+.rating {color:#b88a44;letter-spacing:2px;margin:0;font-size:15px;line-height:1.5;flex-shrink:0}
+.review-card h3 {font-size:17px;line-height:1.35;font-weight:600;letter-spacing:-.015em;margin:0;overflow-wrap:anywhere}
+.description {display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden;font-size:13px;line-height:1.6;color:#666;white-space:pre-line;overflow-wrap:anywhere;margin:0}
+.description.expanded {display:block;overflow:visible}
+.read-review {display:inline-block;min-height:32px;margin:3px 0 0;padding:4px 0;border:0;background:transparent;color:#555;font:inherit;font-size:12px;text-decoration:underline;text-decoration-color:#ccc;text-underline-offset:4px;cursor:pointer}
+.read-review:hover {color:#171717;text-decoration-color:#171717}
+.review-reference {display:flex;align-items:center;gap:12px;border-top:1px solid #eaeae7;padding-top:12px;margin-top:0}
+.review-photo {display:block;width:60px;height:60px;flex-shrink:0;overflow:hidden;border-radius:5px;background:#f7f7f5}
+.review-image {display:block;width:100%;height:100%;object-fit:contain}
+.review-product {display:flex;align-items:center;min-width:0;gap:12px;text-decoration:none;color:inherit;font-size:12px;line-height:1.5;overflow-wrap:anywhere}
+.review-product img {width:52px;height:60px;object-fit:cover;border-radius:4px;flex-shrink:0}
+.product-name {display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.view-product {display:block;font-size:11px;color:#707070;margin-top:3px}
+.retry {min-height:44px;background:#171717;color:#fff;border:0;border-radius:4px;padding:10px 16px;cursor:pointer}
+button:focus-visible,a:focus-visible,.reviews-rail:focus-visible {outline:2px solid #171717;outline-offset:3px}
+@media(hover:hover) and (pointer:fine) {.review-card:hover {transform:translateY(-2px);box-shadow:0 6px 18px #17171707}}
+@media(min-width:768px) and (max-width:1023px) {.reviews-rail {grid-auto-columns:calc((100% - 22px)/2)}}
+@media(max-width:767px) {
+ .reviews-section {padding:48px 16px}
+ .reviews-heading {align-items:flex-start;flex-wrap:wrap;gap:16px;margin-bottom:20px}
+ .reviews-heading h2 {font-size:28px}
+ .subtitle {font-size:13px;margin-top:8px}
+ .reviews-controls {margin-left:auto}
+ .reviews-rail {grid-auto-columns:100%;gap:16px}
+ .review-card {padding:20px}
+}
+@media(prefers-reduced-motion:reduce) {.review-card,.reviews-controls button {transition:none}.review-card:hover {transform:none}}

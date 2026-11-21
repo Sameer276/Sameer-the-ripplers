@@ -12,6 +12,7 @@ using TheRipplers.Api.Modules.Catalog;
 using TheRipplers.Api.Modules.Shopping;
 using TheRipplers.Api.Modules.Engagement;
 using TheRipplers.Api.Modules.Instagram;
+using TheRipplers.Api.Modules.Reviews;
 
 if (args.Contains("--health-probe"))
 {
@@ -50,6 +51,7 @@ builder.Services.AddScoped<NationalShippingService>();
 builder.Services.AddScoped<OrderAdminService>();
 builder.Services.AddScoped<CustomerService>();
 builder.Services.AddScoped<ContentService>();
+builder.Services.AddScoped<ReviewService>();
 builder.Services.AddScoped<NotificationService>();
 builder.Services.AddSingleton<INotificationAdapter>(_=>
 {
@@ -199,6 +201,7 @@ app.MapAdminCheckoutEndpoints();
 app.MapNationalShippingEndpoints();
 app.MapIdentityEndpoints();
 app.MapEngagementEndpoints();
+app.MapReviewEndpoints();
 app.MapGet("/api/v1/instagram/feed", async (HttpContext context, InstagramFeedService feed, CancellationToken ct) =>
 {
     // Cache lives on the server; browsers must revalidate expiring Meta CDN URLs.

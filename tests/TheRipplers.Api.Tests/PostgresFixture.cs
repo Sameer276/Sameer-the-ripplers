@@ -87,6 +87,11 @@ internal sealed class PostgresFixture : IAsyncDisposable
             var keys = await db.ProductMedia.Select(m=>m.ObjectKey).Concat(db.ProductMediaSources.Select(s=>s.ObjectKey)).ToListAsync();
             foreach (var payload in await db.OutboxMessages.Where(o=>o.Type=="Catalog.MediaDelete").Select(o=>o.Payload).ToArrayAsync()) keys.AddRange(System.Text.Json.JsonSerializer.Deserialize<string[]>(payload) ?? []);
             foreach(var asset in await db.ContentAssets.AsNoTracking().ToArrayAsync()){keys.Add(asset.MasterKey);keys.AddRange((System.Text.Json.JsonSerializer.Deserialize<TheRipplers.Api.Modules.Catalog.MediaSourceRow[]>(asset.SourcesJson,TheRipplers.Api.Modules.Engagement.ContentService.Json)??[]).Select(s=>s.Key));}
+            foreach(var review in await db.CustomerReviews.AsNoTracking().ToArrayAsync())
+            {
+                if(review.OriginalKey is not null)keys.Add(review.OriginalKey);
+                keys.AddRange((System.Text.Json.JsonSerializer.Deserialize<TheRipplers.Api.Modules.Catalog.MediaSourceRow[]>(review.SourcesJson,TheRipplers.Api.Modules.Engagement.ContentService.Json)??[]).Select(s=>s.Key));
+            }
             var owned = keys.Where(k=>k.StartsWith($"private/catalog/{StorageNamespace}/",StringComparison.Ordinal)||k.StartsWith($"public/catalog/{StorageNamespace}/",StringComparison.Ordinal)).Distinct().ToArray();
             if (owned.Length > 0) foreach(var key in owned) await Factory.Services.GetRequiredService<CatalogObjectStorage>().DeleteAsync(key, CancellationToken.None);
         }

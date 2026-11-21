@@ -154,6 +154,15 @@ internal static class FoundationMapping
         TheRipplers.Api.Modules.Shopping.FulfillmentMapping.Configure(b);
         TheRipplers.Api.Modules.Engagement.EngagementMapping.Configure(b);
         NationalShippingMapping.Configure(b);
+        b.Entity<TheRipplers.Api.Modules.Reviews.CustomerReview>().ToTable("customer_reviews", table =>
+        {
+            table.HasCheckConstraint("ck_review_rating", "rating BETWEEN 1 AND 5");
+            table.HasCheckConstraint("ck_review_order", "display_order BETWEEN 0 AND 1000000");
+            table.HasCheckConstraint("ck_review_text", "length(btrim(customer_name)) > 0 AND length(btrim(title)) > 0 AND length(btrim(description)) > 0");
+        });
+        b.Entity<TheRipplers.Api.Modules.Reviews.CustomerReview>().Property(r => r.SourcesJson).HasColumnType("jsonb");
+        b.Entity<TheRipplers.Api.Modules.Reviews.CustomerReview>().HasIndex(r => new { r.IsPublished, r.DisplayOrder, r.CreatedAt, r.Id }).IsDescending(false, false, true, true);
+        b.Entity<TheRipplers.Api.Modules.Reviews.CustomerReview>().HasOne(r => r.Product).WithMany().HasForeignKey(r => r.ProductId);
         foreach (var entity in b.Model.GetEntityTypes())
         {
             if (typeof(Entity).IsAssignableFrom(entity.ClrType))
@@ -169,7 +178,8 @@ internal static class FoundationMapping
                 if (property.ClrType == typeof(decimal) || property.ClrType == typeof(decimal?))
                 { property.SetPrecision(18); property.SetScale(2); }
             }
-            foreach (var foreignKey in entity.GetForeignKeys()) foreignKey.DeleteBehavior = DeleteBehavior.Restrict;
+            foreach (var foreignKey in entity.GetForeignKeys()) foreignKey.DeleteBehavior =
+                entity.ClrType == typeof(TheRipplers.Api.Modules.Reviews.CustomerReview) ? DeleteBehavior.SetNull : DeleteBehavior.Restrict;
         }
     }
 

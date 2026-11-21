@@ -3,6 +3,7 @@ import { catalogGuard, staffGuard, inventoryGuard, ordersGuard, adminGuard,conte
 export interface DirtyEditor {canLeave():boolean;}
 const unsaved:CanDeactivateFn<DirtyEditor>=(component)=>component.canLeave();
 export const routes:Routes=[
+{path:'reviews',canActivate:[adminGuard],canDeactivate:[unsaved],title:'Reviews | The Ripplers Admin',loadComponent:()=>import('./reviews/reviews').then(m=>m.ReviewsManager)},
 {path:'login',title:'Sign in | The Ripplers Admin',loadComponent:()=>import('./auth/login').then(m=>m.Login)},
 {path:'forbidden',canActivate:[staffGuard],loadComponent:()=>import('./auth/forbidden').then(m=>m.Forbidden)},
 {path:'',canActivate:[staffGuard],title:'Overview | The Ripplers Admin',loadComponent:()=>import('./overview/overview').then(m=>m.Overview)},

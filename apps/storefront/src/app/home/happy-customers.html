@@ -1,0 +1,16 @@
+<section id="happy-customers" class="reviews-section" aria-labelledby="happy-customers-title">
+ <div class="reviews-inner"><div class="reviews-heading"><div><h2 id="happy-customers-title">Happy Customers</h2><p class="subtitle">Words from those who wear The Ripplers.</p></div>@if(reviews().length){<div class="reviews-controls"><span class="counter" role="status" aria-live="polite" [attr.aria-label]="'Review '+(first()+1)+' of '+total()">{{counter(first()+1)}} / {{counter(total())}}</span><button type="button" aria-label="Previous reviews" aria-controls="customer-reviews" [disabled]="atStart()||busy()" (click)="move(-1)"><rip-icon class="previous" name="arrow"/></button><button type="button" aria-label="Next reviews" aria-controls="customer-reviews" [disabled]="atEnd()||busy()" (click)="move(1)"><rip-icon name="arrow"/></button></div>}</div>
+ @if(loading()){<p role="status">Loading customer feedback...</p>}@else if(error()){<p role="alert">{{error()}}</p><button type="button" class="retry" (click)="load(1)">Try again</button>}@else if(reviews().length){
+  <div #rail id="customer-reviews" class="reviews-rail" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Customer reviews" (scroll)="scrolled()" (keydown)="key($event)">
+   @for(review of reviews();track review.id){<article class="review-card">
+    <header class="customer"><p class="rating" role="img" [attr.aria-label]="review.rating+' out of 5 stars'"><span aria-hidden="true">{{stars(review.rating)}}</span></p><p class="name">{{review.customerName}}</p></header>
+    <h3>{{review.title}}</h3><div class="review-copy"><p class="description" [class.expanded]="expanded().has(review.id)" [id]="'review-description-'+review.id">{{review.description}}</p><button class="read-review" type="button" [attr.aria-expanded]="expanded().has(review.id)" [attr.aria-controls]="'review-description-'+review.id" (click)="toggleReview(review.id)">{{expanded().has(review.id)?'Show less':'Read full review'}}<span class="sr-only"> from {{review.customerName}}</span></button></div>
+    @if(review.imageUrl||review.product){<footer class="review-reference">
+    @if(review.imageUrl){<a class="review-photo" [href]="review.imageUrl" target="_blank" rel="noopener noreferrer" [attr.aria-label]="'Open review photo shared by '+review.customerName"><img class="review-image" [src]="review.imageUrl" [alt]="'Review photo shared by '+review.customerName" width="60" height="60" loading="lazy" decoding="async"></a>}
+    @if(review.product;as product){<a class="review-product" [routerLink]="['/products',product.slug]">@if(product.imageUrl){<img [src]="product.imageUrl" alt="" width="52" height="60" loading="lazy" decoding="async">}<span><span class="product-name">{{product.name}}</span><span class="view-product">View product</span></span></a>}
+    </footer>}
+   </article>}
+  </div>
+ }@else{<rip-empty-state heading="Customer stories are on the way." message="Published customer feedback will appear here." [compact]="true"/>}
+ </div>
+</section>

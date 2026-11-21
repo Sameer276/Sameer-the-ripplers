@@ -1,0 +1,94 @@
+[
+  {
+    "width": 1440,
+    "cards": [
+      {
+        "width": 450.65625,
+        "height": 640
+      },
+      {
+        "width": 450.65625,
+        "height": 640
+      },
+      {
+        "width": 450.65625,
+        "height": 640
+      },
+      {
+        "width": 450.65625,
+        "height": 640
+      }
+    ],
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "width": 1920,
+    "cards": [
+      {
+        "width": 520,
+        "height": 640
+      },
+      {
+        "width": 520,
+        "height": 640
+      },
+      {
+        "width": 520,
+        "height": 640
+      },
+      {
+        "width": 520,
+        "height": 640
+      }
+    ],
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "cards": [
+      {
+        "width": 350,
+        "height": 640
+      },
+      {
+        "width": 350,
+        "height": 640
+      },
+      {
+        "width": 350,
+        "height": 640
+      },
+      {
+        "width": 350,
+        "height": 640
+      }
+    ],
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "width": 375,
+    "cards": [
+      {
+        "width": 343,
+        "height": 640
+      },
+      {
+        "width": 343,
+        "height": 640
+      },
+      {
+        "width": 343,
+        "height": 640
+      },
+      {
+        "width": 343,
+        "height": 640
+      }
+    ],
+    "overflow": false,
+    "errors": []
+  }
+]
