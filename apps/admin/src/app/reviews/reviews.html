@@ -11,8 +11,15 @@
    <label>Search associated products<input name="productSearch" [(ngModel)]="productQuery" (ngModelChange)="productSearch.next($event)" type="search" maxlength="100" placeholder="Search existing product titles"></label>
    <label>Associated product (optional)<select aria-label="Associated product (optional)" name="product" [(ngModel)]="draft.productId"><option [ngValue]="null">No associated product</option>@if(selectedMissing()){<option [value]="draft.productId">{{saved()?.product?.name||'Selected product'}}</option>}@for(product of products();track product.id){<option [value]="product.id">{{product.name}} - {{product.status}}</option>}</select></label>
    <div class="field-row"><label>Review date (optional)<input type="date" name="reviewDate" [(ngModel)]="draft.reviewDate"></label><label>Display order<input type="number" name="displayOrder" [(ngModel)]="draft.displayOrder" min="0" max="1000000" required></label></div>
-   <label>Customer/review image (optional)<input type="file" name="image" accept="image/jpeg,image/png,image/webp" (change)="pick($event)"></label><p class="muted">One still JPEG, PNG or WebP, up to 8 MiB. Images are validated and re-encoded; private originals are never served publicly.</p>
-   @if(preview();as image){<div class="review-image-preview"><img [src]="image" alt="Selected review image preview" width="160" height="160"><button type="button" class="button secondary" (click)="removeImage()">Remove image</button></div>}
+   <label>Customer/review images (optional)<input type="file" name="images" multiple accept="image/jpeg,image/png,image/webp" (change)="pick($event)"></label>
+   <p class="muted">Up to 3 still JPEG, PNG or WebP photos, maximum 5 MB each. The first photo is the primary image. Images are securely validated; private originals are never served publicly.</p>
+   <p class="photo-counter" role="status">{{photos().length}} / 3 photos{{dirty?' selected':' uploaded'}}</p>
+   <div class="review-photos">@for(photo of photos();track photo.key;let index=$index){<div class="review-image-preview">
+    <img [src]="photo.url" [alt]="'Review photo '+(index+1)+' preview'" width="128" height="128">
+    <span>{{index===0?'Primary photo':'Photo '+(index+1)}}</span>
+    <div class="row-actions"><button class="button secondary" type="button" [disabled]="index===0" [attr.aria-label]="'Move photo '+(index+1)+' earlier'" (click)="movePhoto(index,-1)">Move earlier</button><button class="button secondary" type="button" [disabled]="index===photos().length-1" [attr.aria-label]="'Move photo '+(index+1)+' later'" (click)="movePhoto(index,1)">Move later</button><button class="button secondary" type="button" [attr.aria-label]="'Remove photo '+(index+1)" (click)="removePhoto(index)">Remove</button></div>
+    <label>Replace photo {{index+1}}<input type="file" accept="image/jpeg,image/png,image/webp" (change)="pick($event,index)"></label>
+   </div>}</div>
    <label class="check"><input type="checkbox" name="published" [(ngModel)]="draft.isPublished">Publish on website</label>
   </fieldset>
   <div class="row-actions"><button class="button" type="submit" [disabled]="busy()||reviewForm.invalid">{{busy()?'Saving...':'Save'}}</button><button class="button" type="button" [disabled]="busy()||reviewForm.invalid" (click)="save(true)">Save &amp; Publish</button><button class="button secondary" type="button" [disabled]="busy()" (click)="cancel()">Cancel</button></div>

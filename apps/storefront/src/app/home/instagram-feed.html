@@ -5,7 +5,6 @@
   @if(loading()){
     <div class="skeletons" role="status" aria-label="Loading Instagram videos"><span></span><span></span><span></span><span></span></div>
   }@else if(posts().length){
-    <p class="playback-hint">Hover to preview. Tap or click to open a video.</p>
     <div #rail id="instagram-posts" class="rail" role="region" aria-roledescription="carousel" aria-label="Latest Instagram videos. Swipe or use the arrow buttons to browse." tabindex="0" (scroll)="position()" (keydown)="keyboard($event)">
       @for(post of posts();track post.id;let index=$index){
         <article class="post" [attr.aria-label]="(index+1)+' of '+posts().length">

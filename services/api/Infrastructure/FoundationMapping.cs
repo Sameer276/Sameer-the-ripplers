@@ -160,9 +160,12 @@ internal static class FoundationMapping
             table.HasCheckConstraint("ck_review_order", "display_order BETWEEN 0 AND 1000000");
             table.HasCheckConstraint("ck_review_text", "length(btrim(customer_name)) > 0 AND length(btrim(title)) > 0 AND length(btrim(description)) > 0");
         });
-        b.Entity<TheRipplers.Api.Modules.Reviews.CustomerReview>().Property(r => r.SourcesJson).HasColumnType("jsonb");
+        b.Entity<TheRipplers.Api.Modules.Reviews.CustomerReviewImage>().Property(r => r.SourcesJson).HasColumnType("jsonb");
         b.Entity<TheRipplers.Api.Modules.Reviews.CustomerReview>().HasIndex(r => new { r.IsPublished, r.DisplayOrder, r.CreatedAt, r.Id }).IsDescending(false, false, true, true);
         b.Entity<TheRipplers.Api.Modules.Reviews.CustomerReview>().HasOne(r => r.Product).WithMany().HasForeignKey(r => r.ProductId);
+        b.Entity<TheRipplers.Api.Modules.Reviews.CustomerReviewImage>().ToTable("customer_review_images", t => t.HasCheckConstraint("ck_review_image_order", "display_order BETWEEN 0 AND 2"));
+        b.Entity<TheRipplers.Api.Modules.Reviews.CustomerReviewImage>().HasOne(i => i.Review).WithMany().HasForeignKey(i => i.ReviewId);
+        b.Entity<TheRipplers.Api.Modules.Reviews.CustomerReviewImage>().HasIndex(i => new { i.ReviewId, i.DisplayOrder });
         foreach (var entity in b.Model.GetEntityTypes())
         {
             if (typeof(Entity).IsAssignableFrom(entity.ClrType))

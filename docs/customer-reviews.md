@@ -1,5 +1,7 @@
 # Customer reviews management
 
+The current review gallery supports **up to three ordered photos**, maximum **5 MB per new photo**. See [Three-photo enhancement](reviews/gallery.md) for migration, controls, endpoints and current verification results.
+
 ## Access and workflow
 
 - Admin: https://localhost:7080/admin/reviews
@@ -19,7 +21,7 @@ Reviews are entered manually by administrators. They do not carry a Verified Pur
 
 - PostgreSQL persistence, nullable association to the existing product entity, modification auditing and optimistic concurrency.
 - Required name (100 characters), title (150), description (2000), rating (1–5); backend and form validation.
-- Optional review date, nonnegative display order and image. Secure uploads reuse the existing Garage/catalog image pipeline: JPEG, PNG or WebP, maximum 8 MiB. Originals remain private; processed derivatives are served through visibility-checked review image endpoints. Replaced/deleted assets use the existing cleanup outbox.
+- Optional review date, nonnegative display order and up to three ordered images. Secure uploads reuse the existing Garage/catalog image pipeline: JPEG, PNG or WebP, maximum 5 MB per image. Originals remain private; processed derivatives are served through visibility-checked review image endpoints. Replaced/deleted assets use the existing cleanup outbox.
 - Public product footers only expose eligible published products. Deleted associated products leave the review intact with no product association.
 - Three cards on desktop, two on tablets and one on mobile; consistent heights, optional photo/product footer, scrollable long descriptions, arrows, counter, touch scrolling and keyboard navigation. No carousel autoplay or extra dependency.
 - Empty, loading and retry states. Existing hero, Instagram, product sections and newsletter remain in place.
@@ -58,7 +60,7 @@ Admin routes enforce existing admin authorization, HTTPS and CSRF protection. Mu
 - Storefront: `home/happy-customers.{ts,html,scss}`, homepage placement and the server's strict public API proxy allowlist.
 - Tests: `ReviewTests.cs`, disposable fixture image cleanup, admin workflow and catalog carousel browser specifications.
 
-## Verification results
+## Initial implementation verification results (before the gallery enhancement)
 
 - Release backend build: passed, zero warnings/errors.
 - Complete PostgreSQL backend suite: **185 passed, zero failed/skipped**. Includes review authorization/CSRF, required-field validation, draft/public visibility, CRUD, concurrency, image security, product deletion behavior and bounded query count.

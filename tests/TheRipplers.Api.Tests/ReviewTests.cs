@@ -97,4 +97,44 @@ public sealed class ReviewTests
   Version(admin,review);review=(await(await admin.PatchAsJsonAsync(Root+$"/{review.Id}/publish",new ReviewPublishInput(false))).Content.ReadFromJsonAsync<ReviewView>())!;Assert.AreEqual(HttpStatusCode.NotFound,(await visitor.GetAsync(publicImage)).StatusCode);
   Version(admin,review);review=(await(await admin.DeleteAsync(Root+$"/{review.Id}/image")).Content.ReadFromJsonAsync<ReviewView>())!;Assert.IsNull(review.ImageUrl);
  }
+ private static byte[] Photo(){using var bitmap=new SKBitmap(128,160);bitmap.Erase(SKColors.DarkOliveGreen);using var image=SKImage.FromBitmap(bitmap);using var data=image.Encode(SKEncodedImageFormat.Png,100);return data.ToArray();}
+ private static MultipartFormDataContent Photos(int count,byte[]? bytes=null){var form=new MultipartFormDataContent();for(var i=0;i<count;i++)form.Add(new ByteArrayContent(bytes??Photo()),"files","TEST-photo.png");return form;}
+ [TestMethod]
+ public async Task Gallery_supports_zero_to_three_photos_order_replace_remove_and_safe_cleanup()
+ {
+  await using var f=await PostgresFixture.CreateAsync();using var admin=await AdminCatalogTests.StaffAsync(f);using var visitor=f.Factory.HttpsClient();var review=await Create(admin);
+  Assert.HasCount(0,review.Images);
+  foreach(var count in new[]{1,2}){Version(admin,review);using var form=Photos(count);var response=await admin.PostAsync(Root+$"/{review.Id}/images",form);Assert.AreEqual(HttpStatusCode.OK,response.StatusCode,await response.Content.ReadAsStringAsync());review=(await response.Content.ReadFromJsonAsync<ReviewView>())!;Assert.HasCount(count==1?1:3,review.Images);}
+  var original=review.Images.Select(i=>i.Id).ToArray();Assert.AreEqual(review.Images[0].ImageUrl,review.ImageUrl);
+  Version(admin,review);using(var fourth=Photos(1))Assert.AreEqual(HttpStatusCode.BadRequest,(await admin.PostAsync(Root+$"/{review.Id}/images",fourth)).StatusCode);
+  Version(admin,review);using(var oversized=Photos(1,new byte[5*1024*1024+1]))Assert.AreEqual(HttpStatusCode.BadRequest,(await admin.PutAsync(Root+$"/{review.Id}/images/{original[0]}",oversized)).StatusCode);
+  Version(admin,review);review=(await(await admin.PutAsJsonAsync(Root+$"/{review.Id}/images/order",new ReviewImageOrder(original.Reverse().ToArray()))).Content.ReadFromJsonAsync<ReviewView>())!;Assert.AreEqual(original[2],review.Images[0].Id);
+  Version(admin,review);Assert.AreEqual(HttpStatusCode.BadRequest,(await admin.PutAsJsonAsync(Root+$"/{review.Id}/images/order",new ReviewImageOrder([original[0],original[0],original[1]]))).StatusCode);
+  var removedUrl=review.Images[1].ImageUrl;Version(admin,review);using(var replacement=Photos(1)){review=(await(await admin.PutAsync(Root+$"/{review.Id}/images/{review.Images[1].Id}",replacement)).Content.ReadFromJsonAsync<ReviewView>())!;}
+  Assert.HasCount(3,review.Images);Assert.AreNotEqual(original[1],review.Images[1].Id);Assert.AreEqual(HttpStatusCode.NotFound,(await admin.GetAsync(removedUrl)).StatusCode);
+  Version(admin,review);review=(await(await admin.DeleteAsync(Root+$"/{review.Id}/images/{review.Images[0].Id}")).Content.ReadFromJsonAsync<ReviewView>())!;Assert.HasCount(2,review.Images);CollectionAssert.AreEqual(new[]{0,1},review.Images.Select(i=>i.DisplayOrder).ToArray());
+  Version(admin,review);review=(await(await admin.PatchAsJsonAsync(Root+$"/{review.Id}/publish",new ReviewPublishInput(true))).Content.ReadFromJsonAsync<ReviewView>())!;
+  var publicly=(await visitor.GetFromJsonAsync<ReviewPage>("/api/v1/reviews"))!.Items.Single();Assert.HasCount(2,publicly.Images);foreach(var photo in publicly.Images)Assert.AreEqual(HttpStatusCode.OK,(await visitor.GetAsync(photo.ImageUrl)).StatusCode);
+  Version(admin,review);Assert.AreEqual(HttpStatusCode.NoContent,(await admin.DeleteAsync(Root+$"/{review.Id}")).StatusCode);await using var db=f.OpenDb();Assert.IsFalse(await db.CustomerReviewImages.AnyAsync());Assert.IsTrue(await db.OutboxMessages.AnyAsync(o=>o.Type=="Catalog.MediaDelete"));
+ }
+ [TestMethod]
+ public async Task Gallery_batch_failures_and_concurrent_uploads_do_not_exceed_three_or_keep_partial_rows()
+ {
+  await using var f=await PostgresFixture.CreateAsync();using var admin=await AdminCatalogTests.StaffAsync(f);var review=await Create(admin);
+  Version(admin,review);using(var batch=Photos(1)){batch.Add(new ByteArrayContent("invalid bytes"u8.ToArray()),"files","invalid.png");Assert.AreEqual(HttpStatusCode.BadRequest,(await admin.PostAsync(Root+$"/{review.Id}/images",batch)).StatusCode);}
+  review=(await admin.GetFromJsonAsync<ReviewView>(Root+$"/{review.Id}"))!;Assert.HasCount(0,review.Images);
+  Version(admin,review);using(var two=Photos(2))review=(await(await admin.PostAsync(Root+$"/{review.Id}/images",two)).Content.ReadFromJsonAsync<ReviewView>())!;
+  Version(admin,review);using var left=Photos(1);using var right=Photos(1);var results=await Task.WhenAll(admin.PostAsync(Root+$"/{review.Id}/images",left),admin.PostAsync(Root+$"/{review.Id}/images",right));Assert.AreEqual(1,results.Count(r=>r.StatusCode==HttpStatusCode.OK));Assert.AreEqual(1,results.Count(r=>r.StatusCode==HttpStatusCode.PreconditionFailed));
+  Assert.HasCount(3,(await admin.GetFromJsonAsync<ReviewView>(Root+$"/{review.Id}"))!.Images);
+ }
+ [TestMethod]
+ public async Task Gallery_migration_preserves_legacy_image_identifiers_and_storage_references()
+ {
+  await using var f=await PostgresFixture.CreateAsync();using var admin=await AdminCatalogTests.StaffAsync(f);var review=await Create(admin);await using var db=f.OpenDb();
+  var migrator=Microsoft.EntityFrameworkCore.Infrastructure.AccessorExtensions.GetService<Microsoft.EntityFrameworkCore.Migrations.IMigrator>(db);
+  await migrator.MigrateAsync("20261121182630_CustomerReviews");var imageId=Guid.NewGuid();var key=$"private/catalog/{f.StorageNamespace}/{review.Id:N}/{imageId:N}/master.png";
+  await db.Database.ExecuteSqlInterpolatedAsync($"UPDATE ripplers.customer_reviews SET image_id={imageId},original_key={key},sources_json='[]'::jsonb WHERE id={review.Id}");
+  await migrator.MigrateAsync();var image=await db.CustomerReviewImages.SingleAsync(i=>i.ReviewId==review.Id);Assert.AreEqual(imageId,image.Id);Assert.AreEqual(key,image.OriginalKey);Assert.AreEqual(0,image.DisplayOrder);Assert.AreEqual("[]",image.SourcesJson);
+ }
+
 }

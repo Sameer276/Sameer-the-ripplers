@@ -3,10 +3,15 @@
  @if(loading()){<p role="status">Loading customer feedback...</p>}@else if(error()){<p role="alert">{{error()}}</p><button type="button" class="retry" (click)="load(1)">Try again</button>}@else if(reviews().length){
   <div #rail id="customer-reviews" class="reviews-rail" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Customer reviews" (scroll)="scrolled()" (keydown)="key($event)">
    @for(review of reviews();track review.id){<article class="review-card">
+    @if(images(review);as photos){@if(photos.length){<div class="review-photo" [class.multiple-photos]="photos.length>1" (keydown)="photoKey(review,$event)" (pointerdown)="photoStart($event)" (pointerup)="photoEnd(review,$event)" (pointercancel)="photoCancel()" (click)="photoClick($event)">
+     <a class="review-photo-link" [href]="photos[photoIndex(review)].imageUrl" target="_blank" rel="noopener noreferrer" [attr.aria-label]="'Open review photo '+(photoIndex(review)+1)+' shared by '+review.customerName"><img class="review-image" [src]="photos[photoIndex(review)].imageUrl" [alt]="'Review photo '+(photoIndex(review)+1)+' shared by '+review.customerName" width="600" height="450" loading="lazy" decoding="async"></a>
+     @if(photos.length>1){<div class="photo-controls" role="group" aria-label="Review photo navigation"><button type="button" aria-label="Previous review photo" (click)="movePhoto(review,-1)"><rip-icon class="previous" name="arrow"/></button><span role="status" aria-live="polite">{{photoIndex(review)+1}} / {{photos.length}}</span><button type="button" aria-label="Next review photo" (click)="movePhoto(review,1)"><rip-icon name="arrow"/></button></div>}
+    </div>}}
+
     <header class="customer"><p class="rating" role="img" [attr.aria-label]="review.rating+' out of 5 stars'"><span aria-hidden="true">{{stars(review.rating)}}</span></p><p class="name">{{review.customerName}}</p></header>
     <h3>{{review.title}}</h3><div class="review-copy"><p class="description" [class.expanded]="expanded().has(review.id)" [id]="'review-description-'+review.id">{{review.description}}</p><button class="read-review" type="button" [attr.aria-expanded]="expanded().has(review.id)" [attr.aria-controls]="'review-description-'+review.id" (click)="toggleReview(review.id)">{{expanded().has(review.id)?'Show less':'Read full review'}}<span class="sr-only"> from {{review.customerName}}</span></button></div>
-    @if(review.imageUrl||review.product){<footer class="review-reference">
-    @if(review.imageUrl){<a class="review-photo" [href]="review.imageUrl" target="_blank" rel="noopener noreferrer" [attr.aria-label]="'Open review photo shared by '+review.customerName"><img class="review-image" [src]="review.imageUrl" [alt]="'Review photo shared by '+review.customerName" width="60" height="60" loading="lazy" decoding="async"></a>}
+    @if(review.product){<footer class="review-reference">
+
     @if(review.product;as product){<a class="review-product" [routerLink]="['/products',product.slug]">@if(product.imageUrl){<img [src]="product.imageUrl" alt="" width="52" height="60" loading="lazy" decoding="async">}<span><span class="product-name">{{product.name}}</span><span class="view-product">View product</span></span></a>}
     </footer>}
    </article>}

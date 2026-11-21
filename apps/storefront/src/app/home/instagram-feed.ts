@@ -21,7 +21,7 @@ export class InstagramFeedSection {
   readonly selectedId=signal<string|null>(null);
   readonly selected=computed(()=>this.posts().find(post=>post.id===this.selectedId())??null);
   readonly viewerIndex=computed(()=>this.posts().findIndex(post=>post.id===this.selectedId()));
-  readonly viewerPlaying=signal(false);readonly viewerMuted=signal(true);readonly viewerError=signal(false);
+  readonly viewerPlaying=signal(false);readonly viewerMuted=signal(false);readonly viewerError=signal(false);
   private readonly viewerVideo=viewChild<ElementRef<HTMLVideoElement>>('viewerVideo');
   private trigger:HTMLElement|null=null;
   readonly atStart=signal(true);readonly atEnd=signal(false);
@@ -67,7 +67,7 @@ export class InstagramFeedSection {
   }
   toggle(post:InstagramPost,video:HTMLVideoElement){if(this.current===video&&!video.paused)this.pause();else void this.play(post,video);}
   openViewer(post:InstagramPost,event:Event){
-    this.trigger=event.currentTarget as HTMLElement;this.pause();this.viewerMuted.set(true);this.viewerError.set(false);this.selectedId.set(post.id);
+    this.trigger=event.currentTarget as HTMLElement;this.pause();this.viewerMuted.set(false);this.viewerError.set(false);this.selectedId.set(post.id);
   }
   closeViewer(){
     this.viewerVideo()?.nativeElement.pause();this.selectedId.set(null);this.viewerPlaying.set(false);

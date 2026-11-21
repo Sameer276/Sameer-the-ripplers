@@ -27,7 +27,11 @@ public static class ReviewEndpoints
         admin.MapPatch("/{id:guid}/publish", (Guid id, ReviewPublishInput input, HttpContext c, ReviewService service, CancellationToken ct) => service.PublishAsync(id, input.IsPublished, c, ct));
         admin.MapDelete("/{id:guid}", async (Guid id, HttpContext c, ReviewService service, CancellationToken ct) => { await service.DeleteAsync(id, c, ct);return Results.NoContent(); });
         admin.MapPost("/{id:guid}/image", (Guid id, HttpContext c, ReviewService service, CancellationToken ct) => service.UploadAsync(id, c, ct))
-            .WithMetadata(new Microsoft.AspNetCore.Http.Features.FormOptions { MultipartBodyLengthLimit = 8 * 1024 * 1024 + 65536 });
+            .WithMetadata(new Microsoft.AspNetCore.Http.Features.FormOptions { MultipartBodyLengthLimit = 15 * 1024 * 1024 + 65536 });
+        admin.MapPost("/{id:guid}/images", (Guid id, HttpContext c, ReviewService service, CancellationToken ct) => service.UploadAsync(id, c, ct, append: true));
+        admin.MapPut("/{id:guid}/images/order", (Guid id, ReviewImageOrder input, HttpContext c, ReviewService service, CancellationToken ct) => service.ReorderAsync(id, input, c, ct));
+        admin.MapPut("/{id:guid}/images/{imageId:guid}", (Guid id, Guid imageId, HttpContext c, ReviewService service, CancellationToken ct) => service.UploadAsync(id, c, ct, replaceId: imageId));
+        admin.MapDelete("/{id:guid}/images/{imageId:guid}", (Guid id, Guid imageId, HttpContext c, ReviewService service, CancellationToken ct) => service.RemoveImageAsync(id, c, ct, imageId));
         admin.MapDelete("/{id:guid}/image", (Guid id, HttpContext c, ReviewService service, CancellationToken ct) => service.RemoveImageAsync(id, c, ct));
         admin.MapGet("/{id:guid}/image", (Guid id, Guid imageId, ReviewService service, CancellationToken ct) => service.ImageAsync(id, imageId, true, ct));
     }

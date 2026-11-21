@@ -13,6 +13,7 @@ namespace TheRipplers.Api.Infrastructure;
 public sealed class RipplersDbContext(DbContextOptions<RipplersDbContext> options, TimeProvider? clock = null)
     : IdentityDbContext<ApplicationUser, IdentityRole<Guid>, Guid>(options)
 {
+    public DbSet<TheRipplers.Api.Modules.Reviews.CustomerReviewImage> CustomerReviewImages => Set<TheRipplers.Api.Modules.Reviews.CustomerReviewImage>();
     public DbSet<Customer> Customers => Set<Customer>();
     public DbSet<CustomerAddress> CustomerAddresses => Set<CustomerAddress>();
     public DbSet<Province> Provinces => Set<Province>();

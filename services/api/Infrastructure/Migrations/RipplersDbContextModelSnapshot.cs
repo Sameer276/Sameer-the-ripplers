@@ -2534,18 +2534,9 @@ namespace TheRipplers.Api.Infrastructure.Migrations
                         .HasColumnType("integer")
                         .HasColumnName("display_order");
 
-                    b.Property<Guid?>("ImageId")
-                        .HasColumnType("uuid")
-                        .HasColumnName("image_id");
-
                     b.Property<bool>("IsPublished")
                         .HasColumnType("boolean")
                         .HasColumnName("is_published");
-
-                    b.Property<string>("OriginalKey")
-                        .HasMaxLength(500)
-                        .HasColumnType("character varying(500)")
-                        .HasColumnName("original_key");
 
                     b.Property<Guid?>("ProductId")
                         .HasColumnType("uuid")
@@ -2558,11 +2549,6 @@ namespace TheRipplers.Api.Infrastructure.Migrations
                     b.Property<DateOnly?>("ReviewDate")
                         .HasColumnType("date")
                         .HasColumnName("review_date");
-
-                    b.Property<string>("SourcesJson")
-                        .IsRequired()
-                        .HasColumnType("jsonb")
-                        .HasColumnName("sources_json");
 
                     b.Property<string>("Title")
                         .IsRequired()
@@ -2596,6 +2582,42 @@ namespace TheRipplers.Api.Infrastructure.Migrations
                             t.HasCheckConstraint("ck_review_rating", "rating BETWEEN 1 AND 5");
 
                             t.HasCheckConstraint("ck_review_text", "length(btrim(customer_name)) > 0 AND length(btrim(title)) > 0 AND length(btrim(description)) > 0");
+                        });
+                });
+
+            modelBuilder.Entity("TheRipplers.Api.Modules.Reviews.CustomerReviewImage", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uuid")
+                        .HasColumnName("id");
+
+                    b.Property<int>("DisplayOrder")
+                        .HasColumnType("integer")
+                        .HasColumnName("display_order");
+
+                    b.Property<string>("OriginalKey")
+                        .IsRequired()
+                        .HasMaxLength(500)
+                        .HasColumnType("character varying(500)")
+                        .HasColumnName("original_key");
+
+                    b.Property<Guid>("ReviewId")
+                        .HasColumnType("uuid")
+                        .HasColumnName("review_id");
+
+                    b.Property<string>("SourcesJson")
+                        .IsRequired()
+                        .HasColumnType("jsonb")
+                        .HasColumnName("sources_json");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("ReviewId", "DisplayOrder");
+
+                    b.ToTable("customer_review_images", "ripplers", t =>
+                        {
+                            t.HasCheckConstraint("ck_review_image_order", "display_order BETWEEN 0 AND 2");
                         });
                 });
 
@@ -4304,6 +4326,17 @@ namespace TheRipplers.Api.Infrastructure.Migrations
                         .OnDelete(DeleteBehavior.SetNull);
 
                     b.Navigation("Product");
+                });
+
+            modelBuilder.Entity("TheRipplers.Api.Modules.Reviews.CustomerReviewImage", b =>
+                {
+                    b.HasOne("TheRipplers.Api.Modules.Reviews.CustomerReview", "Review")
+                        .WithMany()
+                        .HasForeignKey("ReviewId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.Navigation("Review");
                 });
 
             modelBuilder.Entity("TheRipplers.Api.Modules.Shopping.CartItem", b =>

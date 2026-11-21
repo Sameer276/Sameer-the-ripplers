@@ -16,7 +16,7 @@ async function axe(page:Page,selector:string){
 }
 
 test('Only playable videos appear with responsive scrolling and no play overlays or initial video downloads',async({page})=>{
- const errors:string[]=[];page.on('pageerror',e=>errors.push(e.message));const section=await open(page);await expect(section.locator('.post')).toHaveCount(8);
+ const errors:string[]=[];page.on('pageerror',e=>errors.push(e.message));const section=await open(page);await expect(section.locator('.post')).toHaveCount(8);await expect(section).not.toContainText('Hover to preview. Tap or click to open a video.');
  expect(await page.locator('rip-instagram-feed').evaluate(node=>node.previousElementSibling?.id)).toBe('more-to-explore');await expect(section.locator('.preview-label')).toHaveCount(0);
  for(const player of await section.locator('video').all()){await expect(player).not.toHaveAttribute('src');await expect(player).toHaveAttribute('preload','none');}
  const width=page.viewportSize()!.width,first=await section.locator('.post').first().boundingBox(),rail=await section.locator('.rail').boundingBox();const visible=rail!.width/first!.width;
@@ -28,8 +28,8 @@ test('Only playable videos appear with responsive scrolling and no play overlays
 
 test('Desktop hover previews remain inline and desktop click or mobile tap opens a portrait overlay',async({page},info)=>{
  const section=await open(page),button=section.locator('.media').first(),inline=section.locator('video').first();
- if(info.project.name==='desktop'){await button.hover();await expect(inline).toHaveJSProperty('paused',false);await page.mouse.move(0,0);await expect(inline).toHaveJSProperty('paused',true);await button.click();}else await button.tap();
- const dialog=viewer(page),player=dialog.locator('video');await expect(dialog).toBeVisible();await expect(player).toHaveJSProperty('paused',false);await expect(player).toHaveJSProperty('muted',true);await expect(inline).toHaveJSProperty('paused',true);
+ if(info.project.name==='desktop'){await button.hover();await expect(inline).toHaveJSProperty('paused',false);await expect(inline).toHaveJSProperty('muted',true);await page.mouse.move(0,0);await expect(inline).toHaveJSProperty('paused',true);await button.click();}else await button.tap();
+ const dialog=viewer(page),player=dialog.locator('video');await expect(dialog).toBeVisible();await expect(player).toHaveJSProperty('paused',false);await expect(player).toHaveJSProperty('muted',false);await expect(inline).toHaveJSProperty('paused',true);
  await expect(dialog).toHaveCSS('background-color','rgba(0, 0, 0, 0)');await expect(player).toHaveCSS('object-fit','contain');await expect(page.locator('body')).toHaveCSS('overflow','hidden');
  const box=await dialog.boundingBox();expect(box!.height).toBe(page.viewportSize()!.height);expect(box!.width).toBe(page.viewportSize()!.width);
  await page.keyboard.press('Escape');await expect(dialog).toHaveCount(0);await expect(button).toBeFocused();await expect(page.locator('body')).not.toHaveCSS('overflow','hidden');
@@ -62,7 +62,7 @@ test('Instagram cards have curved corners, taller desktop media and complete mob
 test('Video viewer playback, sound and previous/next controls work without background playback',async({page})=>{
  const section=await open(page);await section.locator('.media').first().click();const dialog=viewer(page),player=dialog.locator('video');await expect(player).toHaveJSProperty('paused',false);
  await dialog.getByRole('button',{name:'Pause video',exact:true}).click();await expect(player).toHaveJSProperty('paused',true);await dialog.getByRole('button',{name:'Play video',exact:true}).click();await expect(player).toHaveJSProperty('paused',false);
- await dialog.getByRole('button',{name:'Unmute video',exact:true}).click();await expect(player).toHaveJSProperty('muted',false);await dialog.getByRole('button',{name:'Mute video',exact:true}).click();await expect(player).toHaveJSProperty('muted',true);
+ await expect(player).toHaveJSProperty('muted',false);await dialog.getByRole('button',{name:'Mute video',exact:true}).click();await expect(player).toHaveJSProperty('muted',true);await dialog.getByRole('button',{name:'Unmute video',exact:true}).click();await expect(player).toHaveJSProperty('muted',false);
  await expect(dialog.getByRole('button',{name:'Previous video',exact:true})).toBeDisabled();await dialog.getByRole('button',{name:'Next video',exact:true}).click();await expect(dialog.locator('.viewer-count')).toHaveText('2 / 8');await expect(player).toHaveJSProperty('paused',false);
  await expect(dialog.getByRole('link')).toHaveAttribute('href',posts[1].permalink);await dialog.getByRole('button',{name:'Previous video',exact:true}).click();await expect(dialog.locator('.viewer-count')).toHaveText('1 / 8');
  expect(await section.locator('video').evaluateAll(clips=>clips.every(clip=>(clip as HTMLVideoElement).paused))).toBe(true);
