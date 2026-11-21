@@ -2,7 +2,7 @@
 
 Local preview: https://localhost:7080/
 
-The homepage header and its desktop menu now sit over the video rather than taking a separate white row above it. Logo, menu links and icons are white at the top of the homepage. A top-only dark gradient keeps them readable over light footage; it does not blur, duplicate or modify the video. The header becomes white with dark text after 24 pixels of scrolling, while hovering the desktop header, during keyboard focus within it, or while a search/cart/menu overlay is open. The existing sticky positioning is retained.
+The homepage header and its desktop menu now sit over the video rather than taking a separate white row above it. Logo, menu links and icons are white at the top of the homepage. A top-only dark gradient keeps them readable over light footage; it does not blur, duplicate or modify the video. The header becomes white with dark text after 24 pixels of scrolling or while a search/cart/menu overlay is open. Hover and keyboard focus now keep it transparent, following the latest request. The existing sticky positioning is retained. [Latest arrow cleanup and screenshots](../header-cleanup/README.md).
 
 Header overlap is applied only to the home route, including its query/fragment variations. Other routes retain the regular header and normal document flow. The homepage masthead spans the viewport with modest side padding. Existing menu contents, mega-menu interaction, search, shopping bag, account and mobile drawer are preserved.
 

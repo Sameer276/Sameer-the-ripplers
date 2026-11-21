@@ -1,7 +1,7 @@
 <section class="hero" [class.cms-hero]="!!hero()" aria-labelledby="hero-heading">
   @if(hero();as h){
     <rip-image-frame [src]="h.image!.url" [srcset]="content.sources(h)" sizes="100vw" [width]="h.image!.width" [height]="h.image!.height" [priority]="true" [alt]="h.content.imageAlt||h.content.title"/>
-    <div class="hero-copy"><h1 id="hero-heading">{{h.content.title}}</h1><p>{{h.content.body}}</p>@if(h.content.link){<a ripButton tone="light" [routerLink]="h.content.link">{{h.content.linkLabel||'Shop the collection'}} <rip-icon name="arrow"/></a>}</div>
+    <div class="hero-copy"><h1 id="hero-heading">{{h.content.title}}</h1><p>{{h.content.body}}</p>@if(h.content.link){<a ripButton tone="light" [routerLink]="h.content.link">{{h.content.linkLabel||'Shop the collection'}}</a>}</div>
   }@else{
     <rip-video-hero/>
   }
@@ -10,24 +10,24 @@
 <section class="sf-section sf-container home-merch arrivals" id="new-arrivals" aria-labelledby="arrivals-title">
   <div class="sf-heading section-center"><div><p class="sf-eyebrow">The latest from The Ripplers</p><h2 id="arrivals-title">New arrivals</h2></div></div>
   @if(catalog().loading){<div class="product-grid" aria-busy="true"><rip-skeleton/><rip-skeleton/><rip-skeleton/><rip-skeleton/></div>}@else if(catalog().data?.newArrivals?.length){<div class="product-grid">@for(product of catalog().data!.newArrivals;track product.id){<rip-product-card class="arrivals-card" [product]="product" [sizes]="merchandisingSizes"/>}</div>}@else{<rip-empty-state heading="New arrivals are on the way." [message]="catalog().error||'No published products are available yet. Approved pieces will appear here.'" [compact]="true"/>}
-  <div class="center"><a ripButton tone="outline" routerLink="/products" [queryParams]="{sort:'newest'}">View all arrivals <rip-icon name="arrow"/></a></div>
+  <div class="center"><a ripButton tone="outline" routerLink="/products" [queryParams]="{sort:'newest'}">View all arrivals</a></div>
 </section>
 
 <section class="category-section" id="categories" aria-labelledby="categories-title"><div class="sf-container sf-section home-merch">
-  <div class="sf-heading"><h2 id="categories-title">Shop by category</h2><a routerLink="/categories">Explore all <rip-icon name="arrow"/></a></div>
+  <div class="sf-heading"><h2 id="categories-title">Shop by category</h2><a routerLink="/categories">Explore all</a></div>
   @if(catalog().data?.categories?.length){@defer(hydrate on viewport){<div class="category-grid" [class.four-columns]="(catalog().data?.categories?.length||0)>=4">@for(category of catalog().data!.categories;track category.id){<rip-category-card [category]="category" [sizes]="categorySizes()"/>}</div>}@placeholder{<div class="category-grid" [class.four-columns]="(catalog().data?.categories?.length||0)>=4" aria-hidden="true">@for(category of catalog().data!.categories;track category.id){<div class="taxonomy-skeleton"><div></div><span></span></div>}</div>}}@else{<rip-empty-state heading="Categories are being prepared." [message]="catalog().error||'Browse the full catalog to find your next piece.'" [compact]="true"/>}
 </div></section>
 
 @if(catalog().data?.popularitySupported&&catalog().data?.bestSellers?.length){<section class="sf-section sf-container home-merch" id="best-sellers" aria-labelledby="bestsellers-title"><div class="sf-heading section-center"><h2 id="bestsellers-title">Best sellers</h2></div><div class="product-grid">@for(product of catalog().data!.bestSellers;track product.id){<rip-product-card class="home-product-card" [product]="product" [sizes]="merchandisingSizes"/>}</div></section>}
 
 <section class="sf-section sf-container home-merch collections-section" id="featured-collections" aria-labelledby="featured-title">
-  <div class="sf-heading"><h2 id="featured-title">Featured collections</h2><a routerLink="/collections">All collections <rip-icon name="arrow"/></a></div>
+  <div class="sf-heading"><h2 id="featured-title">Featured collections</h2><a routerLink="/collections">All collections</a></div>
   @if(catalog().data?.featuredCollections?.length){@defer(hydrate on viewport){<div class="collection-grid">@for(collection of catalog().data!.featuredCollections;track collection.id){<rip-collection-card [collection]="collection" [sizes]="merchandisingSizes"/>}</div>}@placeholder{<div class="collection-grid" aria-hidden="true">@for(collection of catalog().data!.featuredCollections;track collection.id){<div class="taxonomy-skeleton"><div></div><span></span></div>}</div>}}@else{<rip-empty-state heading="Collections are being prepared." [message]="catalog().error||'Approved collections will appear here.'" [compact]="true"/>}
 </section>
 
 @if(promotions().length){<section class="sf-section sf-container" aria-label="Published promotions">@for(b of promotions();track b.id){<article class="published-promotion">@if(b.image){<rip-image-frame [src]="b.image.url" [srcset]="content.sources(b)" sizes="100vw" [width]="b.image.width" [height]="b.image.height" [alt]="b.content.imageAlt||b.content.title"/>}<div><h2>{{b.content.title}}</h2><p>{{b.content.body}}</p>@if(b.content.link){<a ripButton [routerLink]="b.content.link">{{b.content.linkLabel||'Explore'}}</a>}</div></article>}</section>}
 
-@if(catalog().data?.featuredProducts?.length){<section class="sf-section sf-container home-merch" id="featured-products" aria-labelledby="featured-products-title"><div class="sf-heading"><h2 id="featured-products-title">IN THE SPOTLIGHT</h2><a routerLink="/products" [queryParams]="{featured:'true'}">View featured products <rip-icon name="arrow"/></a></div><div class="product-grid">@for(product of catalog().data!.featuredProducts;track product.id){<rip-product-card class="home-product-card" [product]="product" [sizes]="merchandisingSizes"/>}</div></section>}
-@if(more().length){<section class="sf-section sf-container home-merch" id="more-to-explore" aria-labelledby="more-title"><div class="sf-heading"><h2 id="more-title">MORE TO EXPLORE</h2><a routerLink="/products">Shop all products <rip-icon name="arrow"/></a></div><div class="product-grid">@for(product of more();track product.id){<rip-product-card class="home-product-card" [product]="product" [sizes]="merchandisingSizes"/>}</div></section>}
+@if(catalog().data?.featuredProducts?.length){<section class="sf-section sf-container home-merch" id="featured-products" aria-labelledby="featured-products-title"><div class="sf-heading"><h2 id="featured-products-title">IN THE SPOTLIGHT</h2><a routerLink="/products" [queryParams]="{featured:'true'}">View featured products</a></div><div class="product-grid">@for(product of catalog().data!.featuredProducts;track product.id){<rip-product-card class="home-product-card" [product]="product" [sizes]="merchandisingSizes"/>}</div></section>}
+@if(more().length){<section class="sf-section sf-container home-merch" id="more-to-explore" aria-labelledby="more-title"><div class="sf-heading"><h2 id="more-title">MORE TO EXPLORE</h2><a routerLink="/products">Shop all products</a></div><div class="product-grid">@for(product of more();track product.id){<rip-product-card class="home-product-card" [product]="product" [sizes]="merchandisingSizes"/>}</div></section>}
 
 <section class="newsletter" id="newsletter" aria-labelledby="newsletter-title"><div class="sf-container newsletter-inner"><div class="newsletter-copy"><p class="sf-eyebrow">THE RIPPLERS / KEEP IN TOUCH</p><h2 id="newsletter-title">Stay in the loop.</h2><p>Collection news, new arrivals and updates from The Ripplers.</p></div><rip-newsletter-signup/></div></section>

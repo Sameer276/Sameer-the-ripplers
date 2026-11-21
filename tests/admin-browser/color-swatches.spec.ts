@@ -1,0 +1,15 @@
+import {test,expect} from '@playwright/test';
+import {mkdirSync} from 'node:fs';
+
+test('admin swatch shades persist without regenerating variants or configuring stock',async({page,context},info)=>{
+ const errors:string[]=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.goto('login');await page.getByLabel('Email',{exact:true}).fill(process.env['RIPPLERS_TEST_EMAIL']!);await page.getByLabel('Password',{exact:true}).fill(process.env['RIPPLERS_TEST_PASSWORD']!);await page.getByRole('button',{name:'Sign in securely',exact:true}).click();await expect(page.getByRole('heading',{name:'Products',exact:true})).toBeVisible();
+ await page.goto('products/new');await page.getByLabel('Title',{exact:true}).fill('TEST ONLY swatch shades '+info.project.name);await page.getByLabel('Colors',{exact:true}).fill('White, Indigo Blue');await page.getByRole('button',{name:'Generate combinations',exact:true}).click();await expect(page.locator('.variant-card')).toHaveCount(2);
+ for(const card of await page.locator('.variant-card').all())await card.getByLabel('Selling price (PKR)',{exact:true}).fill('1500');
+ const white=page.getByLabel('Swatch hex for White',{exact:true}),indigo=page.getByLabel('Swatch hex for Indigo Blue',{exact:true});await white.fill('#fdfcf8');await indigo.fill('#1234ab');
+ const save=async(name:string)=>{const pending=page.waitForResponse(r=>/\/api\/v1\/admin\/catalog\/products(?:\/[a-f0-9-]+)?$/.test(r.url())&&['POST','PUT'].includes(r.request().method()));await page.getByRole('button',{name,exact:true}).click();expect((await pending).status()).toBe(200);await expect(page.getByText('Product saved.',{exact:true})).toBeVisible();};
+ await save('Save draft');const id=page.url().split('/').pop()!;const endpoint='https://localhost:7443/api/v1/admin/catalog/products/'+id;let product=await(await context.request.get(endpoint)).json();const ids=product.data.variants.map((v:{id:string})=>v.id);expect(product.data.options[0].colorValues).toEqual({'White':'#fdfcf8','Indigo Blue':'#1234ab'});expect(product.data.status).toBe(0);
+ await page.reload();await expect(white).toHaveValue('#fdfcf8');await expect(indigo).toHaveValue('#1234ab');await indigo.fill('#zzzzzz');await page.getByRole('button',{name:'Save changes',exact:true}).click();await expect(page.getByText(/six-digit swatch hex values/)).toBeVisible();
+ await indigo.fill('#7c3aed');await save('Save changes');product=await(await context.request.get(endpoint)).json();expect(product.data.options[0].colorValues['Indigo Blue']).toBe('#7c3aed');expect(product.data.variants.map((v:{id:string})=>v.id)).toEqual(ids);expect(product.data.variants.every((v:{stock:unknown[]})=>!v.stock.length)).toBe(true);
+ await page.reload();await expect(indigo).toHaveValue('#7c3aed');mkdirSync('docs/color-swatches',{recursive:true});await page.getByRole('heading',{name:'Color swatches',exact:true}).scrollIntoViewIfNeeded();await page.screenshot({path:`docs/color-swatches/admin-${info.project.name}.png`});expect(errors).toEqual([]);
+});

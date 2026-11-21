@@ -2,7 +2,6 @@ import { ChangeDetectionStrategy, Component, DestroyRef, inject, signal,computed
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { RouterLink } from '@angular/router';
 import { Button } from '../ui/button';
-import { Icon } from '../ui/icon';
 import { CategoryCard, CollectionCard, ProductCard } from '../ui/cards';
 import { ImageFrame } from '../ui/image-frame';
 import { EmptyState } from '../ui/empty-state';
@@ -18,7 +17,7 @@ import {CAMPAIGN_MEDIA} from './hero-media';
 import { Skeleton } from '../ui/skeleton';
 import { DOCUMENT } from '@angular/common';
 
-@Component({ selector: 'rip-home', imports: [RouterLink, Button, Icon, CategoryCard, CollectionCard, ProductCard, ImageFrame, EmptyState, Skeleton, NewsletterSignup, VideoHero], changeDetection: ChangeDetectionStrategy.OnPush, templateUrl: './home.html', styleUrl: './home.scss' })
+@Component({ selector: 'rip-home', imports: [RouterLink, Button, CategoryCard, CollectionCard, ProductCard, ImageFrame, EmptyState, Skeleton, NewsletterSignup, VideoHero], changeDetection: ChangeDetectionStrategy.OnPush, templateUrl: './home.html', styleUrl: './home.scss' })
 export class Home {
   readonly content=inject(ContentStore);readonly hero=computed(()=>this.content.data()?.banners.find(b=>b.content.placement==='Hero'));readonly promotions=computed(()=>this.content.data()?.banners.filter(b=>b.content.placement==='Promotion')||[]);
   readonly shell = inject(OverlayState); readonly catalog = signal<LoadState<CatalogHome>>(loading()); private readonly api = inject(CatalogApi); private readonly destroy = inject(DestroyRef);

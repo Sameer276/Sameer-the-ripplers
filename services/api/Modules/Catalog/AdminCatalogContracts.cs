@@ -8,7 +8,7 @@ public sealed record AdminProductInput(
     string? SeoTitle, string? SeoDescription, Guid[] CategoryIds, Guid[] CollectionIds, string[] Tags,
     AdminOptionInput[] Options, AdminVariantInput[] Variants, AdminMediaInput[]? Media = null, ProductAttributeInput[]? Attributes = null);
 public sealed record ProductAttributeInput(string Name,string Value);
-public sealed record AdminOptionInput(string Name, string[] Values);
+public sealed record AdminOptionInput(string Name, string[] Values, Dictionary<string, string?>? ColorValues = null);
 public sealed record AdminVariantInput(Guid? Id, Dictionary<string, string> Options, string? Sku, string? Barcode,
     decimal Price, decimal? CompareAtPrice, decimal? Cost, bool Taxable, bool TrackInventory, bool Physical,
     decimal? WeightKg, decimal LengthCm, decimal WidthCm, decimal HeightCm, string? CountryOfOrigin, string? HsCode,

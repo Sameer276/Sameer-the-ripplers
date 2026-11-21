@@ -2,7 +2,7 @@ import { inject, Injectable } from '@angular/core';
 import { HttpClient, HttpParams } from '@angular/common/http';
 import { firstValueFrom } from 'rxjs';
 
-export interface OptionInput {name:string;values:string[];}
+export interface OptionInput {name:string;values:string[];colorValues?:Record<string,string|null>|null;}
 export interface Stock {locationId:string;version:number;available:number;}
 export interface Variant {id:string|null;options:Record<string,string>;sku:string|null;barcode:string|null;price:number;compareAtPrice:number|null;cost:number|null;taxable:boolean;trackInventory:boolean;physical:boolean;weightKg:number|null;lengthCm:number;widthCm:number;heightCm:number;countryOfOrigin:string|null;hsCode:string|null;lowStockThreshold:number;continueSellingWhenOutOfStock:boolean;mediaId:string|null;stock:Stock[];}
 export interface ProductAttribute {name:string;value:string;}

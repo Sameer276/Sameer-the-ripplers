@@ -60,8 +60,11 @@ public sealed class AdminCatalogService(RipplersDbContext db, InventoryService i
     public async Task<AdminProductView> GetAsync(Guid id, CancellationToken ct)
     {
         var p = await db.Products.AsNoTracking().Include(p => p.Vendor).Include(p => p.ProductType).SingleOrDefaultAsync(p => p.Id == id, ct) ?? throw new DomainException(404, "Product not found.");
-        var options = await db.ProductOptions.AsNoTracking().Where(o => o.ProductId == id && o.IsActive).OrderBy(o => o.SortOrder)
-            .Select(o => new AdminOptionInput(o.Name, o.Values.Where(v => v.IsActive).OrderBy(v => v.SortOrder).Select(v => v.Label).ToArray())).ToArrayAsync(ct);
+        var optionRows = await db.ProductOptions.AsNoTracking().Where(o => o.ProductId == id && o.IsActive)
+            .Include(o => o.Values.Where(v => v.IsActive)).OrderBy(o => o.SortOrder).ToArrayAsync(ct);
+        var options = optionRows.Select(o => new AdminOptionInput(o.Name,
+            o.Values.OrderBy(v => v.SortOrder).Select(v => v.Label).ToArray(),
+            IsColor(o.Name) ? o.Values.ToDictionary(v => v.Label, v => v.ColorValue) : null)).ToArray();
         var variants = await db.ProductVariants.AsNoTracking().Where(v => v.ProductId == id && v.ArchivedAt == null).Include(v => v.OptionValues).ThenInclude(l => l.OptionValue).ThenInclude(v => v.Option).AsSplitQuery().ToArrayAsync(ct);
         // Keep the editor in configured option/value order after every save,
         // rather than shuffling newly generated combinations by their GUIDs.
@@ -129,6 +132,8 @@ public sealed class AdminCatalogService(RipplersDbContext db, InventoryService i
             {
                 var label = incoming.Values[vi]; var value = option.Values.SingleOrDefault(v => v.Label == label);
                 if (value is null) { value = new ProductOptionValue { ProductId = product.Id, OptionId = option.Id, Label = label }; option.Values.Add(value); }
+                // Omitted mappings preserve older clients; an explicit null clears a configured swatch.
+                if (incoming.ColorValues?.TryGetValue(label, out var color) == true) value.ColorValue = color?.ToLowerInvariant();
                 value.IsActive = true; value.SortOrder = vi; valueMap[incoming.Name + "\0" + label] = value;
             }
         }
@@ -221,6 +226,7 @@ public sealed class AdminCatalogService(RipplersDbContext db, InventoryService i
     public static string? Clean(string? value) => string.IsNullOrWhiteSpace(value) ? null : value.Trim();
     public static string Signature(Dictionary<string, string> options) => Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(System.Text.Json.JsonSerializer.Serialize(options.OrderBy(p => p.Key, StringComparer.Ordinal)))));
     public static void Page(int page, int size) { if (page is < 1 or > 10000 || size is < 1 or > 48) throw new DomainException(400, "Use page 1–10000 and pageSize 1–48."); }
+    private static bool IsColor(string name) => name.Equals("Color", StringComparison.OrdinalIgnoreCase) || name.Equals("Colour", StringComparison.OrdinalIgnoreCase);
     public static void Validate(AdminProductInput p)
     {
         if (p is null || string.IsNullOrWhiteSpace(p.Title) || p.Title.Length > 200 || p.Slug is null || !CatalogQuery.ValidSlug(p.Slug) || !Enum.IsDefined(p.Status) || p.Options is null || p.Variants is null || p.CategoryIds is null || p.CollectionIds is null || p.Tags is null) throw new DomainException(400, "Provide a title, valid slug, status, options, variants and organization lists.");
@@ -228,6 +234,13 @@ public sealed class AdminCatalogService(RipplersDbContext db, InventoryService i
         if (p.Media is { Length: > 20 } || p.Media?.Any(m => m is null) == true) throw new DomainException(400, "Use up to 20 valid product images.");
         if(p.Attributes is {Length:>30}||p.Attributes?.Any(a=>a is null||string.IsNullOrWhiteSpace(a.Name)||a.Name.Length>100||a.Name.Any(char.IsControl)||string.IsNullOrWhiteSpace(a.Value)||a.Value.Length>2000||a.Value.Any(c=>char.IsControl(c)&&c is not ('\n' or '\r' or '\t')))==true||p.Attributes?.Select(a=>a.Name.Trim()).Distinct(StringComparer.OrdinalIgnoreCase).Count()!=p.Attributes?.Length)throw new DomainException(400,"Use up to 30 unique named clothing attributes, names up to 100 characters and plain text values up to 2000 characters.");
         if (p.Options.Any(o => o is null || string.IsNullOrWhiteSpace(o.Name) || o.Name != o.Name.Trim() || o.Name.Length > 80 || o.Values is null || o.Values.Length is < 1 or > 30 || o.Values.Any(v => string.IsNullOrWhiteSpace(v) || v != v.Trim() || v.Length > 100) || o.Values.Distinct(StringComparer.OrdinalIgnoreCase).Count() != o.Values.Length) || p.Options.Select(o => o.Name).Distinct(StringComparer.OrdinalIgnoreCase).Count() != p.Options.Length) throw new DomainException(400, "Option names and values must be nonempty and unique.");
+        foreach (var option in p.Options)
+        {
+            if (option.ColorValues is not null && ((!IsColor(option.Name) && option.ColorValues.Count > 0) ||
+                option.ColorValues.Count > option.Values.Length || option.ColorValues.Any(pair => !option.Values.Contains(pair.Key) ||
+                (pair.Value is not null && !System.Text.RegularExpressions.Regex.IsMatch(pair.Value, "^#[0-9a-fA-F]{6}$")))))
+                throw new DomainException(400, "Swatches must belong to existing Color or Colour values and use six-digit hex colors such as #2457ab, or null to clear.");
+        }
         var combinations = p.Options.Aggregate(1, (n, o) => checked(n * o.Values.Length));
         if (p.Variants.Length != combinations || p.Variants.Any(v => v is null || v.Options is null || v.Options.Count != p.Options.Length || p.Options.Any(o => !v.Options.TryGetValue(o.Name, out var value) || !o.Values.Contains(value))) || p.Variants.Select(v => Signature(v.Options)).Distinct().Count() != combinations) throw new DomainException(400, "Supply every option combination exactly once.");
         var skus = p.Variants.Select(v => Clean(v.Sku)?.ToUpperInvariant()).Where(v => v is not null).ToArray();

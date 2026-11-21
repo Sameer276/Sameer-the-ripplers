@@ -15,3 +15,5 @@ export class PanelComponent { readonly heading = input.required<string>(); }
   styles: `span { display: inline-block; padding: 0.2rem 0.65rem; border-radius: 2rem; background: var(--color-warning-bg); color: var(--color-warning-ink); font-size: 0.75rem; font-weight: 600; }`
 })
 export class BadgeComponent {}
+
+export {swatchColor} from './color';

@@ -5,3 +5,5 @@
 @media(max-width:1000px){.product-editor-grid>.organization>section:first-child{grid-row:2}}
 
 @media(max-width:1000px){.product-editor-grid>.organization>section:nth-child(2){grid-row:3}}
+
+.swatch-editor-grid{display:grid;gap:16px}.swatch-editor-row{display:flex;align-items:end;flex-wrap:wrap;gap:12px;padding-block:8px;border-bottom:1px solid #e6e8e1}.swatch-editor-row>strong{min-width:90px;align-self:center;font-size:13px}.swatch-editor-row input[type=color]{width:54px;height:40px;padding:3px}.swatch-editor-row input[type=text],.swatch-editor-row input:not([type]){max-width:150px}

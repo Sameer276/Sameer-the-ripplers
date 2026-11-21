@@ -1,4 +1,4 @@
-﻿<section class="listing-heading">
+<section class="listing-heading">
 <div class="heading-row"><nav class="breadcrumb" aria-label="Breadcrumb"><a routerLink="/">Home</a><span aria-hidden="true">/</span><a routerLink="/products">Shop</a><span aria-hidden="true">/</span><h1>{{heading()}}</h1></nav><div class="mobile-catalog-title" aria-hidden="true">{{heading()}} @if(state().data;as data){<span>({{data.page.totalItems}})</span>}</div><div class="listing-controls"><rip-grid-density/><rip-filter-drawer [count]="activeCount()">
 @for(key of [filterKey()];track key){<form id="catalog-filters" method="get" (submit)="apply($event)"><div class="filter-fields">
 <rip-filter-accordion label="Search"><label class="field">Search<input type="search" name="q" maxlength="100" [attr.value]="value('q')" placeholder="Search the catalog"></label></rip-filter-accordion>
@@ -12,7 +12,7 @@
 <rip-filter-accordion label="Availability"><label class="field">Availability<select name="availability"><option value="" [attr.selected]="!value('availability')?'':null">All products</option><option value="in-stock" [attr.selected]="value('availability')==='in-stock'?'':null">In stock</option><option value="out-of-stock" [attr.selected]="value('availability')==='out-of-stock'?'':null">Out of stock</option></select></label></rip-filter-accordion>
 <rip-filter-accordion label="Sort"><label class="field">Sort by<select name="sort">@if(value('collection')){<option value="manual" [attr.selected]="value('sort')==='manual'?'':null">Collection order</option>}<option value="newest" [attr.selected]="!value('sort')||value('sort')==='newest'?'':null">Newest first</option><option value="price-asc" [attr.selected]="value('sort')==='price-asc'?'':null">Price: low to high</option><option value="price-desc" [attr.selected]="value('sort')==='price-desc'?'':null">Price: high to low</option><option value="best-selling" [attr.selected]="value('sort')==='best-selling'?'':null">Best sellers: completed COD orders</option></select></label><p class="filter-note">Best sellers use verified delivered COD orders, excluding returns and refunds.</p></rip-filter-accordion>
 @if(value('featured')==='true'){<input type="hidden" name="featured" value="true">}
-</div><div class="filter-actions"><a [routerLink]="[]" aria-label="Clear filters" (click)="drawer()?.close()">Clear all</a><button ripButton type="submit">Apply filters <rip-icon name="arrow"/></button></div>
+</div><div class="filter-actions"><a [routerLink]="[]" aria-label="Clear filters" (click)="drawer()?.close()">Clear all</a><button ripButton type="submit">Apply filters</button></div>
 </form>}
 </rip-filter-drawer></div></div>
 @if(kind==='collection'&&state().data?.description){<details class="collection-description"><summary>About this collection <rip-icon name="chevron"/></summary><p>{{state().data?.description}}</p></details>}

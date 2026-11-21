@@ -1,0 +1,17 @@
+[
+  {
+    "state": "desktop header hover",
+    "background": "rgba(0, 0, 0, 0)",
+    "shopText": "SHOP NOW"
+  },
+  {
+    "state": "Bottoms hover and focus",
+    "background": "rgba(0, 0, 0, 0)",
+    "submenu": "THE RIPPLERS\n\nBottoms\n\nExplore our published categories and collections.\n\nShop all products\nView all collections\n\nPUBLISHED CATALOG\n\nCategories\nPants\nAll categories\nCollections\nWinter Trouser\nKnitted Trousers\nBAGGY TROUSERS\nAll collections",
+    "errors": []
+  },
+  {
+    "state": "mobile menu",
+    "text": "Home\nShop all products\nNew arrivals\nBest sellers\nCollections\nTops\nBottoms\nExplore the catalog\nSale\nYour account\nPrivate order tracking\nContact and support\nFrequently asked questions\nKeep in touch"
+  }
+]
