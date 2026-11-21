@@ -45,6 +45,10 @@ Backend tests cover Unified Login mapping, post/album sanitization, cache expiry
 
 Verified locally on 21 November 2026:
 
+Latest card-layout revision: desktop cards now use 9:16 media (approximately 304 × 540px at 1440px viewport, up from 304 × 405px). Media corners have a 10px radius on desktop and mobile. Mobile fits exactly two complete cards with a 6px gap and retains the previous media height (184 × 329px at 390px viewport). Only alternate mobile cards are snap points; arrow/keyboard navigation advances pairs, and native swipe snaps to the next pair. All **12 targeted desktop/mobile Instagram browser tests passed**, including geometry at 320, 360, 375, 390, 430 and 440px, real touch-swipe snapping, unchanged mobile height and existing viewer/accessibility behavior. Storefront production build passed; the existing 345.93 kB initial-bundle warning remains. Real-account screenshots and measurements: [desktop](instagram/rounded-pairs-desktop.png), [mobile](instagram/rounded-pairs-mobile.png), [mobile next pair](instagram/rounded-pairs-mobile-page-2.png), [measurements](instagram/rounded-pairs-verification.json). No API, product, inventory, token or checkout changes.
+
+Previous overlay verification:
+
 Latest video-overlay revision: storefront production build passed (345.93 kB initial bundle; existing warning). Complete desktop/mobile catalog browser regression: **132 passed, 4 intentionally skipped large-catalog-only cases**. This includes 10 updated Instagram checks for viewer playback/audio/navigation, background pause, close/focus restoration, full-viewport geometry, reduced motion and WCAG accessibility. Existing quick view, gallery, product, footer and hero checks also passed. Actual desktop/mobile Instagram playback was checked through ngrok. [Desktop overlay](instagram/overlay-desktop.png), [mobile overlay](instagram/overlay-mobile.png), [live checks](instagram/overlay-verification.json). Backend APIs, token configuration, 15-minute caching and business records are unchanged.
 
 Previous inline-only verification:

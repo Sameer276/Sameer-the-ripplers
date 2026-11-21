@@ -1,0 +1,20 @@
+[
+  {
+    "device": "desktop",
+    "width": 303.546875,
+    "height": 539.625,
+    "radius": "10px",
+    "pairsVerified": false,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "device": "mobile",
+    "width": 184,
+    "height": 329.109375,
+    "radius": "10px",
+    "pairsVerified": true,
+    "overflow": false,
+    "errors": []
+  }
+]

@@ -94,7 +94,14 @@ export class InstagramFeedSection {
   pause(){this.current?.pause();this.current=null;this.playing.set(null);}
   started(id:string,video:HTMLVideoElement){if(this.current!==video){video.pause();return;}this.playing.set(id);}
   stopped(id:string){if(this.playing()===id)this.playing.set(null);}
-  scroll(direction:number){const rail=this.rail()?.nativeElement;if(!rail)return;rail.scrollBy({left:direction*rail.clientWidth*.8,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});}
+  scroll(direction:number){
+    const rail=this.rail()?.nativeElement;if(!rail)return;
+    const cards=rail.querySelectorAll<HTMLElement>('.post');
+    const pairs=matchMedia('(max-width:767px)').matches&&cards.length>2;
+    const step=pairs?cards[2].offsetLeft-cards[0].offsetLeft:rail.clientWidth*.8;
+    const left=pairs?(Math.round(rail.scrollLeft/step)+direction)*step:rail.scrollLeft+direction*step;
+    rail.scrollTo({left,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
+  }
   position(){const rail=this.rail()?.nativeElement;if(!rail)return;this.atStart.set(rail.scrollLeft<=2);this.atEnd.set(rail.scrollLeft+rail.clientWidth>=rail.scrollWidth-2);}
   keyboard(event:KeyboardEvent){if(event.target!==event.currentTarget)return;if(event.key==='ArrowRight'||event.key==='ArrowLeft'){event.preventDefault();this.scroll(event.key==='ArrowRight'?1:-1);}}
 }
