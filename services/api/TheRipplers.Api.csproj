@@ -1,5 +1,5 @@
 <Project Sdk="Microsoft.NET.Sdk.Web">
-  <PropertyGroup><RootNamespace>TheRipplers.Api</RootNamespace><RuntimeIdentifiers>linux-x64</RuntimeIdentifiers></PropertyGroup>
+  <PropertyGroup><RootNamespace>TheRipplers.Api</RootNamespace><RuntimeIdentifiers>linux-x64</RuntimeIdentifiers><UserSecretsId>the-ripplers-api-development</UserSecretsId></PropertyGroup>
   <ItemGroup><EmbeddedResource Include="Data/pakistan-shipping.json" LogicalName="TheRipplers.PakistanShipping.json" /></ItemGroup>
   <ItemGroup>
     <PackageReference Include="AWSSDK.S3" Version="4.0.104.11" />

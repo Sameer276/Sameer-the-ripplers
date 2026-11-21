@@ -47,11 +47,11 @@ app.all('/api/v1/shopping/{*path}',async(req,res)=>{
 app.use('/api/v1/shopping',((_error:unknown,_req:express.Request,res:express.Response,_next:express.NextFunction)=>{res.status(400).setHeader('Cache-Control','no-store');res.json({status:400,title:'The shopping request is invalid or too large.'});}) as express.ErrorRequestHandler);
 
 // Same-origin public API forwarding for SSR deployment. Never forwards arbitrary hosts.
-app.get(['/api/v1/store', '/api/v1/catalog/{*path}','/api/v1/content/{*path}'], async (req, res) => {
+app.get(['/api/v1/store', '/api/v1/catalog/{*path}','/api/v1/content/{*path}','/api/v1/instagram/feed'], async (req, res) => {
   try {
     const apiOrigin = process.env['API_ORIGIN'] ?? 'http://127.0.0.1:5080';
     const target = new URL(req.originalUrl, apiOrigin);
-    if (target.origin !== new URL(apiOrigin).origin || !/^\/api\/v1\/(content\/(site|pages\/[a-z0-9-]+|assets\/[a-fA-F0-9-]{36}\/[0-9]+)|store|catalog\/(home|products(?:\/[^/]+(?:\/(variants|media|availability))?)?|categories(?:\/[^/]+)?|collections(?:\/[^/]+)?))$/.test(target.pathname)) { res.sendStatus(404); return; }
+    if (target.origin !== new URL(apiOrigin).origin || !/^\/api\/v1\/(instagram\/feed|content\/(site|pages\/[a-z0-9-]+|assets\/[a-fA-F0-9-]{36}\/[0-9]+)|store|catalog\/(home|products(?:\/[^/]+(?:\/(variants|media|availability))?)?|categories(?:\/[^/]+)?|collections(?:\/[^/]+)?))$/.test(target.pathname)) { res.sendStatus(404); return; }
     const upstream = await fetch(target, { signal: AbortSignal.timeout(8000), redirect:'error', headers: { Accept: 'application/json' } });
     res.status(upstream.status).type(upstream.headers.get('content-type') ?? 'application/json');
     res.setHeader('Cache-Control', upstream.headers.get('cache-control') ?? 'no-store');
@@ -78,7 +78,7 @@ app.use((req, res, next) => {
     const html=(await response.text()).replaceAll('__RIPPLERS_CSP_NONCE__',nonce)
       .replace(/<(script|style)\b(?![^>]*\bnonce=)/gi,`<$1 nonce="${nonce}"`);
     const headers=new Headers(response.headers);headers.delete('content-length');headers.set('Cache-Control','no-store');
-    headers.set('Content-Security-Policy',`default-src 'self'; script-src 'self' 'nonce-${nonce}'; style-src 'self' 'nonce-${nonce}'; style-src-attr 'unsafe-inline'; img-src 'self' data: blob: ${imageOrigins.join(' ')}; connect-src 'self'; font-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'`);
+    headers.set('Content-Security-Policy',`default-src 'self'; script-src 'self' 'nonce-${nonce}'; style-src 'self' 'nonce-${nonce}'; style-src-attr 'unsafe-inline'; img-src 'self' data: blob: ${imageOrigins.join(' ')} https://*.cdninstagram.com https://*.fbcdn.net; media-src 'self' https://*.cdninstagram.com https://*.fbcdn.net; connect-src 'self'; font-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'`);
     await writeResponseToNodeResponse(new Response(html,{status:response.status,statusText:response.statusText,headers}),res);
   }).catch(next);
 });

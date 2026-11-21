@@ -11,6 +11,7 @@ using TheRipplers.Api.Modules.Inventory;
 using TheRipplers.Api.Modules.Catalog;
 using TheRipplers.Api.Modules.Shopping;
 using TheRipplers.Api.Modules.Engagement;
+using TheRipplers.Api.Modules.Instagram;
 
 if (args.Contains("--health-probe"))
 {
@@ -71,6 +72,10 @@ builder.Services.AddOptions<StoreOptions>().BindConfiguration("Store");
 builder.Services.AddDbContext<RipplersDbContext>(options =>
     options.UseNpgsql(builder.Configuration.GetConnectionString("Postgres") ?? "", postgres => postgres.MigrationsHistoryTable("__EFMigrationsHistory", "ripplers")));
 builder.Services.AddHttpClient();
+builder.Services.AddHttpClient("instagram", client => client.Timeout = TimeSpan.FromSeconds(12))
+    .ConfigurePrimaryHttpMessageHandler(() => new HttpClientHandler { AllowAutoRedirect = false, UseCookies = false })
+    .RemoveAllLoggers();
+builder.Services.AddSingleton<InstagramFeedService>();
 builder.Services.AddSingleton<RedisHealthConnection>();
 builder.Services.AddHttpClient("storefront-ssr",client=>client.Timeout=TimeSpan.FromSeconds(20)).ConfigurePrimaryHttpMessageHandler(()=>new HttpClientHandler{AllowAutoRedirect=false,UseCookies=false});
 builder.Services.AddHealthChecks()
@@ -194,6 +199,12 @@ app.MapAdminCheckoutEndpoints();
 app.MapNationalShippingEndpoints();
 app.MapIdentityEndpoints();
 app.MapEngagementEndpoints();
+app.MapGet("/api/v1/instagram/feed", async (HttpContext context, InstagramFeedService feed, CancellationToken ct) =>
+{
+    // Cache lives on the server; browsers must revalidate expiring Meta CDN URLs.
+    context.Response.Headers.CacheControl = "no-store";
+    return await feed.GetAsync(ct);
+}).AllowAnonymous().WithTags("Instagram");
 app.MapOperations();
 app.MapSecureStorefront();
 app.MapGroup("/api/v1/admin").RequireAuthorization(Access.Admin).AddEndpointFilter<HttpsFilter>().AddEndpointFilter<UnsafeCsrfFilter>()

@@ -1,0 +1,22 @@
+[
+  {
+    "device": "desktop",
+    "overlayPlayed": true,
+    "backgroundPaused": true,
+    "playPauseWorks": true,
+    "muteWorks": true,
+    "nextVideoPlayed": true,
+    "closed": true,
+    "errors": []
+  },
+  {
+    "device": "mobile",
+    "overlayPlayed": true,
+    "backgroundPaused": true,
+    "playPauseWorks": true,
+    "muteWorks": true,
+    "nextVideoPlayed": true,
+    "closed": true,
+    "errors": []
+  }
+]

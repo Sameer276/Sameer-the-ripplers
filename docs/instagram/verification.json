@@ -1,0 +1,15 @@
+{
+  "publicOrigin": "https://ringlike-nonblamably-lorna.ngrok-free.dev",
+  "status": 200,
+  "feedStatus": "available",
+  "posts": 12,
+  "reels": 9,
+  "images": 2,
+  "albums": 1,
+  "thumbnailOnlyVideos": 1,
+  "cacheControl": "no-store",
+  "secretInPublicResponse": false,
+  "secretInClientBundles": false,
+  "checkoutEnabled": false,
+  "anonymousAdminApi": 401
+}

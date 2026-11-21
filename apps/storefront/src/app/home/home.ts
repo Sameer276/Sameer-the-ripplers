@@ -16,8 +16,9 @@ import {VideoHero} from './video-hero';
 import {CAMPAIGN_MEDIA} from './hero-media';
 import { Skeleton } from '../ui/skeleton';
 import { DOCUMENT } from '@angular/common';
+import {InstagramFeedSection} from './instagram-feed';
 
-@Component({ selector: 'rip-home', imports: [RouterLink, Button, CategoryCard, CollectionCard, ProductCard, ImageFrame, EmptyState, Skeleton, NewsletterSignup, VideoHero], changeDetection: ChangeDetectionStrategy.OnPush, templateUrl: './home.html', styleUrl: './home.scss' })
+@Component({ selector: 'rip-home', imports: [RouterLink, Button, CategoryCard, CollectionCard, ProductCard, ImageFrame, EmptyState, Skeleton, NewsletterSignup, VideoHero, InstagramFeedSection], changeDetection: ChangeDetectionStrategy.OnPush, templateUrl: './home.html', styleUrl: './home.scss' })
 export class Home {
   readonly content=inject(ContentStore);readonly hero=computed(()=>this.content.data()?.banners.find(b=>b.content.placement==='Hero'));readonly promotions=computed(()=>this.content.data()?.banners.filter(b=>b.content.placement==='Promotion')||[]);
   readonly shell = inject(OverlayState); readonly catalog = signal<LoadState<CatalogHome>>(loading()); private readonly api = inject(CatalogApi); private readonly destroy = inject(DestroyRef);

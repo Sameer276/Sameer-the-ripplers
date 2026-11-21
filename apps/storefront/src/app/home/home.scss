@@ -6,6 +6,7 @@
 @media(max-width:760px){.campaign-mobile-cta{display:flex;align-items:center;justify-content:center;gap:1rem;min-height:48px;padding:.75rem 1rem;background:#111;color:#fff;font-size:.8rem}.campaign-mobile-cta rip-icon{width:1rem;height:1rem}.published-promotion{grid-template-columns:1fr}.cms-hero .hero-copy{position:static;background:#111;max-width:none;padding:1.5rem}.taxonomy-placeholder{height:560px}.collections-placeholder{height:650px}}
 .taxonomy-skeleton>div{aspect-ratio:3/4;background:#eee}.taxonomy-skeleton>span{display:block;height:64px}.category-grid>.taxonomy-skeleton:last-child:nth-child(odd){grid-column:auto}
 .sf-heading h2{text-transform:uppercase}
+.instagram-placeholder{min-height:460px;padding:48px 16px}.instagram-placeholder h2{font-weight:400;font-size:clamp(19px,2vw,28px);margin:0 0 10px}.instagram-placeholder a{color:inherit;font-size:12px}@media(max-width:767px){.instagram-placeholder{min-height:410px;padding:32px 8px}.instagram-placeholder h2{font-size:18px}}
 /* Shared homepage merchandising geometry; New Arrivals keeps its existing dimensions. */
 .home-merch.sf-container{width:calc(100% - 32px);max-width:none}
 .home-merch:not(.arrivals){padding-block:48px}

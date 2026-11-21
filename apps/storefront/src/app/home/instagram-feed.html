@@ -1,0 +1,49 @@
+<section id="instagram" class="instagram" aria-labelledby="instagram-title">
+  <div class="heading"><div><h2 id="instagram-title">FOLLOW US ON INSTAGRAM</h2><a [href]="feed().profileUrl" target="_blank" rel="noopener noreferrer">@{{feed().username}}</a></div>
+    @if(posts().length>1){<div class="navigation" aria-label="Instagram carousel controls"><button type="button" aria-label="Previous Instagram posts" aria-controls="instagram-posts" [disabled]="atStart()" (click)="scroll(-1)"><rip-icon class="previous" name="arrow"/></button><button type="button" aria-label="Next Instagram posts" aria-controls="instagram-posts" [disabled]="atEnd()" (click)="scroll(1)"><rip-icon name="arrow"/></button></div>}
+  </div>
+  @if(loading()){
+    <div class="skeletons" role="status" aria-label="Loading Instagram videos"><span></span><span></span><span></span><span></span></div>
+  }@else if(posts().length){
+    <p class="playback-hint">Hover to preview. Tap or click to open a video.</p>
+    <div #rail id="instagram-posts" class="rail" role="region" aria-roledescription="carousel" aria-label="Latest Instagram videos. Swipe or use the arrow buttons to browse." tabindex="0" (scroll)="position()" (keydown)="keyboard($event)">
+      @for(post of posts();track post.id;let index=$index){
+        <article class="post" [attr.aria-label]="(index+1)+' of '+posts().length">
+          <button class="media" type="button" [attr.aria-label]="'Open Instagram '+label(post)+': '+alt(post)" aria-haspopup="dialog" (pointerenter)="hover(post,clip)" (pointerleave)="leave(clip)" (click)="openViewer(post,$event)">
+            @if(!failed().has(post.id)&&post.assets[0].thumbnailUrl){
+              <img [src]="post.assets[0].thumbnailUrl" [alt]="alt(post)" width="600" height="800" loading="lazy" decoding="async" referrerpolicy="no-referrer" (error)="imageFailed(post.id)"/>
+            }@else{<span class="media-fallback">{{label(post)}}</span>}
+            <video #clip [class.is-playing]="playing()===post.id" [muted]="true" loop playsinline preload="none" aria-hidden="true" (playing)="started(post.id,clip)" (pause)="stopped(post.id)" (error)="stopped(post.id)"></video>
+            <span class="badge">{{label(post)}}</span>
+          </button>
+          <a class="original" [href]="post.permalink" target="_blank" rel="noopener noreferrer" [attr.aria-label]="'View Instagram '+label(post)+' '+(index+1)+' (opens in a new tab)'">View on Instagram</a>
+        </article>
+      }
+    </div>
+  }@else{
+    <p class="empty" role="status">{{feed().status==='empty'||feed().status==='available'?'Our latest videos will appear here.':'Our Instagram feed is temporarily unavailable.'}} <a [href]="feed().profileUrl" target="_blank" rel="noopener noreferrer">Visit @{{feed().username}} on Instagram</a></p>
+  }
+</section>
+
+@if(selected();as post){
+  <rip-modal label="Instagram video viewer" variant="video-viewer" (closed)="closeViewer()">
+    <div class="viewer" (keydown)="viewerKey($event)">
+      <div class="viewer-stage">
+        <video #viewerVideo [src]="post.assets[0].url" [poster]="post.assets[0].thumbnailUrl||''" [muted]="viewerMuted()" loop playsinline preload="metadata" aria-label="The Ripplers Instagram video" (playing)="viewerPlaying.set(true)" (pause)="viewerPlaying.set(false)" (error)="viewerError.set(true)" (click)="toggleViewer()"></video>
+        <div class="viewer-controls">
+          <button type="button" [attr.aria-label]="viewerPlaying()?'Pause video':'Play video'" (click)="toggleViewer()"><rip-icon [name]="viewerPlaying()?'pause':'play'"/></button>
+          <button type="button" [attr.aria-label]="viewerMuted()?'Unmute video':'Mute video'" (click)="toggleSound()"><rip-icon [name]="viewerMuted()?'volumeOff':'volume'"/></button>
+        </div>
+        <div class="viewer-navigation" aria-label="Video navigation">
+          <button type="button" aria-label="Previous video" [disabled]="viewerIndex()===0" (click)="moveViewer(-1)"><rip-icon class="up" name="chevron"/></button>
+          <button type="button" aria-label="Next video" [disabled]="viewerIndex()===posts().length-1" (click)="moveViewer(1)"><rip-icon name="chevron"/></button>
+        </div>
+        <div class="viewer-caption">
+          <span class="viewer-count" aria-live="polite">{{viewerIndex()+1}} / {{posts().length}}</span>
+          @if(viewerError()){<p role="status">This video could not load. You can watch it on Instagram.</p>}
+          <a [href]="post.permalink" target="_blank" rel="noopener noreferrer">View @{{feed().username}} on Instagram</a>
+        </div>
+      </div>
+    </div>
+  </rip-modal>
+}

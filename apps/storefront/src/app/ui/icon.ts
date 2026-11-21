@@ -1,5 +1,8 @@
 import { ChangeDetectionStrategy, Component, computed, input } from '@angular/core';
 const paths: Record<string, string> = {
+  play: 'm9 5 11 7-11 7Z', pause: 'M8 5v14M16 5v14',
+  volume: 'M11 5 6 9H3v6h3l5 4Zm4 3a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14',
+  volumeOff: 'M11 5 6 9H3v6h3l5 4Zm5 4 6 6m0-6-6 6',
   search: 'm21 21-4.8-4.8M19 10.5a8.5 8.5 0 1 1-17 0 8.5 8.5 0 0 1 17 0Z',
   heart: 'M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z',
   user: 'M20 21v-2a7 7 0 0 0-14 0v2ZM17 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z',

@@ -1,0 +1,20 @@
+[
+  {
+    "device": "desktop hover",
+    "visibleVideoPosts": 8,
+    "playing": true,
+    "pausedAfterInteraction": true,
+    "noPlayOverlay": true,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "device": "mobile touch",
+    "visibleVideoPosts": 8,
+    "playing": true,
+    "pausedAfterInteraction": true,
+    "noPlayOverlay": true,
+    "overflow": false,
+    "errors": []
+  }
+]
