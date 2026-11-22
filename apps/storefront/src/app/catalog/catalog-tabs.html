@@ -1,0 +1,9 @@
+<div class="department-strip" [class.scrollable]="overflow()">
+  @if(overflow()){<button class="rail-arrow previous" type="button" aria-label="Previous categories and collections" [disabled]="!previous()" (click)="scroll(-1)"><rip-icon name="chevron"/></button>}
+  <nav #rail aria-label="Catalog departments" (scroll)="measure()">
+    <a routerLink="/products" [attr.aria-current]="!category()&&!collection()?'page':null">All</a>
+    @for(item of categories();track item.id){<a [routerLink]="['/categories',item.slug]" [attr.aria-current]="category()===item.slug?'page':null">{{item.name}}</a>}
+    @for(item of collections();track item.id){<a [routerLink]="['/collections',item.slug]" [attr.aria-current]="collection()===item.slug?'page':null">{{item.name}}</a>}
+  </nav>
+  @if(overflow()){<button class="rail-arrow next" type="button" aria-label="Next categories and collections" [disabled]="!next()" (click)="scroll(1)"><rip-icon name="chevron"/></button>}
+</div>

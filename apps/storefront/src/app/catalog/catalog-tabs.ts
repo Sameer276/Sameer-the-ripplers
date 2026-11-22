@@ -1,5 +1,22 @@
-import {ChangeDetectionStrategy,Component,input} from '@angular/core';
+﻿import {afterEveryRender,afterNextRender,ChangeDetectionStrategy,Component,DestroyRef,ElementRef,inject,input,signal,viewChild} from '@angular/core';
 import {RouterLink} from '@angular/router';
 import type {Category,Collection} from './catalog.models';
-@Component({selector:'rip-catalog-tabs',imports:[RouterLink],changeDetection:ChangeDetectionStrategy.OnPush,template:`<nav aria-label="Catalog departments"><a routerLink="/products" [attr.aria-current]="!category()&&!collection()?'page':null">All</a>@for(item of categories();track item.id){<a [routerLink]="['/categories',item.slug]" [attr.aria-current]="category()===item.slug?'page':null">{{item.name}}</a>}@for(item of collections();track item.id){<a [routerLink]="['/collections',item.slug]" [attr.aria-current]="collection()===item.slug?'page':null">{{item.name}}</a>}</nav>`,styles:`:host{display:block;min-width:0}nav{display:flex;gap:30px;align-items:center;overflow-x:auto;overscroll-behavior-x:contain;padding:8px 20px 18px;scrollbar-width:thin}a{display:inline-flex;align-items:center;flex-shrink:0;min-height:44px;font-size:.72rem;letter-spacing:.02em;text-transform:uppercase;text-decoration:none;white-space:nowrap;border-bottom:1px solid transparent}a[aria-current=page]{font-weight:700;border-color:#111}@media(max-width:767px){nav{padding:0 8px 6px;gap:20px;scrollbar-width:none;scroll-behavior:smooth}nav::-webkit-scrollbar{display:none}a{font-size:.65rem;min-height:40px}}@media(prefers-reduced-motion:reduce){nav{scroll-behavior:auto}}`})
-export class CatalogTabs {readonly categories=input<Category[]>([]);readonly collections=input<Collection[]>([]);readonly category=input('');readonly collection=input('');}
+import {Icon} from '../ui/icon';
+@Component({selector:'rip-catalog-tabs',imports:[RouterLink,Icon],changeDetection:ChangeDetectionStrategy.OnPush,templateUrl:'./catalog-tabs.html',styleUrl:'./catalog-tabs.scss'})
+export class CatalogTabs {
+ readonly categories=input<Category[]>([]);readonly collections=input<Collection[]>([]);readonly category=input('');readonly collection=input('');
+ readonly rail=viewChild<ElementRef<HTMLElement>>('rail');readonly overflow=signal(false);readonly previous=signal(false);readonly next=signal(false);
+ private activeKey='';
+ constructor(){
+  const destroy=inject(DestroyRef);
+  afterNextRender(()=>{const rail=this.rail()?.nativeElement;if(!rail)return;const observer=new ResizeObserver(()=>this.measure());observer.observe(rail);destroy.onDestroy(()=>observer.disconnect());});
+  afterEveryRender(()=>{
+   const rail=this.rail()?.nativeElement;if(!rail)return;
+   const key=this.category()+'|'+this.collection()+'|'+rail.childElementCount;
+   if(key!==this.activeKey){this.activeKey=key;const active=rail.querySelector<HTMLElement>('[aria-current="page"]');if(active){const r=rail.getBoundingClientRect(),a=active.getBoundingClientRect();if(a.left<r.left+48||a.right>r.right-48)rail.scrollLeft+=a.left-r.left-48;}}
+   this.measure();
+  });
+ }
+ measure(){const rail=this.rail()?.nativeElement;if(!rail)return;this.overflow.set(rail.scrollWidth>rail.clientWidth+2);this.previous.set(rail.scrollLeft>2);this.next.set(rail.scrollLeft+rail.clientWidth<rail.scrollWidth-2);}
+ scroll(direction:number){const rail=this.rail()?.nativeElement;if(!rail)return;rail.scrollBy({left:direction*Math.max(160,rail.clientWidth*.7),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});}
+}

@@ -1,0 +1,17 @@
+:host{display:block;min-width:0}
+.department-strip{position:relative;min-width:0;background:#fff}
+nav{display:flex;flex-wrap:nowrap;gap:30px;align-items:center;overflow-x:auto;overscroll-behavior-x:contain;padding:8px 20px 12px;scrollbar-width:none;scroll-padding-inline:52px}
+nav::-webkit-scrollbar{display:none}
+.scrollable nav{padding-inline:52px}
+a{display:inline-flex;align-items:center;flex-shrink:0;min-height:44px;font-size:.72rem;letter-spacing:.02em;text-transform:uppercase;text-decoration:none;white-space:nowrap;border-bottom:1px solid transparent;color:inherit}
+a[aria-current=page]{font-weight:700;border-color:#111}
+.rail-arrow{position:absolute;top:8px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;border:0;background:#fff;color:#111;cursor:pointer;z-index:1;transition:color .15s}
+.rail-arrow::before{content:'';position:absolute;inset:7px;border:1px solid #e5e5e5;border-radius:50%;transition:background .15s}
+.rail-arrow:hover:not(:disabled)::before{background:#f4f4f4}
+.rail-arrow:disabled{color:#b8b8b8;cursor:default}
+.rail-arrow:disabled::before{border-color:#f1f1f1}
+.rail-arrow rip-icon{position:relative;width:14px;height:14px}
+.previous{left:0}.next{right:0}.previous rip-icon{transform:rotate(90deg)}.next rip-icon{transform:rotate(-90deg)}
+a:focus-visible,.rail-arrow:focus-visible{outline:2px solid #111;outline-offset:-2px}
+@media(max-width:767px){nav{padding:0 8px 6px;gap:20px}.scrollable nav{padding-inline:44px}.rail-arrow{top:0}a{font-size:.65rem;min-height:44px}}
+@media(prefers-reduced-motion:reduce){.rail-arrow,.rail-arrow::before{transition:none}}
