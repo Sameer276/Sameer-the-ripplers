@@ -11,6 +11,6 @@ test('homepage newsletter and dark footer remain responsive without the store st
  }
  const footer=page.locator('footer');await expect(footer).toContainText('Pakistan / PKR / Cash on Delivery.');
  const published=await page.evaluate(async()=>(await(await fetch('/api/v1/content/site')).json()).pages as string[]);for(const [label,href]of [['Shipping information','/pages/shipping-policy'],['Returns & exchanges','/pages/returns-exchanges'],['Privacy','/pages/privacy-policy'],['Terms & conditions','/pages/terms-and-conditions'],['Contact','/pages/contact']]){const link=footer.getByRole('link',{name:label,exact:true});if(published.includes(href.split('/').at(-1)!))await expect(link).toHaveAttribute('href',href);else await expect(link).toHaveCount(0);}
- const service=footer.locator('details').filter({has:page.locator('summary',{hasText:'Customer service'})});await service.locator('summary').click();await service.locator('summary').click();await expect(service.getByRole('link',{name:'Track your order',exact:true})).toBeVisible();
+ const service=footer.locator('details').filter({has:page.locator('summary',{hasText:'Customer service'})});await service.locator('summary').click();await service.locator('summary').click();await expect(service.getByRole('link',{name:'Track your order',exact:true})).toHaveCount(0);
  await page.locator('#newsletter').getByRole('link',{name:'Newsletter preferences',exact:true}).click();await expect(page.getByRole('heading',{name:'Newsletter preferences',exact:true})).toBeVisible();expect(errors).toEqual([]);
 });

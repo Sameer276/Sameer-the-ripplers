@@ -137,6 +137,24 @@ public sealed class CatalogObjectStorage : IDisposable
         try{var response=await Client.GetObjectAsync(bucket,key,ct);return Results.Stream(response.ResponseStream,"application/octet-stream",fileDownloadName:$"ripplers-original-{mediaId:N}."+(key.EndsWith(".jpg",StringComparison.Ordinal)?"jpg":key.EndsWith(".png",StringComparison.Ordinal)?"png":"webp"));}
         catch(AmazonS3Exception error)when(error.StatusCode==System.Net.HttpStatusCode.NotFound){throw new DomainException(404,"Original image object not found.");}
     }
+    public async Task<byte[]> EmailThumbnailAsync(string key,CancellationToken ct)
+    {
+        ValidateOwned(key);
+        if(!key.StartsWith("public/catalog/",StringComparison.Ordinal))throw new DomainException(404,"Public product image required.");
+        using var response=await Client.GetObjectAsync(bucket,key,ct);
+        if(response.ContentLength is <=0 or >8*1024*1024)throw new InvalidOperationException("Product image exceeds thumbnail limits.");
+        using var bytes=new MemoryStream();var buffer=new byte[16384];int read;
+        while((read=await response.ResponseStream.ReadAsync(buffer,ct))>0){if(bytes.Length+read>8*1024*1024)throw new InvalidOperationException("Image exceeds thumbnail limits.");await bytes.WriteAsync(buffer.AsMemory(0,read),ct);}
+        using var data=SKData.CreateCopy(bytes.ToArray());using var codec=SKCodec.Create(data);
+        if(codec is null||codec.FrameCount>1||codec.Info.Width<=0||codec.Info.Height<=0||(long)codec.Info.Width*codec.Info.Height>20000000)throw new InvalidOperationException("Invalid thumbnail source.");
+        using var decoded=SKBitmap.Decode(codec)??throw new InvalidOperationException("Invalid thumbnail source.");
+        using var oriented=Orient(decoded,codec.EncodedOrigin);
+        using var thumbnail=new SKBitmap(160,212);using var canvas=new SKCanvas(thumbnail);canvas.Clear(SKColors.White);
+        var scale=Math.Min(160f/oriented.Width,212f/oriented.Height);var width=oriented.Width*scale;var height=oriented.Height*scale;
+        canvas.DrawBitmap(oriented,new SKRect((160-width)/2,(212-height)/2,(160+width)/2,(212+height)/2),new SKSamplingOptions(SKFilterMode.Linear));
+        using var image=SKImage.FromBitmap(thumbnail);using var encoded=image.Encode(SKEncodedImageFormat.Jpeg,82);
+        return encoded.ToArray();
+    }
     public void Dispose() => client?.Dispose();
 }
 

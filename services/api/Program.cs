@@ -31,13 +31,14 @@ if (args.Contains("--media-probe"))
     catch { Console.Error.WriteLine("Native media probe failed."); Environment.ExitCode = 1; }
     return;
 }
-var offlineCommand = args.Contains("--publish-imported") || args.Contains("--import-catalog") || args.Contains("--migrate") || args.Contains("--provision-admin") || args.Contains("--prepare-shipping") || args.Contains("--prepare-business") || args.Contains("--import-service-content") || args.Contains("--publish-service-content") || args.Contains("--publish-contact-source");
-var builder = WebApplication.CreateBuilder(args.Where(argument => argument is not "--publish-imported" and not "--import-catalog" and not "--migrate" and not "--provision-admin" and not "--prepare-shipping" and not "--prepare-business" and not "--import-service-content" and not "--apply-service-content" and not "--publish-service-content" and not "--publish-contact-source").ToArray());
+var offlineCommand = args.Contains("--configure-local-ordering") || args.Contains("--test-order-email") || args.Contains("--publish-imported") || args.Contains("--import-catalog") || args.Contains("--migrate") || args.Contains("--provision-admin") || args.Contains("--prepare-shipping") || args.Contains("--prepare-business") || args.Contains("--import-service-content") || args.Contains("--publish-service-content") || args.Contains("--publish-contact-source");
+var builder = WebApplication.CreateBuilder(args.Where(argument => argument is not "--configure-local-ordering" and not "--test-order-email" and not "--publish-imported" and not "--import-catalog" and not "--migrate" and not "--provision-admin" and not "--prepare-shipping" and not "--prepare-business" and not "--import-service-content" and not "--apply-service-content" and not "--publish-service-content" and not "--publish-contact-source").ToArray());
 builder.Configuration["OfflineCommand"] = offlineCommand.ToString();
 builder.LoadSecretFiles();
 builder.ConfigureProductionBoundary();
 builder.Logging.ClearProviders();
 builder.Logging.AddJsonConsole();
+if(args.Contains("--test-order-email")){try{await OrderEmailSmokeTest.RunAsync(builder.Configuration,builder.Environment);}catch(Exception e){Console.Error.WriteLine("Email smoke test failed ("+e.GetType().Name+"). Check Gmail credentials, account permissions and port 587 connectivity. No exception details or credentials were logged.");Environment.ExitCode=1;}return;}
 builder.Services.AddProblemDetails();
 builder.Services.AddExceptionHandler<ApiExceptionHandler>();
 builder.Services.AddOpenApi();
@@ -53,10 +54,13 @@ builder.Services.AddScoped<CustomerService>();
 builder.Services.AddScoped<ContentService>();
 builder.Services.AddScoped<ReviewService>();
 builder.Services.AddScoped<NotificationService>();
+builder.Services.AddScoped<OrderEmailImages>();
+builder.Services.AddScoped<OrderEmailImages>();
 builder.Services.AddSingleton<INotificationAdapter>(_=>
 {
     var mode=builder.Configuration["Notifications:Mode"]??"Disabled";
     if(mode=="Local"&&(builder.Environment.IsDevelopment()||builder.Environment.IsEnvironment("Testing")))return new LocalNotificationAdapter();
+    if(mode=="GmailSmtp"){GmailNotificationAdapter.Validate(builder.Configuration);return new GmailNotificationAdapter(builder.Configuration);}
     if(mode!="Disabled")throw new InvalidOperationException("Register an approved notification adapter; Local is restricted to Development/Testing.");
     return new DisabledNotificationAdapter();
 });
@@ -134,7 +138,8 @@ if (offlineCommand)
     try
     {
         await using var scope = app.Services.CreateAsyncScope();
-        if(args.Contains("--publish-imported"))
+        if(args.Contains("--configure-local-ordering")){await LocalOrderingSetup.RunAsync(scope.ServiceProvider,app.Environment);}
+        else if(args.Contains("--publish-imported"))
         {
             await DevelopmentCatalogPublication.RunAsync(scope.ServiceProvider,app.Environment);
         }

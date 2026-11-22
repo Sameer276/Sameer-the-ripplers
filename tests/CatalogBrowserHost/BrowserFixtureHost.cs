@@ -9,6 +9,8 @@ using Microsoft.VisualStudio.TestTools.UnitTesting;
 using TheRipplers.Api.Tests;
 using TheRipplers.Api.Modules.Catalog;
 using TheRipplers.Api.Modules.Inventory;
+using Microsoft.Extensions.Configuration;
+using TheRipplers.Api.Modules.Engagement;
 
 [assembly: DoNotParallelize]
 
@@ -18,6 +20,13 @@ internal static class BrowserFixtureHost
 {
     public static async Task Main()
     {
+        var emailPreview=Environment.GetEnvironmentVariable("RIPPLERS_ORDER_EMAIL_PREVIEW");
+        IConfigurationRoot? smtp=null;
+        if(emailPreview=="gmail")
+        {
+            smtp=new ConfigurationBuilder().AddUserSecrets("the-ripplers-api-development").Build();
+            try{GmailNotificationAdapter.Validate(smtp);}catch{Console.Error.WriteLine("Gmail setup is incomplete. Run scripts/configure-order-email.ps1 in your own terminal first. No secret values were logged.");Environment.ExitCode=1;return;}
+        }
         // This executable exists only under tests. The application database is
         // never seeded or reset, and no production seeding command is introduced.
         await using var fixture = await PostgresFixture.CreateAsync();
@@ -25,6 +34,8 @@ internal static class BrowserFixtureHost
         fixture.Clock.Live = engagement || Environment.GetEnvironmentVariable("RIPPLERS_ORDERS_BROWSER")=="1";
         var adminMode = Environment.GetEnvironmentVariable("RIPPLERS_ADMIN_BROWSER") == "1";
         var shoppingMode=Environment.GetEnvironmentVariable("RIPPLERS_SHOPPING_BROWSER")=="1";
+        if(emailPreview is not null&&(!shoppingMode||adminMode||engagement))throw new InvalidOperationException("Email preview requires the dedicated local shopping fixture.");
+        if(emailPreview is not null)fixture.Clock.Live=true;
         fixture.MediaBaseUrl = adminMode ? "http://127.0.0.1:5085/api/v1/catalog/assets" : "http://127.0.0.1:5085";
         if (!adminMode && !shoppingMode && Environment.GetEnvironmentVariable("RIPPLERS_EMPTY_BROWSER") != "1")
         {
@@ -50,6 +61,22 @@ internal static class BrowserFixtureHost
             .UseSetting("Logging:LogLevel:Microsoft.EntityFrameworkCore.Database.Command", "Warning")
             .ConfigureServices(services => services.AddTransient<IStartupFilter, FixtureImages>());
         if(engagement){fixture.MediaBaseUrl="https://localhost:7443/api/v1/catalog/assets";var prior=fixture.ConfigureHost;fixture.ConfigureHost=b=>{prior(b);b.UseSetting("Storefront:PublicOrigin","https://localhost:7443").UseSetting("Storefront:InternalOrigin","http://127.0.0.1:4300").UseSetting("RateLimits:LoginRequestsPerMinute","10000").UseSetting("Notifications:Mode","Local").UseSetting("Notifications:TransactionalEnabled","true").UseSetting("RateLimits:RegistrationRequestsPerHour","10000").UseSetting("RateLimits:RecoveryRequestsPerHour","10000").ConfigureServices(s=>s.AddTransient<IStartupFilter,EngagementFixtureActions>());};}
+        if(emailPreview is not null)
+        {
+            var prior=fixture.ConfigureHost;
+            fixture.ConfigureHost=b=>{
+                prior(b);
+                // Copy notification keys only. Never load real database configuration into the fixture.
+                foreach(var key in new[]{"OrderRecipient","Smtp:Host","Smtp:Port","Smtp:Username","Smtp:Password"})
+                    if(smtp?["Notifications:"+key] is {} value)b.UseSetting("Notifications:"+key,value);
+                b.UseSetting("Notifications:Mode",emailPreview=="gmail"?"GmailSmtp":"Local")
+                    .UseSetting("Notifications:TransactionalEnabled","true").UseSetting("Notifications:OrderEmailsEnabled","true")
+                    .UseSetting("Notifications:OrderEmailsFromUtc",DateTimeOffset.UtcNow.ToString("O"))
+                    .UseSetting("Notifications:CampaignsApproved","false");
+                if(emailPreview!="gmail")b.UseSetting("Notifications:OrderRecipient","owner@example.invalid");
+                b.ConfigureServices(s=>s.AddHostedService<NotificationProcessor>());
+            };
+        }
         if (adminMode) fixture.Factory.UseKestrel(options => { options.ListenLocalhost(5085); options.ListenLocalhost(7443, listen => listen.UseHttps()); });
         else fixture.Factory.UseKestrel(5085);
         using var client = fixture.Factory.CreateClient();

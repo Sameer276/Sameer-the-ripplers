@@ -7,7 +7,7 @@ export interface BusinessConfiguration{brandName:string;dispatchCity:string;cont
 export interface ContentData{title:string;body:string;seoTitle:string|null;seoDescription:string|null;imageId:string|null;imageAlt:string|null;link:string|null;linkLabel:string|null;placement:string;sortOrder:number;navigation:{label:string;href:string}[]|null;footerText:string|null;featuredCategoryIds:string[]|null;featuredCollectionIds:string[]|null;newsletterEnabled:boolean;business?:BusinessConfiguration|null;featuredProductIds?:string[]|null;}
 export interface ContentImage{url:string;width:number;height:number;sources:{url:string;width:number;height:number}[];}
 export interface PublishedContent{id:string;slug:string;content:ContentData;image:ContentImage|null;logo?:ContentImage|null;favicon?:ContentImage|null;publishedAt:string;canonical?:string|null;}
-export interface SiteContent{secureOrigin:string;site:PublishedContent|null;banners:PublishedContent[];privacyPublished:boolean;pages:string[];}
+export interface SiteContent{localTestMode?:boolean;secureOrigin:string;site:PublishedContent|null;banners:PublishedContent[];privacyPublished:boolean;pages:string[];}
 @Injectable({providedIn:'root'})
 export class ContentStore{
  private readonly http=inject(HttpClient);private readonly base=inject(CATALOG_ORIGIN)+'/api/v1/content';private readonly state=inject(TransferState);private readonly server=isPlatformServer(inject(PLATFORM_ID));

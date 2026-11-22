@@ -6,12 +6,12 @@ using TheRipplers.Api.Modules.Shopping;
 
 namespace TheRipplers.Api.Modules.Engagement;
 
-public sealed record NotificationEnvelope(string Kind,string Recipient,string Subject,string Body,Guid? SubscriptionId=null);
+public sealed record NotificationEnvelope(string Kind,string Recipient,string Subject,string Body,Guid? SubscriptionId=null,string? HtmlBody=null,NotificationImage[]? Images=null);
 public interface INotificationAdapter
 {
     string Name { get; }
     bool Enabled { get; }
-    // A future approved provider MUST implement this durable idempotency key.
+    // Durable key for each recipient delivery. SMTP uses a persisted send claim because it has no idempotency API.
     Task DeliverAsync(NotificationEnvelope envelope,Guid idempotencyKey,CancellationToken ct);
 }
 public sealed class DisabledNotificationAdapter : INotificationAdapter
@@ -53,15 +53,40 @@ public sealed class NotificationProcessor(IServiceScopeFactory scopes,TimeProvid
     private async Task<int> ProcessOneAsync(CancellationToken ct)
     {
         await using var scope=scopes.CreateAsyncScope();var db=scope.ServiceProvider.GetRequiredService<RipplersDbContext>();var adapter=scope.ServiceProvider.GetRequiredService<INotificationAdapter>();var messages=scope.ServiceProvider.GetRequiredService<NotificationService>();var config=scope.ServiceProvider.GetRequiredService<IConfiguration>();
-        var now=clock.GetUtcNow();await using var tx=await db.Database.BeginTransactionAsync(ct);
+        var committed=false;var now=clock.GetUtcNow();await using var tx=await db.Database.BeginTransactionAsync(ct);
         var jobs=await db.OutboxMessages.FromSqlInterpolated($"SELECT o.*, o.xmin FROM ripplers.outbox_messages o WHERE (type LIKE 'Notification.%' OR type IN ('Order.Placed','Order.Updated','Order.Cancelled','Order.ShippingUpdated')) AND processed_at IS NULL AND (next_attempt_at IS NULL OR next_attempt_at <= {now}) ORDER BY created_at,id LIMIT 1 FOR UPDATE SKIP LOCKED").ToArrayAsync(ct);
         foreach(var job in jobs)
         {
             var delivery=await db.NotificationDeliveries.SingleOrDefaultAsync(d=>d.OutboxId==job.Id,ct);if(delivery is null){delivery=new NotificationDelivery{OutboxId=job.Id,Kind=job.Type};db.NotificationDeliveries.Add(delivery);}
             if(delivery.Status is "Local" or "Sent" or "Skipped"){job.ProcessedAt=now;continue;}
+            if(adapter.Name=="GmailSmtp"&&delivery.Provider=="GmailSmtp"&&delivery.Status=="Queued")
+            {
+                delivery.Status="Failed";job.ProcessedAt=now;
+                logger.LogWarning("Notification job {JobId} has an uncertain SMTP outcome; manual reconciliation is required.",job.Id);continue;
+            }
+            var isOrderEmail=job.Type is "Notification.OrderOwner" or "Notification.OrderCustomer";
+            if(adapter.Name=="GmailSmtp"&&job.Type!="Order.Placed"&&!isOrderEmail){delivery.Status="Blocked";delivery.Provider=adapter.Name;job.NextAttemptAt=now.AddHours(1);continue;}
+            if(isOrderEmail&&!config.GetValue("Notifications:TransactionalEnabled",false)){delivery.Status="Blocked";job.NextAttemptAt=now.AddHours(1);continue;}
             if(!adapter.Enabled||!job.Type.StartsWith("Notification.",StringComparison.Ordinal)&&!config.GetValue("Notifications:TransactionalEnabled",false)){delivery.Status="Blocked";delivery.Provider=adapter.Name;job.NextAttemptAt=now.AddHours(1);continue;}
             try
             {
+                if(job.Type=="Order.Placed"&&config.GetValue("Notifications:OrderEmailsEnabled",false))
+                {
+                    var payload=JsonSerializer.Deserialize<JsonElement>(job.Payload);
+                    var orderId=(payload.TryGetProperty("Id",out var upper)?upper:payload.GetProperty("id")).GetGuid();
+                    var order=await db.Orders.AsNoTracking().Include(o=>o.Items).SingleOrDefaultAsync(o=>o.Id==orderId,ct);
+                    if(order is not null&&(!DateTimeOffset.TryParse(config["Notifications:OrderEmailsFromUtc"],out var start)||order.CreatedAt>=start))
+                    {
+                        var owner=config["Notifications:OrderRecipient"];
+                        if(!System.Net.Mail.MailAddress.TryCreate(owner,out _))throw new InvalidOperationException("Configure an order notification recipient.");
+                        var photos=await scope.ServiceProvider.GetRequiredService<OrderEmailImages>().PrepareAsync(order,ct);
+                        messages.Queue(OrderEmailTemplate.Create(order,owner!,true,photos));
+                        var details=JsonSerializer.Deserialize<JsonElement>(order.DeliverySnapshot).GetProperty("Details");
+                        var customer=details.TryGetProperty("Email",out var email)?email.GetString():null;
+                        if(System.Net.Mail.MailAddress.TryCreate(customer,out _))messages.Queue(OrderEmailTemplate.Create(order,customer!,false,photos));
+                    }
+                    delivery.Status="Skipped";job.ProcessedAt=now;continue;
+                }
                 NotificationEnvelope? envelope;
                 if(job.Type.StartsWith("Notification.",StringComparison.Ordinal))envelope=messages.Read(JsonSerializer.Deserialize<JsonElement>(job.Payload).GetProperty("Protected").GetString()!);
                 else
@@ -75,14 +100,20 @@ public sealed class NotificationProcessor(IServiceScopeFactory scopes,TimeProvid
                     if(consent?.Status!="Active")envelope=null;
                 }
                 if(envelope is null){delivery.Status="Skipped";job.ProcessedAt=now;continue;}
+                if(adapter.Name=="GmailSmtp")
+                {
+                    // Commit the claim before SMTP. On restart, a stale claim is failed for manual review.
+                    delivery.Status="Queued";delivery.Provider=adapter.Name;job.NextAttemptAt=now.AddMinutes(5);
+                    await db.SaveChangesAsync(ct);await tx.CommitAsync(ct);committed=true;
+                }
                 using var timeout=CancellationTokenSource.CreateLinkedTokenSource(ct);timeout.CancelAfter(TimeSpan.FromSeconds(Math.Clamp(config.GetValue("Notifications:DeliveryTimeoutSeconds",10),1,30)));await adapter.DeliverAsync(envelope,job.Id,timeout.Token).WaitAsync(timeout.Token);delivery.Provider=adapter.Name;delivery.Status=adapter.Name=="Local"?"Local":"Sent";delivery.ProtectedContent=adapter.Name=="Local"?messages.Protect(envelope):null;delivery.DeliveredAt=now;job.ProcessedAt=now;
             }
             catch(Exception e)when(e is not OperationCanceledException||!ct.IsCancellationRequested)
             {
-                Operations.WorkerFailed("notifications");job.Attempts++;job.NextAttemptAt=now.AddMinutes(Math.Min(1440,Math.Pow(2,Math.Min(job.Attempts,10))));delivery.Status="Failed";delivery.Provider=adapter.Name;logger.LogWarning("Notification job {JobId} deferred ({ExceptionType}).",job.Id,e.GetType().Name);
+                Operations.WorkerFailed("notifications");job.Attempts++;job.NextAttemptAt=now.AddMinutes(Math.Min(1440,Math.Pow(2,Math.Min(job.Attempts,10))));delivery.Status="Failed";delivery.Provider=adapter.Name;if(committed)job.ProcessedAt=now;logger.LogWarning("Notification job {JobId}: {Disposition} ({ExceptionType}).",job.Id,committed?"SMTP outcome requires manual review; automatic resend suppressed":"deferred",e.GetType().Name);
             }
         }
-        await db.SaveChangesAsync(ct);await tx.CommitAsync(ct);return jobs.Length;
+        await db.SaveChangesAsync(ct);if(!committed)await tx.CommitAsync(ct);return jobs.Length;
     }
     protected override async Task ExecuteAsync(CancellationToken ct)
     {

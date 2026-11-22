@@ -1,0 +1,26 @@
+[
+  {
+    "origin": "https://localhost:7080",
+    "width": 1440,
+    "quoteStatus": 200,
+    "shipping": 200,
+    "cod": 0,
+    "total": 1120,
+    "service": "LOCAL TEST ONLY",
+    "overflow": false,
+    "errors": [],
+    "orderPlaced": false
+  },
+  {
+    "origin": "https://ringlike-nonblamably-lorna.ngrok-free.dev",
+    "width": 390,
+    "quoteStatus": 200,
+    "shipping": 200,
+    "cod": 0,
+    "total": 1120,
+    "service": "LOCAL TEST ONLY",
+    "overflow": false,
+    "errors": [],
+    "orderPlaced": false
+  }
+]

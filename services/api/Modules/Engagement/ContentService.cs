@@ -12,9 +12,9 @@ public sealed record ContentSaveInput(ContentKind Kind,string Slug,ContentInput 
 public sealed record PublishInput(bool Approved);
 public sealed record ContentImage(string Url,int Width,int Height,object[] Sources);
 public sealed record PublishedContent(Guid Id,string Slug,ContentInput Content,ContentImage? Image,DateTimeOffset? PublishedAt,string? Canonical=null,ContentImage? Logo=null,ContentImage? Favicon=null);
-public sealed record SiteContent(string SecureOrigin,PublishedContent? Site,PublishedContent[] Banners,bool PrivacyPublished,string[] Pages);
+public sealed record SiteContent(string SecureOrigin,PublishedContent? Site,PublishedContent[] Banners,bool PrivacyPublished,string[] Pages,bool LocalTestMode=false);
 
-public sealed class ContentService(RipplersDbContext db,CatalogCache cache,CatalogObjectStorage storage,NotificationService notifications,TimeProvider clock)
+public sealed class ContentService(RipplersDbContext db,CatalogCache cache,CatalogObjectStorage storage,NotificationService notifications,TimeProvider clock,IConfiguration configuration)
 {
     public static readonly JsonSerializerOptions Json=new(JsonSerializerDefaults.Web);
     public static ContentInput Read(string json)=>JsonSerializer.Deserialize<ContentInput>(json,Json)!;
@@ -86,11 +86,11 @@ public sealed class ContentService(RipplersDbContext db,CatalogCache cache,Catal
     }
     public async Task<SiteContent> SiteAsync(CancellationToken ct)
     {
-        var revision=await db.BrandSettings.AsNoTracking().Where(s=>s.Key=="CmsRevision").Select(s=>s.Value).FirstOrDefaultAsync(ct)??"empty";var key="cms:site:v3:"+revision+":"+notifications.PublicOrigin;var saved=await cache.ReadAsync<SiteContent>(key,ct);if(saved is not null)return saved;
+        var revision=await db.BrandSettings.AsNoTracking().Where(s=>s.Key=="CmsRevision").Select(s=>s.Value).FirstOrDefaultAsync(ct)??"empty";var localTest=configuration.GetValue("Checkout:LocalTestMode",false);var key="cms:site:v4:"+revision+":"+notifications.PublicOrigin+":"+localTest;var saved=await cache.ReadAsync<SiteContent>(key,ct);if(saved is not null)return saved;
         var docs=await db.ContentDocuments.AsNoTracking().Where(d=>!d.Archived&&d.PublishedJson!=null&&(d.Kind==ContentKind.Banner||d.Kind==ContentKind.Site)).OrderBy(d=>d.Id).Take(101).ToArrayAsync(ct);
         var ids=docs.SelectMany(d=>{var c=Read(d.PublishedJson!);return new[]{c.ImageId,c.Business?.LogoId,c.Business?.FaviconId};}).OfType<Guid>().ToArray();var assets=await db.ContentAssets.AsNoTracking().Where(a=>ids.Contains(a.Id)).ToDictionaryAsync(a=>a.Id,ct);
         var banners=new List<PublishedContent>();PublishedContent? site=null;foreach(var doc in docs){if(doc.Kind==ContentKind.Site)site=await ProjectAsync(doc,ct,assets);else banners.Add(await ProjectAsync(doc,ct,assets));}
-        var pages=await db.ContentDocuments.AsNoTracking().Where(d=>d.Kind==ContentKind.Page&&d.PublishedJson!=null&&!d.Archived).Select(d=>d.Slug).ToArrayAsync(ct);var result=new SiteContent(notifications.PublicOrigin,site,banners.OrderBy(b=>b.Content.SortOrder).ThenBy(b=>b.Id).ToArray(),pages.Contains("privacy-policy"),pages);await cache.WriteAsync(key,result,ct);return result;
+        var pages=await db.ContentDocuments.AsNoTracking().Where(d=>d.Kind==ContentKind.Page&&d.PublishedJson!=null&&!d.Archived).Select(d=>d.Slug).ToArrayAsync(ct);var result=new SiteContent(notifications.PublicOrigin,site,banners.OrderBy(b=>b.Content.SortOrder).ThenBy(b=>b.Id).ToArray(),pages.Contains("privacy-policy"),pages,localTest);await cache.WriteAsync(key,result,ct);return result;
     }
     public async Task<PublishedContent> PageAsync(string slug,CancellationToken ct)
     {var doc=await db.ContentDocuments.AsNoTracking().SingleOrDefaultAsync(d=>d.Kind==ContentKind.Page&&d.Slug==slug&&d.PublishedJson!=null&&!d.Archived,ct)??throw new DomainException(404,"This page has not been published.");return await ProjectAsync(doc,ct);}
