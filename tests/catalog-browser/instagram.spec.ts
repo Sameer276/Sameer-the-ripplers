@@ -7,7 +7,7 @@ const posts=Array.from({length:8},(_,index)=>({id:String(index+1),type:'VIDEO',p
 const feed={username:'theripplersclothing',profileUrl:'https://www.instagram.com/theripplersclothing/',status:'available',updatedAt:'2026-11-21T12:00:00Z',posts:[...posts,{...posts[0],id:'90',type:'IMAGE',assets:[{id:'90',type:'IMAGE',url:photo,thumbnailUrl:null}]},{...posts[0],id:'91',type:'CAROUSEL_ALBUM'},{...posts[0],id:'92',assets:[{id:'92',type:'VIDEO',url:null,thumbnailUrl:photo}]}]};
 async function open(page:Page,body:unknown=feed){
  await page.route('**/api/v1/instagram/feed',route=>route.fulfill({json:body}));await page.goto('/',{waitUntil:'networkidle'});
- await page.getByRole('heading',{name:'FOLLOW US ON INSTAGRAM',exact:true}).scrollIntoViewIfNeeded();const section=page.locator('#instagram');await expect(section).toBeVisible();return section;
+ await page.getByRole('heading',{name:'THE RIPPLERS, IN MOTION.',exact:true}).scrollIntoViewIfNeeded();const section=page.locator('#instagram');await expect(section).toBeVisible();await expect(section.locator('.social-description')).toHaveText('Real people. Real style. The Ripplers lifestyle.');await expect(section.locator('.heading a')).toHaveCount(0);return section;
 }
 const viewer=(page:Page)=>page.getByRole('dialog',{name:'Instagram video viewer'});
 async function axe(page:Page,selector:string){
@@ -72,7 +72,7 @@ test('Video viewer playback, sound and previous/next controls work without backg
 
 test('Missing configuration and image-only feeds retain honest empty states',async({page})=>{
  const section=await open(page,{...feed,status:'not_configured',posts:[]});await expect(section).toContainText('temporarily unavailable');await expect(section.locator('.post')).toHaveCount(0);
- await page.unroute('**/api/v1/instagram/feed');await page.route('**/api/v1/instagram/feed',route=>route.fulfill({json:{...feed,posts:feed.posts.filter(p=>p.type==='IMAGE')}}));await page.reload({waitUntil:'networkidle'});await page.getByRole('heading',{name:'FOLLOW US ON INSTAGRAM',exact:true}).scrollIntoViewIfNeeded();await expect(section).toContainText('Our latest videos will appear here.');
+ await page.unroute('**/api/v1/instagram/feed');await page.route('**/api/v1/instagram/feed',route=>route.fulfill({json:{...feed,posts:feed.posts.filter(p=>p.type==='IMAGE')}}));await page.reload({waitUntil:'networkidle'});await page.getByRole('heading',{name:'THE RIPPLERS, IN MOTION.',exact:true}).scrollIntoViewIfNeeded();await expect(section).toContainText('Our latest videos will appear here.');
 });
 
 test('Reduced motion, keyboard activation, focus trapping and accessibility are preserved',async({page})=>{

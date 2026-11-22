@@ -1,5 +1,5 @@
 <section id="instagram" class="instagram" aria-labelledby="instagram-title">
-  <div class="heading"><div><h2 id="instagram-title">FOLLOW US ON INSTAGRAM</h2><a [href]="feed().profileUrl" target="_blank" rel="noopener noreferrer">@{{feed().username}}</a></div>
+  <div class="heading"><div><p class="social-eyebrow">THE RIPPLERS / SOCIAL EDIT</p><h2 id="instagram-title">THE RIPPLERS, IN MOTION.</h2><p class="social-description">Real people. Real style. The Ripplers lifestyle.</p></div>
     @if(posts().length>1){<div class="navigation" aria-label="Instagram carousel controls"><button type="button" aria-label="Previous Instagram posts" aria-controls="instagram-posts" [disabled]="atStart()" (click)="scroll(-1)"><rip-icon class="previous" name="arrow"/></button><button type="button" aria-label="Next Instagram posts" aria-controls="instagram-posts" [disabled]="atEnd()" (click)="scroll(1)"><rip-icon name="arrow"/></button></div>}
   </div>
   @if(loading()){

@@ -1,5 +1,8 @@
 import { ChangeDetectionStrategy, Component, computed, input } from '@angular/core';
 const paths: Record<string, string> = {
+  instagram: 'M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4Zm9 9a4 4 0 1 1-8 0 4 4 0 0 1 8 0Zm1-5h.01',
+  facebook: 'M14 21v-8h3l.5-4H14V7c0-1 .5-1.5 1.5-1.5H18V2.2L15.5 2C12 2 10 4 10 7v2H7v4h3v8',
+  tiktok: 'M14 3h3a5 5 0 0 0 4 4v3a8 8 0 0 1-4-1v8a5 5 0 1 1-5-5v3a2 2 0 1 0 2 2V3Z',
   play: 'm9 5 11 7-11 7Z', pause: 'M8 5v14M16 5v14',
   volume: 'M11 5 6 9H3v6h3l5 4Zm4 3a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14',
   volumeOff: 'M11 5 6 9H3v6h3l5 4Zm5 4 6 6m0-6-6 6',

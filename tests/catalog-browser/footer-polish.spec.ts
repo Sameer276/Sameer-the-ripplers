@@ -9,6 +9,12 @@ test('homepage newsletter and dark footer remain responsive without the store st
   await expect(page.locator('#newsletter h2')).toHaveText('Stay in the loop.');await expect(page.locator('#newsletter input[type=email]')).toHaveCount(0);
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
  }
+ const socialLinks=page.getByRole('navigation',{name:'Social media'});
+ await expect(socialLinks.getByRole('link')).toHaveCount(3);
+ for(const [name,href] of [['Instagram','https://www.instagram.com/theripplersclothing/'],['TikTok','https://www.tiktok.com/@the.ripplers?_r=1&_t=ZS-9Bd1yhHkk6f'],['Facebook','https://www.facebook.com/theripplersclothing']]){
+  const link=socialLinks.getByRole('link',{name:`The Ripplers on ${name} (opens in a new tab)`,exact:true});
+  await expect(link).toBeVisible();await expect(link).toHaveAttribute('href',href);await expect(link).toHaveAttribute('target','_blank');await expect(link).toHaveAttribute('rel','noopener noreferrer');await expect(link.locator('svg path')).not.toHaveAttribute('d','');
+ }
  const footer=page.locator('footer');await expect(footer).toContainText('Pakistan / PKR / Cash on Delivery.');
  const published=await page.evaluate(async()=>(await(await fetch('/api/v1/content/site')).json()).pages as string[]);for(const [label,href]of [['Shipping information','/pages/shipping-policy'],['Returns & exchanges','/pages/returns-exchanges'],['Privacy','/pages/privacy-policy'],['Terms & conditions','/pages/terms-and-conditions'],['Contact','/pages/contact']]){const link=footer.getByRole('link',{name:label,exact:true});if(published.includes(href.split('/').at(-1)!))await expect(link).toHaveAttribute('href',href);else await expect(link).toHaveCount(0);}
  const service=footer.locator('details').filter({has:page.locator('summary',{hasText:'Customer service'})});await service.locator('summary').click();await service.locator('summary').click();await expect(service.getByRole('link',{name:'Track your order',exact:true})).toHaveCount(0);
