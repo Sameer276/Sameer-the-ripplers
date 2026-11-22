@@ -1,0 +1,35 @@
+{
+  "verifiedAfterApplicationRestart": true,
+  "sourceBodiesMatch": true,
+  "unpublished": true,
+  "pages": [
+    {
+      "slug": "about-us",
+      "id": "7ce44c3b-b7ab-4a24-921b-9aca4e9e3432",
+      "bodyHash": "c6cd0bebee4787abf341715907e57817",
+      "published": false,
+      "characters": 1502
+    },
+    {
+      "slug": "privacy-policy",
+      "id": "cc704d84-f860-482d-b25f-4b5278d880ff",
+      "bodyHash": "eff5b23f7321ee1781b66900c595b46f",
+      "published": false,
+      "characters": 1184
+    },
+    {
+      "slug": "returns-exchanges",
+      "id": "032b0ee5-0430-4e2b-a09a-de5fe4ef2fc5",
+      "bodyHash": "a27fa93fc9e450fcc8cb20d0c6ea44af",
+      "published": false,
+      "characters": 1854
+    },
+    {
+      "slug": "shipping-policy",
+      "id": "09691dde-d24d-425b-8ff2-cffa87c1643c",
+      "bodyHash": "cb3cd23da297bef8f7d6b3b7df4804db",
+      "published": false,
+      "characters": 965
+    }
+  ]
+}

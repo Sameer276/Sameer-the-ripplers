@@ -1,0 +1,32 @@
+<article class="content-page">
+  <div class="page-shell">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a routerLink="/">Home</a><span aria-hidden="true">/</span><span>{{page()?.content?.title || 'Customer service'}}</span></nav>
+    <header class="page-heading">
+      <p class="eyebrow">THE RIPPLERS / INFORMATION</p>
+      <h1>{{page()?.content?.title || (error() ? 'Content awaiting publication' : 'Loading page...')}}</h1>
+    </header>
+    <div class="page-layout">
+      <aside class="page-sidebar">
+        <nav aria-label="Store information">
+          <p class="nav-label">EXPLORE</p>
+          <div class="page-links">@for(item of navigation;track item.slug){@if(content.data()?.pages?.includes(item.slug)){
+            <a [routerLink]="['/pages',item.slug]" [class.current]="route.snapshot.paramMap.get('slug')===item.slug" [attr.aria-current]="route.snapshot.paramMap.get('slug')===item.slug?'page':null">{{item.label}}</a>
+          }}</div>
+        </nav>
+        <a class="store-link" routerLink="/products">Discover the collection</a>
+      </aside>
+      <div class="page-reading" [class.contact-reading]="route.snapshot.paramMap.get('slug')==='contact'">
+        @if(page();as p){
+          @if(p.image){<img class="page-image" [src]="p.image.url" [attr.srcset]="content.sources(p)" sizes="(max-width: 760px) 100vw, 760px" [width]="p.image.width" [height]="p.image.height" [alt]="p.content.imageAlt||p.content.title">}
+          <div class="body"><rip-content-body class="editorial" [class.contact-body]="route.snapshot.paramMap.get('slug')==='contact'" [text]="p.content.body"/></div>
+        }@else if(error()){
+          <p role="status">This page has no approved published content yet. No policy is being presented as final.</p>
+        }@else{<p role="status">Loading page...</p>}
+        @if(route.snapshot.paramMap.get('slug')==='contact'&&hasApprovedSupport()){
+          <section class="support" aria-label="Published customer support"><h2>Customer support</h2><rip-support-details/></section>
+        }
+        <div class="page-end"><span>THE RIPPLERS</span><a routerLink="/">Return to the storefront</a></div>
+      </div>
+    </div>
+  </div>
+</article>

@@ -17,3 +17,5 @@ export class PanelComponent { readonly heading = input.required<string>(); }
 export class BadgeComponent {}
 
 export {swatchColor} from './color';
+
+export {ContentBody} from './content-body';

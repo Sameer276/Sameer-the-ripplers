@@ -41,7 +41,8 @@ public sealed class ContentService(RipplersDbContext db,CatalogCache cache,Catal
     private static bool HasBusiness(ContentDocument d)=>d.Kind==ContentKind.Site&&(Read(d.DraftJson).Business is not null||d.PublishedJson is not null&&Read(d.PublishedJson).Business is not null);
     private async Task RevisionAsync(CancellationToken ct)
     {var setting=await db.BrandSettings.SingleOrDefaultAsync(s=>s.Key=="CmsRevision",ct);if(setting is null){setting=new BrandSetting{Key="CmsRevision"};db.BrandSettings.Add(setting);}setting.Value=Guid.NewGuid().ToString("N");}
-    public async Task<object> SaveAsync(Guid id,ContentSaveInput input,HttpContext c,CancellationToken ct)
+    public Task<object> SaveAsync(Guid id,ContentSaveInput input,HttpContext c,CancellationToken ct) => SaveDraftAsync(id,input,c,ct,AdminCatalogService.Actor(c));
+    internal async Task<object> SaveDraftAsync(Guid id,ContentSaveInput input,HttpContext c,CancellationToken ct,Guid? actor)
     {
         if(input.Content is null)throw new DomainException(400,"Content is required.");
         if(!Enum.IsDefined(input.Kind)||!CatalogQuery.ValidSlug(input.Slug)||input.Kind==ContentKind.Site&&input.Slug!="main")throw new DomainException(400,"Use a valid content kind/slug; site settings use main.");
@@ -49,9 +50,10 @@ public sealed class ContentService(RipplersDbContext db,CatalogCache cache,Catal
         if(input.Content.Business is not null&&input.Kind!=ContentKind.Site)throw new DomainException(400,"Business settings belong to the main site document.");
         if(!c.User.IsInRole("Admin")&&JsonSerializer.Serialize(input.Content.Business,Json)!=JsonSerializer.Serialize(doc is null?null:Read(doc.DraftJson).Business,Json))throw new DomainException(403,"Only administrators may change business settings.");
         if(doc is null){if(input.Kind==ContentKind.Banner&&await db.ContentDocuments.CountAsync(d=>d.Kind==ContentKind.Banner&&!d.Archived,ct)>=100)throw new DomainException(400,"Archive an old banner before adding more than 100 active banner records.");doc=new ContentDocument{Id=id,Kind=input.Kind,Slug=input.Slug};db.ContentDocuments.Add(doc);}else if(doc.Kind!=input.Kind||doc.Slug!=input.Slug)throw new DomainException(409,"The content kind and URL cannot change after creation.");
-        await ValidateAsync(input.Content,id,ct);doc.DraftJson=JsonSerializer.Serialize(input.Content,Json);CustomerService.Audit(db,AdminCatalogService.Actor(c),"Content.DraftSaved",id,"ContentDocument");await db.SaveChangesAsync(ct);await tx.CommitAsync(ct);return await ViewAsync(id,ct);
+        await ValidateAsync(input.Content,id,ct);doc.DraftJson=JsonSerializer.Serialize(input.Content,Json);CustomerService.Audit(db,actor,"Content.DraftSaved",id,"ContentDocument");await db.SaveChangesAsync(ct);await tx.CommitAsync(ct);return await ViewAsync(id,ct);
     }
-    public async Task<object> PublishAsync(Guid id,PublishInput input,HttpContext c,CancellationToken ct)
+    public Task<object> PublishAsync(Guid id,PublishInput input,HttpContext c,CancellationToken ct) => PublishApprovedDraftAsync(id,input,c,ct,AdminCatalogService.Actor(c));
+    internal async Task<object> PublishApprovedDraftAsync(Guid id,PublishInput input,HttpContext c,CancellationToken ct,Guid? actor)
     {
         if(!input.Approved)throw new DomainException(400,"Explicitly confirm owner approval before publishing content or legal policy.");
         await using var tx=await db.Database.BeginTransactionAsync(ct);await LockAsync(ct);var doc=await db.ContentDocuments.SingleOrDefaultAsync(d=>d.Id==id,ct)??throw new DomainException(404,"Content not found.");AdminCatalogService.CheckVersion(c.Request,doc.Version);var draft=Read(doc.DraftJson);await ValidateAsync(draft,id,ct,true);
@@ -62,7 +64,7 @@ public sealed class ContentService(RipplersDbContext db,CatalogCache cache,Catal
         if(draft.Business is {LogoId:not null} business&&string.IsNullOrWhiteSpace(business.LogoAlt))throw new DomainException(400,"Provide meaningful business logo alt text.");
         if(draft.ImageId.HasValue&&string.IsNullOrWhiteSpace(draft.ImageAlt))throw new DomainException(400,"Provide meaningful image alt text before publication.");
         if(doc.Kind==ContentKind.Site&&draft.NewsletterEnabled&&!await db.ContentDocuments.AnyAsync(d=>d.Kind==ContentKind.Page&&d.Slug=="privacy-policy"&&d.PublishedJson!=null&&!d.Archived,ct))throw new DomainException(422,"Publish the approved privacy policy before enabling newsletter collection.");
-        doc.PublishedJson=doc.DraftJson;doc.PublishedAt=clock.GetUtcNow();doc.Archived=false;await RevisionAsync(ct);CustomerService.Audit(db,AdminCatalogService.Actor(c),"Content.Published",id,"ContentDocument");await db.SaveChangesAsync(ct);await tx.CommitAsync(ct);return await ViewAsync(id,ct);
+        doc.PublishedJson=doc.DraftJson;doc.PublishedAt=clock.GetUtcNow();doc.Archived=false;await RevisionAsync(ct);CustomerService.Audit(db,actor,"Content.Published",id,"ContentDocument");await db.SaveChangesAsync(ct);await tx.CommitAsync(ct);return await ViewAsync(id,ct);
     }
     public async Task<object> ArchiveAsync(Guid id,HttpContext c,CancellationToken ct)
     {

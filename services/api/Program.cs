@@ -31,8 +31,8 @@ if (args.Contains("--media-probe"))
     catch { Console.Error.WriteLine("Native media probe failed."); Environment.ExitCode = 1; }
     return;
 }
-var offlineCommand = args.Contains("--publish-imported") || args.Contains("--import-catalog") || args.Contains("--migrate") || args.Contains("--provision-admin") || args.Contains("--prepare-shipping") || args.Contains("--prepare-business");
-var builder = WebApplication.CreateBuilder(args.Where(argument => argument is not "--publish-imported" and not "--import-catalog" and not "--migrate" and not "--provision-admin" and not "--prepare-shipping" and not "--prepare-business").ToArray());
+var offlineCommand = args.Contains("--publish-imported") || args.Contains("--import-catalog") || args.Contains("--migrate") || args.Contains("--provision-admin") || args.Contains("--prepare-shipping") || args.Contains("--prepare-business") || args.Contains("--import-service-content") || args.Contains("--publish-service-content") || args.Contains("--publish-contact-source");
+var builder = WebApplication.CreateBuilder(args.Where(argument => argument is not "--publish-imported" and not "--import-catalog" and not "--migrate" and not "--provision-admin" and not "--prepare-shipping" and not "--prepare-business" and not "--import-service-content" and not "--apply-service-content" and not "--publish-service-content" and not "--publish-contact-source").ToArray());
 builder.Configuration["OfflineCommand"] = offlineCommand.ToString();
 builder.LoadSecretFiles();
 builder.ConfigureProductionBoundary();
@@ -141,6 +141,10 @@ if (offlineCommand)
         else if(args.Contains("--import-catalog"))
         {
             await DevelopmentCatalogImport.RunAsync(scope.ServiceProvider,app.Environment);
+        }
+        else if (args.Contains("--import-service-content") || args.Contains("--publish-service-content") || args.Contains("--publish-contact-source"))
+        {
+            await CustomerServiceMigration.RunAsync(scope.ServiceProvider,app.Environment,args.Contains("--apply-service-content"),args.Contains("--publish-service-content"),args.Contains("--publish-contact-source"));
         }
         else if (args.Contains("--migrate"))
         {

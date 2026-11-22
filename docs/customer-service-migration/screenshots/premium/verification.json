@@ -1,0 +1,110 @@
+{
+  "results": [
+    {
+      "width": 1440,
+      "slug": "about-us",
+      "h1": "About The Ripplers",
+      "active": "About Us",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "slug": "contact",
+      "h1": "Contact Us",
+      "active": "Contact",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "slug": "privacy-policy",
+      "h1": "Privacy Policy",
+      "active": "Privacy Policy",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "slug": "shipping-policy",
+      "h1": "Shipping and Delivery Policy",
+      "active": "Shipping information",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "slug": "returns-exchanges",
+      "h1": "Returns and Exchanges Policy",
+      "active": "Returns & exchanges",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "slug": "about-us",
+      "h1": "About The Ripplers",
+      "active": "About Us",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "slug": "contact",
+      "h1": "Contact Us",
+      "active": "Contact",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "slug": "privacy-policy",
+      "h1": "Privacy Policy",
+      "active": "Privacy Policy",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "slug": "shipping-policy",
+      "h1": "Shipping and Delivery Policy",
+      "active": "Shipping information",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "slug": "returns-exchanges",
+      "h1": "Returns and Exchanges Policy",
+      "active": "Returns & exchanges",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "slug": "about-us",
+      "h1": "About The Ripplers",
+      "active": "About Us",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "slug": "contact",
+      "h1": "Contact Us",
+      "active": "Contact",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "slug": "privacy-policy",
+      "h1": "Privacy Policy",
+      "active": "Privacy Policy",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "slug": "shipping-policy",
+      "h1": "Shipping and Delivery Policy",
+      "active": "Shipping information",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "slug": "returns-exchanges",
+      "h1": "Returns and Exchanges Policy",
+      "active": "Returns & exchanges",
+      "overflow": false
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,69 @@
+{
+  "ownerApproved": true,
+  "checks": [
+    {
+      "origin": "https://localhost:7080",
+      "pages": [
+        {
+          "slug": "privacy-policy",
+          "status": 200,
+          "exactSource": true,
+          "inPublishedFooterList": true
+        },
+        {
+          "slug": "shipping-policy",
+          "status": 200,
+          "exactSource": true,
+          "inPublishedFooterList": true
+        },
+        {
+          "slug": "returns-exchanges",
+          "status": 200,
+          "exactSource": true,
+          "inPublishedFooterList": true
+        },
+        {
+          "slug": "about-us",
+          "status": 200,
+          "exactSource": true,
+          "inPublishedFooterList": true
+        }
+      ],
+      "checkoutEnabled": false,
+      "anonymousAdmin": 401,
+      "pageErrors": []
+    },
+    {
+      "origin": "https://ringlike-nonblamably-lorna.ngrok-free.dev",
+      "pages": [
+        {
+          "slug": "privacy-policy",
+          "status": 200,
+          "exactSource": true,
+          "inPublishedFooterList": true
+        },
+        {
+          "slug": "shipping-policy",
+          "status": 200,
+          "exactSource": true,
+          "inPublishedFooterList": true
+        },
+        {
+          "slug": "returns-exchanges",
+          "status": 200,
+          "exactSource": true,
+          "inPublishedFooterList": true
+        },
+        {
+          "slug": "about-us",
+          "status": 200,
+          "exactSource": true,
+          "inPublishedFooterList": true
+        }
+      ],
+      "checkoutEnabled": false,
+      "anonymousAdmin": 401,
+      "pageErrors": []
+    }
+  ]
+}

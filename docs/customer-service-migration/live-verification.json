@@ -1,0 +1,46 @@
+{
+  "checks": [
+    {
+      "width": 1440,
+      "black": "rgb(17, 17, 17)",
+      "overflow": false,
+      "pageErrors": [],
+      "policyNavigationReloads": 0
+    },
+    {
+      "width": 768,
+      "black": "rgb(17, 17, 17)",
+      "overflow": false,
+      "pageErrors": [],
+      "policyNavigationReloads": 0
+    },
+    {
+      "width": 375,
+      "black": "rgb(17, 17, 17)",
+      "overflow": false,
+      "pageErrors": [],
+      "policyNavigationReloads": 0
+    }
+  ],
+  "publication": {
+    "statuses": [
+      {
+        "slug": "about-us",
+        "status": 404
+      },
+      {
+        "slug": "privacy-policy",
+        "status": 404
+      },
+      {
+        "slug": "shipping-policy",
+        "status": 404
+      },
+      {
+        "slug": "returns-exchanges",
+        "status": 404
+      }
+    ],
+    "anonymousAdminStatus": 401
+  }
+}
