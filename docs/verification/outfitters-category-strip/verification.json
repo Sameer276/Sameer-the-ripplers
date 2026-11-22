@@ -1,0 +1,185 @@
+{
+  "results": [
+    {
+      "width": 1920,
+      "columns": 6,
+      "gap": "8px",
+      "cards": [
+        {
+          "width": 313.328125,
+          "height": 391.671875,
+          "label": "WOMEN CLOTHINGExplore categoryWOMEN CLOTHING",
+          "href": "/collections/women-clothing"
+        },
+        {
+          "width": 313.328125,
+          "height": 391.671875,
+          "label": "Winter TwinsetsExplore categoryWinter Twinsets",
+          "href": "/collections/winter-twinsets"
+        },
+        {
+          "width": 313.34375,
+          "height": 391.671875,
+          "label": "Winter TrouserExplore categoryWinter Trouser",
+          "href": "/collections/winter-trouser"
+        },
+        {
+          "width": 313.328125,
+          "height": 391.671875,
+          "label": "Winter HoodiesExplore categoryWinter Hoodies",
+          "href": "/collections/winter-hoodies"
+        },
+        {
+          "width": 313.328125,
+          "height": 391.671875,
+          "label": "TeesExplore categoryTees",
+          "href": "/collections/t-shirt"
+        },
+        {
+          "width": 313.34375,
+          "height": 391.671875,
+          "label": "Summer CollectionExplore categorySummer Collection",
+          "href": "/collections/summer-collection"
+        }
+      ],
+      "heroDistance": 0,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "columns": 6,
+      "gap": "8px",
+      "cards": [
+        {
+          "width": 233.328125,
+          "height": 291.671875,
+          "label": "WOMEN CLOTHING",
+          "href": "/collections/women-clothing"
+        },
+        {
+          "width": 233.328125,
+          "height": 291.671875,
+          "label": "Winter Twinsets",
+          "href": "/collections/winter-twinsets"
+        },
+        {
+          "width": 233.328125,
+          "height": 291.671875,
+          "label": "Winter Trouser",
+          "href": "/collections/winter-trouser"
+        },
+        {
+          "width": 233.34375,
+          "height": 291.671875,
+          "label": "Winter Hoodies",
+          "href": "/collections/winter-hoodies"
+        },
+        {
+          "width": 233.328125,
+          "height": 291.671875,
+          "label": "Tees",
+          "href": "/collections/t-shirt"
+        },
+        {
+          "width": 233.328125,
+          "height": 291.671875,
+          "label": "Summer Collection",
+          "href": "/collections/summer-collection"
+        }
+      ],
+      "heroDistance": 0,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "columns": 3,
+      "gap": "8px",
+      "cards": [
+        {
+          "width": 250.65625,
+          "height": 313.328125,
+          "label": "WOMEN CLOTHING",
+          "href": "/collections/women-clothing"
+        },
+        {
+          "width": 250.671875,
+          "height": 313.328125,
+          "label": "Winter Twinsets",
+          "href": "/collections/winter-twinsets"
+        },
+        {
+          "width": 250.671875,
+          "height": 313.328125,
+          "label": "Winter Trouser",
+          "href": "/collections/winter-trouser"
+        },
+        {
+          "width": 250.65625,
+          "height": 313.328125,
+          "label": "Winter Hoodies",
+          "href": "/collections/winter-hoodies"
+        },
+        {
+          "width": 250.671875,
+          "height": 313.328125,
+          "label": "Tees",
+          "href": "/collections/t-shirt"
+        },
+        {
+          "width": 250.671875,
+          "height": 313.328125,
+          "label": "Summer Collection",
+          "href": "/collections/summer-collection"
+        }
+      ],
+      "heroDistance": 0,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "columns": 2,
+      "gap": "4px",
+      "cards": [
+        {
+          "width": 193,
+          "height": 241.25,
+          "label": "WOMEN CLOTHING",
+          "href": "/collections/women-clothing"
+        },
+        {
+          "width": 193,
+          "height": 241.25,
+          "label": "Winter Twinsets",
+          "href": "/collections/winter-twinsets"
+        },
+        {
+          "width": 193,
+          "height": 241.25,
+          "label": "Winter Trouser",
+          "href": "/collections/winter-trouser"
+        },
+        {
+          "width": 193,
+          "height": 241.25,
+          "label": "Winter Hoodies",
+          "href": "/collections/winter-hoodies"
+        },
+        {
+          "width": 193,
+          "height": 241.25,
+          "label": "Tees",
+          "href": "/collections/t-shirt"
+        },
+        {
+          "width": 193,
+          "height": 241.25,
+          "label": "Summer Collection",
+          "href": "/collections/summer-collection"
+        }
+      ],
+      "heroDistance": 0,
+      "overflow": false
+    }
+  ],
+  "errors": []
+}

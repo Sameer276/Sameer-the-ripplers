@@ -6,6 +6,11 @@
     <rip-video-hero/>
   }
 </section>
+<section class="category-section editorial-categories" id="categories" aria-labelledby="categories-title">
+  <h2 id="categories-title" class="visually-hidden">Shop by category</h2>
+  @if(categoryTiles().length){@defer(hydrate on viewport){<div class="category-grid" [style.--category-count]="categoryTiles().length">@for(tile of categoryTiles();track tile.id){<rip-category-card [editorial]="true" [index]="$index+1" [category]="tile.category" [collection]="tile.collection" [sizes]="categorySizes"/>}</div>}@placeholder{<div class="category-grid" [style.--category-count]="categoryTiles().length" aria-hidden="true">@for(tile of categoryTiles();track tile.id){<div class="taxonomy-skeleton"><div></div></div>}</div>}}@else{<rip-empty-state heading="Categories are being prepared." [message]="catalog().error||'Browse the catalog while collections are being prepared.'" [compact]="true"/>}
+</section>
+
 
 <section class="sf-section sf-container home-merch arrivals" id="new-arrivals" aria-labelledby="arrivals-title">
   <div class="sf-heading section-center"><div><p class="sf-eyebrow">The latest from The Ripplers</p><h2 id="arrivals-title">New arrivals</h2></div></div>
@@ -13,10 +18,7 @@
   <div class="center"><a ripButton tone="outline" routerLink="/products" [queryParams]="{sort:'newest'}">View all arrivals</a></div>
 </section>
 
-<section class="category-section" id="categories" aria-labelledby="categories-title"><div class="sf-container sf-section home-merch">
-  <div class="sf-heading"><h2 id="categories-title">Shop by category</h2><a routerLink="/categories">Explore all</a></div>
-  @if(catalog().data?.categories?.length){@defer(hydrate on viewport){<div class="category-grid" [class.four-columns]="(catalog().data?.categories?.length||0)>=4">@for(category of catalog().data!.categories;track category.id){<rip-category-card [category]="category" [sizes]="categorySizes()"/>}</div>}@placeholder{<div class="category-grid" [class.four-columns]="(catalog().data?.categories?.length||0)>=4" aria-hidden="true">@for(category of catalog().data!.categories;track category.id){<div class="taxonomy-skeleton"><div></div><span></span></div>}</div>}}@else{<rip-empty-state heading="Categories are being prepared." [message]="catalog().error||'Browse the full catalog to find your next piece.'" [compact]="true"/>}
-</div></section>
+
 
 @if(catalog().data?.popularitySupported&&catalog().data?.bestSellers?.length){<section class="sf-section sf-container home-merch" id="best-sellers" aria-labelledby="bestsellers-title"><div class="sf-heading section-center"><h2 id="bestsellers-title">Best sellers</h2></div><div class="product-grid">@for(product of catalog().data!.bestSellers;track product.id){<rip-product-card class="home-product-card" [product]="product" [sizes]="merchandisingSizes"/>}</div></section>}
 

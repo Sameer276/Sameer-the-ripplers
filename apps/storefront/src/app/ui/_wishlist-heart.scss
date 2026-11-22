@@ -1,0 +1,4 @@
+.wish rip-icon{transition:color .18s ease;transform-origin:center}
+.wish[aria-pressed=true] rip-icon{animation:rip-wishlist-pop .32s ease-out}
+@keyframes rip-wishlist-pop{0%{transform:scale(.85)}45%{transform:scale(1.2) rotate(-7deg)}75%{transform:scale(.96)}100%{transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){.wish rip-icon{transition:none}.wish[aria-pressed=true] rip-icon{animation:none}}

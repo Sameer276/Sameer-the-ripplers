@@ -17,6 +17,6 @@ const paths: Record<string, string> = {
   ,filter: 'M3 6h18M3 12h18M3 18h18M7 3v6M16 9v6M10 15v6'
 };
 @Component({ selector: 'rip-icon', changeDetection: ChangeDetectionStrategy.OnPush,
-  template: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path [attr.d]="path()" /></svg>',
+  template: `<svg viewBox="0 0 24 24" [attr.fill]="filled()?'currentColor':'none'" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path [attr.d]="path()" /></svg>`,
   styles: ':host{display:inline-flex;width:1.35rem;height:1.35rem;flex-shrink:0}svg{width:100%;height:100%}' })
-export class Icon { readonly name = input('arrow'); readonly path = computed(() => paths[this.name()] ?? paths['arrow']); }
+export class Icon { readonly name = input('arrow'); readonly filled = input(false); readonly path = computed(() => paths[this.name()] ?? paths['arrow']); }

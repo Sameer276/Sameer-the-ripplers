@@ -9,7 +9,7 @@ import { OverlayState } from '../core/overlay-state';
 import { CatalogApi, failure } from '../catalog/catalog.api';
 import { CatalogSeo } from '../catalog/catalog.seo';
 import { loaded, loading } from '../catalog/catalog.models';
-import type { CatalogCard, CatalogHome, LoadState } from '../catalog/catalog.models';
+import type { CatalogCard, CatalogHome, Collection, Category, LoadState } from '../catalog/catalog.models';
 import { ContentStore } from '../content/content.store';
 import {NewsletterSignup} from '../customer/newsletter-signup';
 import {VideoHero} from './video-hero';
@@ -25,7 +25,12 @@ export class Home {
   readonly shell = inject(OverlayState); readonly catalog = signal<LoadState<CatalogHome>>(loading()); private readonly api = inject(CatalogApi); private readonly destroy = inject(DestroyRef);
   readonly more = signal<CatalogCard[]>([]);
   readonly merchandisingSizes='(max-width:767px) calc((100vw - 12px)/2), (max-width:1023px) calc((100vw - 52px)/2), (max-width:1199px) calc((100vw - 72px)/3), calc((100vw - 92px)/4)';
-  readonly categorySizes=computed(()=>(this.catalog().data?.categories?.length||0)>=4?this.merchandisingSizes:'(max-width:767px) calc((100vw - 12px)/2), (max-width:1023px) calc((100vw - 52px)/2), calc((100vw - 72px)/3)');
+  readonly categorySizes='(max-width:767px) calc((100vw - 8px)/2), (max-width:1199px) calc((100vw - 20px)/3), calc((100vw - 50px)/6)';
+  readonly browseCollections=signal<Collection[]>([]);
+  readonly categoryTiles=computed(()=>{
+    const home=this.catalog().data;const collections=[...(home?.featuredCollections||[]),...this.browseCollections()].filter((c,i,rows)=>rows.findIndex(r=>r.id===c.id)===i).slice(0,6);
+    return [...collections.map(collection=>({id:collection.id,collection,category:null as Category|null})),...(home?.categories||[]).slice(0,Math.max(0,6-collections.length)).map(category=>({id:category.id,category,collection:null as Collection|null}))];
+  });
   constructor() {
     const document=inject(DOCUMENT);
     // Discover the same responsive LCP image in the SSR head, before the body
@@ -43,6 +48,7 @@ export class Home {
       onCleanup(()=>links.forEach(link=>link.parentNode?.removeChild(link)));
     });
     const seo=inject(CatalogSeo);effect(()=>{const data=this.content.data()?.site?.content;seo.update(data?.seoTitle||'Clothing & Streetwear in Pakistan',data?.seoDescription||'Explore The Ripplers clothing and streetwear collections in Pakistan. Discover the latest pieces, with prices in PKR.','/');});
+    this.api.collections().pipe(takeUntilDestroyed(this.destroy)).subscribe({next:page=>this.browseCollections.set(page.items),error:()=>this.browseCollections.set([])});
     this.api.home().pipe(takeUntilDestroyed(this.destroy)).subscribe({ next: data => this.catalog.set(loaded(data)), error: error => this.catalog.set(failure(error)) });
     this.api.products({page:'2',pageSize:'4',sort:'newest'}).pipe(takeUntilDestroyed(this.destroy)).subscribe({next:page=>this.more.set(page.items),error:()=>this.more.set([])});
   }

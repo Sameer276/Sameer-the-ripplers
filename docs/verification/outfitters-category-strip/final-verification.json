@@ -1,0 +1,100 @@
+[
+  {
+    "width": 1920,
+    "cards": [
+      {
+        "width": 313.328125,
+        "height": 391.671875,
+        "label": "WOMEN CLOTHING",
+        "href": "/collections/women-clothing",
+        "image": "https://ringlike-nonblamably-lorna.ngrok-free.dev/api/v1/catalog/assets/public/catalog/store/92ebe964e56a4cf9be7aae61b18f3794/01da0f62b40d438fb95bc41301b6da6f/1024.webp"
+      },
+      {
+        "width": 313.328125,
+        "height": 391.671875,
+        "label": "Winter Twinsets",
+        "href": "/collections/winter-twinsets",
+        "image": "https://ringlike-nonblamably-lorna.ngrok-free.dev/api/v1/catalog/assets/public/catalog/store/6cd89627f4ba4dd6bcf9a8a7f850a5da/1f4df5258f0f462786f281ff17e1a529/2560.webp"
+      },
+      {
+        "width": 313.34375,
+        "height": 391.671875,
+        "label": "Winter Trouser",
+        "href": "/collections/winter-trouser",
+        "image": "https://ringlike-nonblamably-lorna.ngrok-free.dev/api/v1/catalog/assets/public/catalog/store/cf038076c1e246d381d1bd92e61e6345/52a3a6883502401b83dddd3577c75bdf/1086.webp"
+      },
+      {
+        "width": 313.328125,
+        "height": 391.671875,
+        "label": "Winter Hoodies",
+        "href": "/collections/winter-hoodies",
+        "image": "https://ringlike-nonblamably-lorna.ngrok-free.dev/api/v1/catalog/assets/public/catalog/store/1f954363a76848e08907de149dde6a2a/61772e00136a49d4b974dcf6b6c442cd/2560.webp"
+      },
+      {
+        "width": 313.328125,
+        "height": 391.671875,
+        "label": "Tees",
+        "href": "/collections/t-shirt",
+        "image": "https://ringlike-nonblamably-lorna.ngrok-free.dev/api/v1/catalog/assets/public/catalog/store/9c9cc4a370e84acb969b9c1ed4dbaf9b/6c0fcd97cde341c192a0b401cc4bb253/1719.webp"
+      },
+      {
+        "width": 313.34375,
+        "height": 391.671875,
+        "label": "Summer Collection",
+        "href": "/collections/summer-collection",
+        "image": "https://ringlike-nonblamably-lorna.ngrok-free.dev/api/v1/catalog/assets/public/catalog/store/4644d24e6d0d4576b9d4d263ea77eeb1/6f70e4af6c9b426a859acb4a6cedb84f/1023.webp"
+      }
+    ],
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "cards": [
+      {
+        "width": 193,
+        "height": 241.25,
+        "label": "WOMEN CLOTHING",
+        "href": "/collections/women-clothing",
+        "image": "https://ringlike-nonblamably-lorna.ngrok-free.dev/api/v1/catalog/assets/public/catalog/store/92ebe964e56a4cf9be7aae61b18f3794/01da0f62b40d438fb95bc41301b6da6f/1024.webp"
+      },
+      {
+        "width": 193,
+        "height": 241.25,
+        "label": "Winter Twinsets",
+        "href": "/collections/winter-twinsets",
+        "image": "https://ringlike-nonblamably-lorna.ngrok-free.dev/api/v1/catalog/assets/public/catalog/store/6cd89627f4ba4dd6bcf9a8a7f850a5da/1f4df5258f0f462786f281ff17e1a529/2560.webp"
+      },
+      {
+        "width": 193,
+        "height": 241.25,
+        "label": "Winter Trouser",
+        "href": "/collections/winter-trouser",
+        "image": "https://ringlike-nonblamably-lorna.ngrok-free.dev/api/v1/catalog/assets/public/catalog/store/cf038076c1e246d381d1bd92e61e6345/52a3a6883502401b83dddd3577c75bdf/1086.webp"
+      },
+      {
+        "width": 193,
+        "height": 241.25,
+        "label": "Winter Hoodies",
+        "href": "/collections/winter-hoodies",
+        "image": "https://ringlike-nonblamably-lorna.ngrok-free.dev/api/v1/catalog/assets/public/catalog/store/1f954363a76848e08907de149dde6a2a/61772e00136a49d4b974dcf6b6c442cd/2560.webp"
+      },
+      {
+        "width": 193,
+        "height": 241.25,
+        "label": "Tees",
+        "href": "/collections/t-shirt",
+        "image": "https://ringlike-nonblamably-lorna.ngrok-free.dev/api/v1/catalog/assets/public/catalog/store/9c9cc4a370e84acb969b9c1ed4dbaf9b/6c0fcd97cde341c192a0b401cc4bb253/1719.webp"
+      },
+      {
+        "width": 193,
+        "height": 241.25,
+        "label": "Summer Collection",
+        "href": "/collections/summer-collection",
+        "image": "https://ringlike-nonblamably-lorna.ngrok-free.dev/api/v1/catalog/assets/public/catalog/store/4644d24e6d0d4576b9d4d263ea77eeb1/6f70e4af6c9b426a859acb4a6cedb84f/1023.webp"
+      }
+    ],
+    "overflow": false,
+    "errors": []
+  }
+]

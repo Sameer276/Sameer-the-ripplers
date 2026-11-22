@@ -1,4 +1,5 @@
-import { ChangeDetectionStrategy, Component, computed, effect, inject, input, signal } from '@angular/core';
+import {isPlatformServer} from '@angular/common';
+import { ChangeDetectionStrategy, Component, computed, effect, inject, input, signal, PLATFORM_ID, TransferState, makeStateKey } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { ImageFrame } from './image-frame';
 import { Icon } from './icon';
@@ -15,7 +16,7 @@ import {ColorSwatches} from './color-swatches';
   template: `@if (product(); as item) {<article>
     <div class="product-image"><a [routerLink]="['/products', item.slug]"><rip-image-frame [src]="item.image?.url ?? null" [fit]="imageFit()" [srcset]="sources(item.image)" [priority]="priority()" [deprioritize]="catalog() && !priority()" [sizes]="responsiveSizes()" [alt]="item.image ? (item.image.alt || item.title) : item.title + '. Image unavailable.'" [width]="item.image?.width ?? 600" [height]="item.image?.height ?? 800"/></a>
       <div class="badges">@if (!item.available) {<rip-store-badge>Out of stock</rip-store-badge>} @if (discount() > 0) {<rip-store-badge>−{{ discount() }}%</rip-store-badge>}</div>
-      <button type="button" class="wish" [attr.aria-label]="(wishlist.slugs().includes(item.slug) ? 'Remove ' : 'Save ') + item.title + (wishlist.slugs().includes(item.slug) ? ' from wishlist' : ' to wishlist')" [attr.aria-pressed]="wishlist.slugs().includes(item.slug)" (click)="wishlist.toggle(item.slug)"><rip-icon name="heart"/></button>
+      <button type="button" class="wish" [attr.aria-label]="(wishlist.slugs().includes(item.slug) ? 'Remove ' : 'Save ') + item.title + (wishlist.slugs().includes(item.slug) ? ' from wishlist' : ' to wishlist')" [attr.aria-pressed]="wishlist.slugs().includes(item.slug)" (click)="wishlist.toggle(item.slug)"><rip-icon name="heart" [filled]="wishlist.slugs().includes(item.slug)"/></button>
       @if(catalog()){<div class="catalog-actions"><rip-card-quick-add [product]="item"/><button type="button" class="catalog-quick" [attr.aria-label]="'Quick view '+item.title" aria-haspopup="dialog" (click)="quick.set(true)"><rip-icon name="search"/></button></div>}@else{<button type="button" class="quick" [attr.aria-label]="'Quick view ' + item.title" aria-haspopup="dialog" (click)="quick.set(true)">Quick view <rip-icon name="plus"/></button><rip-card-quick-add class="mobile-quick-add" [product]="item" [mobileOnly]="true"/>}
     </div>
     <div class="product-info"><h3><a [routerLink]="['/products', item.slug]">{{ item.title }}</a></h3><p>@if (item.maxPrice > item.price) {<span>From </span>}{{ money(item.price) }} @if (item.compareAtPrice && item.compareAtPrice > item.price) {<s>{{ money(item.compareAtPrice) }}</s>}</p>
@@ -33,12 +34,23 @@ export class ProductCard {
   readonly discount = computed(() => { const item = this.product(); return item ? discountPercent(item.price, item.compareAtPrice) : 0; });
 }
 
-@Component({ selector: 'rip-category-card', imports: [ImageFrame, RouterLink], changeDetection: ChangeDetectionStrategy.OnPush,
-  template: `@if (category(); as item) {<a [routerLink]="['/categories', item.slug]">@if(image();as photo){<rip-image-frame [src]="photo.url" [srcset]="sources(photo)" [sizes]="sizes()" [width]="photo.width" [height]="photo.height" [alt]="photo.alt||item.name"/>}@else{<div class="category-type"><strong>{{item.name}}</strong><span>Explore category</span></div>}<span class="caption"><strong>{{ item.name }}</strong></span></a>}`,
-  styles: `:host{display:block;min-width:0}a{display:block;text-decoration:none}rip-image-frame,.category-type{aspect-ratio:3/4;filter:var(--category-media-filter,none);transition:filter .18s ease}.category-type{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.7rem;background:#eee;padding:1rem;text-align:center}.category-type strong{font-size:clamp(1.1rem,2.5vw,2rem)}.category-type span{font-size:.75rem;color:var(--sf-muted)}a:focus-visible{outline:2px solid var(--sf-ink);outline-offset:4px}@media(prefers-reduced-motion:reduce){rip-image-frame,.category-type{transition:none}}.caption{padding:1rem 0;display:flex;justify-content:space-between;align-items:center;gap:.5rem}strong{font-size:.9rem;font-weight:500;text-transform:uppercase;letter-spacing:.025em}.caption rip-icon{width:1rem;height:1rem;flex-shrink:0}` })
+@Component({ selector: 'rip-category-card', host:{'[class.editorial]':'editorial()'}, imports: [ImageFrame, RouterLink], changeDetection: ChangeDetectionStrategy.OnPush,
+  template: `@if (category()||collection(); as item) {<a [routerLink]="[collection()?'/collections':'/categories', item.slug]" [class.has-image]="!!image()">@if(image();as photo){<rip-image-frame [src]="photo.url" [srcset]="sources(photo)" [sizes]="sizes()" [width]="photo.width" [height]="photo.height" [alt]="photo.alt||item.name"/>}@else{<div class="category-type"><strong>{{item.name}}</strong><span>Explore category</span></div>}<span class="caption"><strong>{{ item.name }}</strong></span></a>}`,
+  styles: `:host{display:block;min-width:0}a{display:block;text-decoration:none}rip-image-frame,.category-type{aspect-ratio:3/4;filter:var(--category-media-filter,none);transition:filter .18s ease}.category-type{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.7rem;background:#eee;padding:1rem;text-align:center}.category-type strong{font-size:clamp(1.1rem,2.5vw,2rem)}.category-type span{font-size:.75rem;color:var(--sf-muted)}a:focus-visible{outline:2px solid var(--sf-ink);outline-offset:4px}@media(prefers-reduced-motion:reduce){rip-image-frame,.category-type{transition:none}}.caption{padding:1rem 0;display:flex;justify-content:space-between;align-items:center;gap:.5rem}strong{font-size:.9rem;font-weight:500;text-transform:uppercase;letter-spacing:.025em}.caption rip-icon{width:1rem;height:1rem;flex-shrink:0}:host(.editorial) a{position:relative;overflow:hidden;color:#fff}:host(.editorial) rip-image-frame,:host(.editorial) .category-type{aspect-ratio:4/5}:host(.editorial) .category-type{background:#e9e9e7}:host(.editorial) .category-type strong,:host(.editorial) .category-type span{display:none}:host(.editorial) .caption{position:absolute;inset:0;padding:16px;display:flex;align-items:center;justify-content:center;text-align:center;pointer-events:none;z-index:1}:host(.editorial) .caption strong{font-size:clamp(11px,.85vw,14px);font-weight:700;line-height:1.4;letter-spacing:0;text-shadow:0 1px 5px #0009}:host(.editorial) a:not(.has-image){color:#171717}:host(.editorial) a:not(.has-image) .caption strong{text-shadow:none}:host(.editorial) .has-image:after{content:"";position:absolute;inset:0;background:#0002;pointer-events:none}:host(.editorial) a:focus-visible{outline:2px solid #111;outline-offset:-4px}` })
 export class CategoryCard {
+ readonly editorial=input(false);readonly collection=input<Collection|null>(null);
  readonly sizes=input('(max-width:760px) 50vw, 33vw');readonly category=input<Category|null>(null);readonly index=input(1);readonly image=signal<CatalogImage|null>(null);readonly sources=imageSources;private readonly api=inject(CatalogApi);
- constructor(){effect(onCleanup=>{const item=this.category();this.image.set(null);if(!item)return;const request=this.api.products({category:item.slug,pageSize:'1'}).subscribe({next:page=>this.image.set(page.items[0]?.image||null),error:()=>this.image.set(null)});onCleanup(()=>request.unsubscribe());});}
+ constructor(){
+  const transfer=inject(TransferState),server=isPlatformServer(inject(PLATFORM_ID));
+  effect(onCleanup=>{
+   const item=this.category()||this.collection();if(!item){this.image.set(null);return;}
+   const key=makeStateKey<CatalogImage|null>('browse-photo:'+(this.collection()?'collection:':'category:')+item.id+':'+this.index());
+   if(transfer.hasKey(key)){this.image.set(transfer.get(key,null));if(!server)transfer.remove(key);return;}
+   this.image.set(null);
+   const request=this.api.products({[this.collection()?'collection':'category']:item.slug,pageSize:this.collection()?'6':'1'}).subscribe({next:page=>{const photo=(this.collection()?page.items[Math.min(this.index()-1,page.items.length-1)]?.image:null)||page.items.find(p=>p.image)?.image||null;this.image.set(photo);if(server)transfer.set(key,photo);},error:()=>{this.image.set(null);if(server)transfer.set(key,null);}});
+   onCleanup(()=>request.unsubscribe());
+  });
+ }
 }
 
 @Component({ selector: 'rip-collection-card', imports: [ImageFrame, RouterLink], changeDetection: ChangeDetectionStrategy.OnPush,

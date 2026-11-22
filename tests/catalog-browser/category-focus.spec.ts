@@ -10,7 +10,8 @@ async function openCategoryRow(page:Page,request:APIRequestContext){
  await page.route('**/api/v1/catalog/products?**',route=>{const query=new URL(route.request().url()).searchParams;return query.get('category')==='test-child'&&query.get('pageSize')==='1'?route.fulfill({json:thumbnail}):route.continue();});
 
  // Presentation fixture only: repeat a real disposable category to exercise siblings.
- let reads=0;await page.route('**/api/v1/catalog/home',route=>{reads++;return route.fulfill({json:{...home,categories:Array.from({length:3},(_,i)=>({...category,id:`focus-${i}`,name:`TEST focus category ${i+1}`}))}});});
+ await page.route('**/api/v1/catalog/collections?**',route=>route.fulfill({json:{items:[],page:1,pageSize:100,totalItems:0,totalPages:0}}));
+ let reads=0;await page.route('**/api/v1/catalog/home',route=>{reads++;return route.fulfill({json:{...home,featuredCollections:[],categories:Array.from({length:3},(_,i)=>({...category,id:`focus-${i}`,name:`TEST focus category ${i+1}`}))}});});
  await page.goto('/products',{waitUntil:'networkidle'});await page.locator('header a[href="/"]').first().click();await expect.poll(()=>reads).toBeGreaterThan(0);
  const grid=page.locator('#categories .category-grid');
  await expect(async()=>{await grid.scrollIntoViewIfNeeded();await expect(grid.locator('rip-category-card')).toHaveCount(3);}).toPass();
