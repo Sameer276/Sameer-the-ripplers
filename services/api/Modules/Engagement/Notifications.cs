@@ -65,7 +65,8 @@ public sealed class NotificationProcessor(IServiceScopeFactory scopes,TimeProvid
                 logger.LogWarning("Notification job {JobId} has an uncertain SMTP outcome; manual reconciliation is required.",job.Id);continue;
             }
             var isOrderEmail=job.Type is "Notification.OrderOwner" or "Notification.OrderCustomer";
-            if(adapter.Name=="GmailSmtp"&&job.Type!="Order.Placed"&&!isOrderEmail){delivery.Status="Blocked";delivery.Provider=adapter.Name;job.NextAttemptAt=now.AddHours(1);continue;}
+            var isNewsletterConfirmation=job.Type=="Notification.NewsletterConfirmation"&&config.GetValue("Notifications:NewsletterEnabled",false);
+            if(adapter.Name=="GmailSmtp"&&job.Type!="Order.Placed"&&!isOrderEmail&&!isNewsletterConfirmation){delivery.Status="Blocked";delivery.Provider=adapter.Name;job.NextAttemptAt=now.AddHours(1);continue;}
             if(isOrderEmail&&!config.GetValue("Notifications:TransactionalEnabled",false)){delivery.Status="Blocked";job.NextAttemptAt=now.AddHours(1);continue;}
             if(!adapter.Enabled||!job.Type.StartsWith("Notification.",StringComparison.Ordinal)&&!config.GetValue("Notifications:TransactionalEnabled",false)){delivery.Status="Blocked";delivery.Provider=adapter.Name;job.NextAttemptAt=now.AddHours(1);continue;}
             try
@@ -94,10 +95,15 @@ public sealed class NotificationProcessor(IServiceScopeFactory scopes,TimeProvid
                     var payload=JsonSerializer.Deserialize<JsonElement>(job.Payload);var id=(payload.TryGetProperty("Id",out var upper)?upper:payload.GetProperty("id")).GetGuid();var o=await db.Orders.AsNoTracking().SingleOrDefaultAsync(o=>o.Id==id,ct);envelope=null;
                     if(o is not null){var details=JsonSerializer.Deserialize<JsonElement>(o.DeliverySnapshot).GetProperty("Details");var email=details.TryGetProperty("Email",out var e)?e.GetString():null;if(!string.IsNullOrWhiteSpace(email)){var state=payload.TryGetProperty("State",out var s)?s.GetString():job.Type=="Order.Cancelled"?"Cancelled":job.Type=="Order.Placed"?"PendingConfirmation":o.State.ToString();envelope=new(job.Type,email,"The Ripplers order "+o.Number,$"Order {o.Number}: {state}. COD status: {(payload.TryGetProperty("Payment",out var paid)?paid.GetString():job.Type is "Order.Placed" or "Order.Cancelled"?"Uncollected":o.PaymentState.ToString())}. Amount: PKR {o.Total:0.00}. Check your private account or tracking link for current details.");}}
                 }
+                if(envelope?.Kind=="NewsletterConfirmation"&&envelope.SubscriptionId is null)envelope=null;
                 if(envelope?.SubscriptionId is Guid subscription)
                 {
                     var consent=await db.NewsletterSubscriptions.FromSqlInterpolated($"SELECT s.*,s.xmin FROM ripplers.newsletter_subscriptions s WHERE id={subscription} FOR SHARE").AsNoTracking().SingleOrDefaultAsync(ct);
-                    if(consent?.Status!="Active")envelope=null;
+                    if(envelope.Kind=="NewsletterConfirmation")
+                    {
+                        if(consent?.Status!="Pending"||consent.ConfirmationExpiresAt<=now||!envelope.Body.Contains("#confirm=",StringComparison.Ordinal)||ShoppingSession.Hash(envelope.Body.Split("#confirm=")[1].Split('\n')[0])!=consent.ConfirmHash)envelope=null;
+                    }
+                    else if(consent?.Status!="Active")envelope=null;
                 }
                 if(envelope is null){delivery.Status="Skipped";job.ProcessedAt=now;continue;}
                 if(adapter.Name=="GmailSmtp")

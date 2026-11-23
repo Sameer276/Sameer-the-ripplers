@@ -41,6 +41,23 @@ public sealed class ContentService(RipplersDbContext db,CatalogCache cache,Catal
     private static bool HasBusiness(ContentDocument d)=>d.Kind==ContentKind.Site&&(Read(d.DraftJson).Business is not null||d.PublishedJson is not null&&Read(d.PublishedJson).Business is not null);
     private async Task RevisionAsync(CancellationToken ct)
     {var setting=await db.BrandSettings.SingleOrDefaultAsync(s=>s.Key=="CmsRevision",ct);if(setting is null){setting=new BrandSetting{Key="CmsRevision"};db.BrandSettings.Add(setting);}setting.Value=Guid.NewGuid().ToString("N");}
+    // Operator-only activation: change this flag without publishing unrelated pending CMS edits.
+    internal async Task EnableNewsletterAsync(CancellationToken ct = default)
+    {
+        await using var tx=await db.Database.BeginTransactionAsync(ct);await LockAsync(ct);
+        if(!await db.ContentDocuments.AnyAsync(d=>d.Kind==ContentKind.Page&&d.Slug=="privacy-policy"&&d.PublishedJson!=null&&!d.Archived,ct))
+            throw new DomainException(422,"Publish the approved privacy policy before enabling newsletter collection.");
+        var doc=await db.ContentDocuments.SingleOrDefaultAsync(d=>d.Kind==ContentKind.Site&&d.Slug=="main",ct);
+        if(doc?.Archived==true)throw new DomainException(409,"Review archived site settings before activation.");
+        if(doc is null){doc=new ContentDocument{Kind=ContentKind.Site,Slug="main",DraftJson=JsonSerializer.Serialize(new ContentInput("The Ripplers",""),Json)};db.ContentDocuments.Add(doc);}
+        var published=doc.PublishedJson is null?new ContentInput("The Ripplers",""):Read(doc.PublishedJson);
+        if(published.NewsletterEnabled){await tx.CommitAsync(ct);return;}
+        doc.PublishedJson=JsonSerializer.Serialize(published with{NewsletterEnabled=true},Json);
+        doc.DraftJson=JsonSerializer.Serialize(Read(doc.DraftJson) with{NewsletterEnabled=true},Json);
+        doc.PublishedAt=clock.GetUtcNow();await RevisionAsync(ct);
+        CustomerService.Audit(db,null,"Newsletter.OwnerActivated",doc.Id,"ContentDocument");
+        await db.SaveChangesAsync(ct);await tx.CommitAsync(ct);
+    }
     public Task<object> SaveAsync(Guid id,ContentSaveInput input,HttpContext c,CancellationToken ct) => SaveDraftAsync(id,input,c,ct,AdminCatalogService.Actor(c));
     internal async Task<object> SaveDraftAsync(Guid id,ContentSaveInput input,HttpContext c,CancellationToken ct,Guid? actor)
     {

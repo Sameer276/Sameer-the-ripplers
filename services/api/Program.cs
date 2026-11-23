@@ -31,8 +31,8 @@ if (args.Contains("--media-probe"))
     catch { Console.Error.WriteLine("Native media probe failed."); Environment.ExitCode = 1; }
     return;
 }
-var offlineCommand = args.Contains("--configure-local-ordering") || args.Contains("--test-order-email") || args.Contains("--publish-imported") || args.Contains("--import-catalog") || args.Contains("--migrate") || args.Contains("--provision-admin") || args.Contains("--prepare-shipping") || args.Contains("--prepare-business") || args.Contains("--import-service-content") || args.Contains("--publish-service-content") || args.Contains("--publish-contact-source");
-var builder = WebApplication.CreateBuilder(args.Where(argument => argument is not "--configure-local-ordering" and not "--test-order-email" and not "--publish-imported" and not "--import-catalog" and not "--migrate" and not "--provision-admin" and not "--prepare-shipping" and not "--prepare-business" and not "--import-service-content" and not "--apply-service-content" and not "--publish-service-content" and not "--publish-contact-source").ToArray());
+var offlineCommand = args.Contains("--enable-newsletter") || args.Contains("--configure-local-ordering") || args.Contains("--test-order-email") || args.Contains("--publish-imported") || args.Contains("--import-catalog") || args.Contains("--migrate") || args.Contains("--provision-admin") || args.Contains("--prepare-shipping") || args.Contains("--prepare-business") || args.Contains("--import-service-content") || args.Contains("--publish-service-content") || args.Contains("--publish-contact-source");
+var builder = WebApplication.CreateBuilder(args.Where(argument => argument is not "--enable-newsletter" and not "--configure-local-ordering" and not "--test-order-email" and not "--publish-imported" and not "--import-catalog" and not "--migrate" and not "--provision-admin" and not "--prepare-shipping" and not "--prepare-business" and not "--import-service-content" and not "--apply-service-content" and not "--publish-service-content" and not "--publish-contact-source").ToArray());
 builder.Configuration["OfflineCommand"] = offlineCommand.ToString();
 builder.LoadSecretFiles();
 builder.ConfigureProductionBoundary();
@@ -138,7 +138,17 @@ if (offlineCommand)
     try
     {
         await using var scope = app.Services.CreateAsyncScope();
-        if(args.Contains("--configure-local-ordering")){await LocalOrderingSetup.RunAsync(scope.ServiceProvider,app.Environment);}
+        if(args.Contains("--enable-newsletter"))
+        {
+            var db=scope.ServiceProvider.GetRequiredService<RipplersDbContext>();
+            var target=new Npgsql.NpgsqlConnectionStringBuilder(db.Database.GetConnectionString());
+            if(!app.Environment.IsDevelopment()||target.Database!="ripplers"||target.Host is not ("127.0.0.1" or "localhost"))throw new InvalidOperationException("Newsletter activation command is restricted to the existing local development database.");
+            GmailNotificationAdapter.Validate(app.Configuration);
+            if(!app.Configuration.GetValue("Notifications:NewsletterEnabled",false))throw new InvalidOperationException("Enable newsletter confirmation delivery securely before activation.");
+            await scope.ServiceProvider.GetRequiredService<ContentService>().EnableNewsletterAsync();
+            Console.WriteLine("Newsletter signup activated locally; unrelated drafts and campaign approvals preserved.");
+        }
+        else if(args.Contains("--configure-local-ordering")){await LocalOrderingSetup.RunAsync(scope.ServiceProvider,app.Environment);}
         else if(args.Contains("--publish-imported"))
         {
             await DevelopmentCatalogPublication.RunAsync(scope.ServiceProvider,app.Environment);
